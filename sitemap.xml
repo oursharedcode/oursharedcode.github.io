@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   Every canonical page on www.oursharedcode.com, including the ones served from
-  the prompt-engineering-studio repository — a sitemap describes a domain, not a
-  repository, and those pages have no other structural link to this one.
+  the prompt-engineering-studio and ace-studio repositories — a sitemap
+  describes a domain, not a repository, and those pages have no other
+  structural link to this one.
 
   /free-english-books/en/ is deliberately absent. It is a second address for the
   English page: its canonical points at /free-english-books/, and the hreflang
@@ -17,19 +18,19 @@
 
   <url>
     <loc>https://www.oursharedcode.com/</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://www.oursharedcode.com/about/</loc>
-    <lastmod>2026-10-01</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://www.oursharedcode.com/contact/</loc>
-    <lastmod>2026-09-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://www.oursharedcode.com/privacy/</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
 
   <url>
@@ -79,6 +80,11 @@
   <url>
     <loc>https://www.oursharedcode.com/prompt-engineering-studio/guides/testing-a-system-prompt-twelve-cases/</loc>
     <lastmod>2026-09-10</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.oursharedcode.com/ace-studio/</loc>
+    <lastmod>2026-12-09</lastmod>
   </url>
 
   <url>

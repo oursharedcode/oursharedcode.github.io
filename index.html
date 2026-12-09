@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OurSharedCode — free books and free tools</title>
-<meta name="description" content="Free IELTS preparation books and a free prompt engineering studio. No accounts, no sign-ups, nothing for sale.">
+<meta name="description" content="Free IELTS preparation books, plus Prompt Engineering Studio and ACE Studio, two free editors for AI instructions. No accounts, no sign-ups, nothing for sale.">
 <link rel="canonical" href="https://www.oursharedcode.com/">
 <meta name="google-adsense-account" content="ca-pub-1213781225888339">
 <style>
@@ -58,12 +58,17 @@ a { color: var(--link); }
   color: inherit;
   transition: border-color .16s ease, transform .16s ease;
 }
-.card:hover, .card:focus {
+a.card:hover, a.card:focus, .card:has(a.go:hover), .card:focus-within {
   border-color: var(--link);
   transform: translateY(-2px);
 }
 .card p { margin: 0; color: var(--muted); }
 .card .go { display: inline-block; margin-top: .75rem; color: var(--link); font-weight: 500; }
+/* A card that leads to two places cannot be one link, so it is a box with a
+   link for each; they wrap onto two lines on a narrow screen. */
+.card .links { display: flex; flex-wrap: wrap; column-gap: 1.5rem; }
+.card a.go { text-decoration: none; }
+.card a.go:hover, .card a.go:focus-visible { text-decoration: underline; }
 
 hr { border: 0; border-top: 1px solid var(--rule); margin: 3rem 0 2rem; }
 footer { color: var(--muted); font-size: .9rem; }
@@ -245,14 +250,19 @@ nothing is for sale, and nothing asks for your email address.</p>
   <span class="go">Read the story →</span>
 </a>
 
-<a class="card" href="/prompt-engineering-studio/">
-  <h2>Prompt Engineering Studio</h2>
-  <p>A drag-and-drop editor for writing better instructions for AI models,
-  assembled from labelled blocks — role, context, task, constraints, and the
-  rest. It runs entirely in your browser, so what you write stays on your own
-  machine.</p>
-  <span class="go">Open the studio →</span>
-</a>
+<!-- Rewritten 10 December 2026: the card carries ACE Studio as well, so it is
+     a box with a link to each studio rather than one link. -->
+<div class="card">
+  <h2>Prompt Engineering Studio + ACE Studio</h2>
+  <p>Two drag-and-drop editors for AI instructions. Prompt Engineering Studio
+  assembles one prompt from labelled blocks. ACE Studio has templates for eight
+  layers, from a single prompt to fleets of agents. Both run entirely in your
+  browser.</p>
+  <div class="links">
+    <a class="go" href="/prompt-engineering-studio/">Open Prompt Engineering Studio →</a>
+    <a class="go" href="/ace-studio/">Open ACE Studio →</a>
+  </div>
+</div>
 
 <h2 style="margin-top:3rem">Why it works this way</h2>
 <p>Every one of these started as something I needed and could not find for
@@ -260,7 +270,7 @@ free, or could not find without handing over an email address first. Giving
 them away costs me hosting and a domain, which is a small price for work that
 was going to exist anyway.</p>
 <p>None of it needs to know who you are, so none of it asks. The books download
-without an account. The studio keeps your work in your own browser and sends it
+without an account. The studios keep your work in your own browser and send it
 nowhere. If something here saves you an afternoon, that is the whole of what it
 was for.</p>
 
