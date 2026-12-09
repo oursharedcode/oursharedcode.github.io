@@ -57,8 +57,11 @@ on a server. Three things do reach a server: the ads on some pages; a visitor
 counter that records which country a visit came from and nothing else; and, on
 the tip page only, a counter of which buttons are pressed. This page explains
 exactly what each one does, how to switch the ads off, and how to stay out of
-either counter. A tip, if you send one, is paid through another service, and
-what that service passes on to us is set out under <a href="#tips">Tips</a>.</p>
+either counter. The two studio pages also fetch their fonts and the map's
+drawing code from Google, set out under
+<a href="#google-files">Fonts and map code from Google</a>. A tip, if you send
+one, is paid through another service, and what that service passes on to us is
+set out under <a href="#tips">Tips</a>.</p>
 
 <h2>Who runs this site</h2>
 <p>OurSharedCode is an independent personal project. There is no company behind
@@ -156,8 +159,11 @@ not a third-party widget, and it works like this:</p>
   be turned back into an IP address, it changes every day, and it is deleted
   automatically after 12 hours. Its only purpose is to answer "have we counted
   this visit already?"</li>
-  <li>The counter sets <strong>no cookies</strong> and stores nothing on your
-  device.</li>
+  <li>The counter sets <strong>no cookies</strong>. It keeps one flag in your
+  browser's <code>sessionStorage</code>, <code>pes.visitCounted</code>, which
+  holds nothing but <code>1</code>: it means "this tab has been counted", so a
+  reload, or a move from one studio to the other in the same tab, is not counted
+  again. Your browser deletes it when you close the tab.</li>
   <li>What appears on the page is all we can see ourselves: country codes and
   totals. There is no list of visitors, no per-person timestamps, no record of
   which pages you viewed, and nothing that could single you out.</li>
@@ -170,6 +176,33 @@ under the
 If you would rather not be counted, blocking requests to
 <code>oursharedcode.workers.dev</code> in your browser or an extension leaves the
 rest of the page working normally.</p>
+
+<h2 id="google-files">Fonts and map code from Google</h2>
+<p>The two studio pages,
+<a href="/prompt-engineering-studio/">/prompt-engineering-studio/</a> and
+<a href="/ace-studio/">/ace-studio/</a>, fetch two things from Google's servers
+when they load. No other page on this site loads either of them.</p>
+<ul>
+  <li><strong>Fonts.</strong> The studios' typefaces, IBM Plex Mono and Syne,
+  come from Google Fonts (<code>fonts.googleapis.com</code> and
+  <code>fonts.gstatic.com</code>).</li>
+  <li><strong>The map.</strong> The world map under the
+  <a href="#visitor-counter">visitor counter</a> is drawn by Google Charts,
+  whose code comes from <code>www.gstatic.com</code>. The country totals are
+  handed to it inside your browser; drawing them needs no lookup at
+  Google.</li>
+</ul>
+<p>Nothing you write in the studios, and nothing from the visitor counter, is
+sent with these requests. Like any server, though, Google receives the
+technical details of each request — your IP address, your browser type, and
+the address of the page asking — and handles them under the
+<a href="https://policies.google.com/privacy" rel="nofollow noopener" target="_blank">Google Privacy Policy</a>;
+for fonts, see also
+<a href="https://developers.google.com/fonts/faq/privacy" rel="nofollow noopener" target="_blank">Google Fonts and privacy</a>.
+We get nothing back from either. If you block these addresses in your browser
+or an extension, the studios still work: the text falls back to fonts already
+on your device, and the map is left blank, though the list of top countries
+under it still shows.</p>
 
 <h2 id="tips">Tips</h2>
 <p>The page at <a href="/free-english-books/">/free-english-books/</a> offers
@@ -284,7 +317,11 @@ a new date at the top. Material changes are described here rather than made
 quietly. The most recent: on 10 December 2026 this page began covering
 <a href="#ace-studio">ACE Studio</a>, which keeps your work in your browser as
 the Prompt Engineering Studio does and feeds the same
-<a href="#visitor-counter">visitor counter</a>. Before that, on 4 October 2026,
+<a href="#visitor-counter">visitor counter</a>. The same day it added two
+things both studios already did but this page had not said: they fetch fonts
+and map code from Google (<a href="#google-files">Fonts and map code from
+Google</a>), and the counter keeps a one-tab flag in your browser. Before that,
+on 4 October 2026,
 the tip page began counting which of its buttons are pressed
 (<a href="#tip-counter">What the tip page counts</a>); until that day it
 reported nothing.</p>
