@@ -17,7 +17,7 @@
  *
  * Why generate at all, when the repo has three static files and no toolchain:
  * the fourteen pages differ only in their text. Hand-maintaining fourteen copies
- * of the stylesheet, the hreflang block, the four gift buttons and their two
+ * of the stylesheet, the hreflang block, the three gift buttons and their two
  * cards is how the Arabic page ends up a version behind the English one, in a
  * way nobody who doesn't read Arabic would notice.
  */
@@ -27,7 +27,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import {
-  BASE_URL, BCP47, BMC_URL, BOOKS_URL, COLLECTOR_URL, CONTENT, KOFI_URL, LIGHTNING_ADDRESS, LIGHTNING_LABEL, LOCALES,
+  BASE_URL, BCP47, BOOKS_URL, COLLECTOR_URL, CONTENT, KOFI_URL, LIGHTNING_ADDRESS, LIGHTNING_LABEL, LOCALES,
   PAYID, RTL,
 } from './content.mjs';
 import { LIGHTNING_URI, qrSvg } from './lightning.mjs';
@@ -59,10 +59,10 @@ function alternates(locale) {
 /*
   The "English" button, on the eleven translated pages only.
 
-  It is deliberately not styled like the four gift buttons: those are filled,
+  It is deliberately not styled like the three gift buttons: those are filled,
   each in its own colour, and they are the only things on the page anyone is
   being invited to press. A language control that competed with them would
-  read as a fifth offer. This one is an outlined pill, quiet, above the
+  read as a fourth offer. This one is an outlined pill, quiet, above the
   heading, where a reader who cannot read the page will look first.
 
   The label stays the English word "English" in all eleven. Localising it to
@@ -104,8 +104,9 @@ const STYLE = `<style>
   :root {
     /* This page defines its own dark palette below, so tell the browser to
        stop auto-inverting. Without it, Chrome's Android "auto dark theme"
-       rewrites the brand buttons — the yellow one came out white-on-yellow,
-       which is both off-brand and hard to read. */
+       rewrites the brand buttons — the yellow Buy Me a Coffee one (gone since
+       2026-12-15) came out white-on-yellow, which is both off-brand and hard
+       to read. */
     color-scheme: light dark;
     --ink: #1e2430;
     --muted: #5a6270;
@@ -114,7 +115,6 @@ const STYLE = `<style>
     --rule: #e6e2da;
     --link: #0a5ea6;
     --kofi: #ff5e5b;
-    --bmc: #ffdd00;
     /* Lightning is Bitcoin orange, as a gradient, with near-black text on it:
        8:1, where white would be 2.3:1. PayID has no colour a reader would
        know, so it gets a plain bank navy. --ok is the "Copied" green. */
@@ -160,24 +160,33 @@ const STYLE = `<style>
 
   /* ---- Gift buttons ------------------------------------------------------
      Big, obvious and pleasant to hit: at least 56px tall, one column on a
-     phone, two by two once there is room. grid-auto-rows: 1fr makes every
-     row as tall as the tallest button, so a label that wraps in one language
-     grows all four together and they stay the same size.
+     phone, two side by side once there is room, and the third centred under
+     them at the same width. The grid has four narrow columns and every button
+     spans two, so an odd last button can start at the second column and sit
+     in the middle. grid-auto-rows: 1fr makes every row as tall as the
+     tallest button, so a label that wraps in one language grows all three
+     together and they stay the same size.
      The order and the look are the owner's (D9, 2026-10-01): Lightning,
-     PayID, Ko-fi, Buy Me a Coffee, all the same size, Lightning the most
-     inviting. Ko-fi and BMC carry their providers' own colours and an inline
-     SVG cup, so each looks like the page it opens. Lightning and PayID are
-     networks rather than brands, so they get a generic bolt and bank, and
-     open a card on this page instead (below). Every icon is inline, so no
+     PayID, Ko-fi, all the same size, Lightning the most inviting. There was a
+     fourth, Buy Me a Coffee, until the owner took it off on 2026-12-15.
+     Ko-fi carries its provider's own colour and an inline SVG cup, so it
+     looks like the page it opens. Lightning and PayID are networks rather
+     than brands, so they get a generic bolt and bank, and open a card on
+     this page instead (below). Every icon is inline, so no
      button makes an external request to draw itself.
      No countdowns, no fake scarcity, no invented totals: the paragraph above
      promises the tip is voluntary and unnecessary, and a button that argued
      otherwise would contradict it on the same screen. */
   .support {
     margin: 2.25rem 0 1rem;
-    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: .85rem;
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: .85rem;
   }
-  @media (max-width: 34rem) { .support { grid-template-columns: minmax(0, 1fr); } }
+  .support > .btn { grid-column: span 2; }
+  .support > .btn:last-child:nth-child(odd) { grid-column: 2 / span 2; }
+  @media (max-width: 34rem) {
+    .support { grid-template-columns: minmax(0, 1fr); }
+    .support > .btn, .support > .btn:last-child:nth-child(odd) { grid-column: auto; }
+  }
   /* The top copy opens the page rather than following the story, so it gets
      no leading margin and a shorter shadow — enough to read as a set of
      buttons, not enough to compete with the heading that follows it. */
@@ -198,10 +207,9 @@ const STYLE = `<style>
   .btn-two { display: flex; flex-direction: column; align-items: flex-start; text-align: start; line-height: 1.3; }
   .btn-two small { font-size: .82rem; opacity: .88; text-wrap: balance; }
   .btn-kofi { background: var(--kofi); color: #fff; }
-  .btn-bmc  { background: var(--bmc);  color: #10121a; }
   .btn-payid { background: var(--payid); color: #fff; }
   /* Lightning, the one meant to be pressed first: a warm glow that breathes
-     and a brighter sheen than the other three. It stands out by colour and
+     and a brighter sheen than the other two. It stands out by colour and
      light, not by size. On hover the glow keeps running in place of the lift
      shadow the others get. */
   .btn-ln {
@@ -229,7 +237,7 @@ const STYLE = `<style>
     background: linear-gradient(90deg, transparent, rgba(255,255,255,.45), transparent);
     animation: sheen 4.5s ease-in-out infinite;
   }
-  .btn-bmc::after, .btn-ln::after { background: linear-gradient(90deg, transparent, rgba(255,255,255,.75), transparent); }
+  .btn-ln::after { background: linear-gradient(90deg, transparent, rgba(255,255,255,.75), transparent); }
   .btn-payid::after { background: linear-gradient(90deg, transparent, rgba(255,255,255,.22), transparent); }
   @keyframes sheen {
     0%, 62% { left: -60%; }
@@ -362,13 +370,6 @@ const KOFI_SVG = `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" ar
       <path d="M4 20h13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
     </svg>`;
 
-const BMC_SVG = `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-      <path d="M5 8h11v5a5 5 0 0 1-5 5H10a5 5 0 0 1-5-5V8Z" fill="currentColor"/>
-      <path d="M16 9.5h1.5a2.5 2.5 0 0 1 0 5H16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-      <path d="M8 5.2c0-.8 1-.9 1-1.7M11 5.2c0-.8 1-.9 1-1.7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-      <path d="M4 20.5h13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-    </svg>`;
-
 // Generic marks for the two networks, drawn rather than taken from any
 // provider: a bolt for Lightning (not the ⚡ emoji, which is yellow on Windows
 // and Android and vanishes against orange) and a bank for PayID.
@@ -388,21 +389,22 @@ const WALLET_SVG = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" 
 const CLOSE_SVG = `<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>`;
 
 /*
-  The four gift buttons, factored out so the top and bottom copies cannot
+  The three gift buttons, factored out so the top and bottom copies cannot
   drift — one definition, rendered twice. Requested 2026-08-16 for the
-  Ko-fi/BMC pair: a reader who lands on this page from a shared link or a
-  screenshot may never scroll to the original pair after the story, so the
-  same choice is offered before it too. Lightning and PayID joined both
-  copies on 2026-10-01 (D9), first and second.
+  Ko-fi/Buy Me a Coffee pair: a reader who lands on this page from a shared
+  link or a screenshot may never scroll to the original pair after the story,
+  so the same choice is offered before it too. Lightning and PayID joined
+  both copies on 2026-10-01 (D9), first and second. Buy Me a Coffee came off
+  both on 2026-12-15, at the owner's request.
   `topCopy` trims the surrounding note to one line and skips the top margin a
   mid-page block needs, since here it opens the page rather than following a
   paragraph.
 
-  Ko-fi and BMC link to the providers' pages. Lightning and PayID link to
-  their cards (#lightning, #payid), which the script turns into pop-ups. For
-  all four, the money moves on the provider's site or in the reader's own
-  wallet or bank app, never on this page, which is what the note under the
-  buttons tells the reader.
+  Ko-fi links to the provider's page. Lightning and PayID link to their
+  cards (#lightning, #payid), which the script turns into pop-ups. For all
+  three, the money moves on the provider's site or in the reader's own wallet
+  or bank app, never on this page, which is what the note under the buttons
+  tells the reader.
 */
 function supportBlock(c, { topCopy = false } = {}) {
   return `<div class="support${topCopy ? ' support-top' : ''}">
@@ -417,10 +419,6 @@ function supportBlock(c, { topCopy = false } = {}) {
   <a class="btn btn-kofi" href="${KOFI_URL}" rel="noopener" data-out="kofi">
     ${KOFI_SVG}
     ${c.kofi}
-  </a>
-  <a class="btn btn-bmc" href="${BMC_URL}" rel="noopener" data-out="bmc">
-    ${BMC_SVG}
-    ${c.bmc}
   </a>
 </div>
 
@@ -487,7 +485,7 @@ function giftCards(c) {
   instead, and the button says so.
 
   Since 2026-10-04 it also reports what is pressed (ielts_books steering,
-  FR-17e): that the page was opened, which of the four buttons was pressed,
+  FR-17e): that the page was opened, which of the three buttons was pressed,
   whether a copy button or "Open in wallet" was, and how long a card and the
   page stayed in view. Each report is one small POST to this site's own
   counter (COLLECTOR_URL) and carries only those facts, the page's language,
@@ -708,8 +706,9 @@ ${isEnglish ? languageRow(locale) : englishButton(c)}<!--
   reaches the bottom (a shared screenshot, a slow connection, a link that
   only shows the fold) still sees the choice once. The lower set, after the
   story, is the one a reader who came for the account reaches after reading
-  it, not instead of it. Two buttons until 2026-10-01, four since (D9):
-  Lightning and PayID joined Ko-fi and Buy Me a Coffee in both places.
+  it, not instead of it. Two buttons until 2026-10-01, four from then (D9):
+  Lightning and PayID joined Ko-fi and Buy Me a Coffee in both places. Three
+  since 2026-12-15, when Buy Me a Coffee came off both.
 -->
 ${supportBlock(c, { topCopy: true })}<h1>${c.title}</h1>
 
@@ -813,7 +812,6 @@ for (const locale of LOCALES) {
     ['the Lightning wallet link', `href="${LIGHTNING_URI}"`],
     ['the Lightning code', qrSvg('QR code')],
     ['the Ko-fi page', KOFI_URL],
-    ['the Buy Me a Coffee page', BMC_URL],
   ]) {
     if (!home.includes(value)) {
       throw new Error(`index.html's Support Author sheet no longer has ${what}: ${value.slice(0, 60)}`);

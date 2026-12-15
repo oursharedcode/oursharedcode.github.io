@@ -41,8 +41,9 @@
   :root {
     /* This page defines its own dark palette below, so tell the browser to
        stop auto-inverting. Without it, Chrome's Android "auto dark theme"
-       rewrites the brand buttons — the yellow one came out white-on-yellow,
-       which is both off-brand and hard to read. */
+       rewrites the brand buttons — the yellow Buy Me a Coffee one (gone since
+       2026-12-15) came out white-on-yellow, which is both off-brand and hard
+       to read. */
     color-scheme: light dark;
     --ink: #1e2430;
     --muted: #5a6270;
@@ -51,7 +52,6 @@
     --rule: #e6e2da;
     --link: #0a5ea6;
     --kofi: #ff5e5b;
-    --bmc: #ffdd00;
     /* Lightning is Bitcoin orange, as a gradient, with near-black text on it:
        8:1, where white would be 2.3:1. PayID has no colour a reader would
        know, so it gets a plain bank navy. --ok is the "Copied" green. */
@@ -97,24 +97,33 @@
 
   /* ---- Gift buttons ------------------------------------------------------
      Big, obvious and pleasant to hit: at least 56px tall, one column on a
-     phone, two by two once there is room. grid-auto-rows: 1fr makes every
-     row as tall as the tallest button, so a label that wraps in one language
-     grows all four together and they stay the same size.
+     phone, two side by side once there is room, and the third centred under
+     them at the same width. The grid has four narrow columns and every button
+     spans two, so an odd last button can start at the second column and sit
+     in the middle. grid-auto-rows: 1fr makes every row as tall as the
+     tallest button, so a label that wraps in one language grows all three
+     together and they stay the same size.
      The order and the look are the owner's (D9, 2026-10-01): Lightning,
-     PayID, Ko-fi, Buy Me a Coffee, all the same size, Lightning the most
-     inviting. Ko-fi and BMC carry their providers' own colours and an inline
-     SVG cup, so each looks like the page it opens. Lightning and PayID are
-     networks rather than brands, so they get a generic bolt and bank, and
-     open a card on this page instead (below). Every icon is inline, so no
+     PayID, Ko-fi, all the same size, Lightning the most inviting. There was a
+     fourth, Buy Me a Coffee, until the owner took it off on 2026-12-15.
+     Ko-fi carries its provider's own colour and an inline SVG cup, so it
+     looks like the page it opens. Lightning and PayID are networks rather
+     than brands, so they get a generic bolt and bank, and open a card on
+     this page instead (below). Every icon is inline, so no
      button makes an external request to draw itself.
      No countdowns, no fake scarcity, no invented totals: the paragraph above
      promises the tip is voluntary and unnecessary, and a button that argued
      otherwise would contradict it on the same screen. */
   .support {
     margin: 2.25rem 0 1rem;
-    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: .85rem;
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: .85rem;
   }
-  @media (max-width: 34rem) { .support { grid-template-columns: minmax(0, 1fr); } }
+  .support > .btn { grid-column: span 2; }
+  .support > .btn:last-child:nth-child(odd) { grid-column: 2 / span 2; }
+  @media (max-width: 34rem) {
+    .support { grid-template-columns: minmax(0, 1fr); }
+    .support > .btn, .support > .btn:last-child:nth-child(odd) { grid-column: auto; }
+  }
   /* The top copy opens the page rather than following the story, so it gets
      no leading margin and a shorter shadow — enough to read as a set of
      buttons, not enough to compete with the heading that follows it. */
@@ -135,10 +144,9 @@
   .btn-two { display: flex; flex-direction: column; align-items: flex-start; text-align: start; line-height: 1.3; }
   .btn-two small { font-size: .82rem; opacity: .88; text-wrap: balance; }
   .btn-kofi { background: var(--kofi); color: #fff; }
-  .btn-bmc  { background: var(--bmc);  color: #10121a; }
   .btn-payid { background: var(--payid); color: #fff; }
   /* Lightning, the one meant to be pressed first: a warm glow that breathes
-     and a brighter sheen than the other three. It stands out by colour and
+     and a brighter sheen than the other two. It stands out by colour and
      light, not by size. On hover the glow keeps running in place of the lift
      shadow the others get. */
   .btn-ln {
@@ -166,7 +174,7 @@
     background: linear-gradient(90deg, transparent, rgba(255,255,255,.45), transparent);
     animation: sheen 4.5s ease-in-out infinite;
   }
-  .btn-bmc::after, .btn-ln::after { background: linear-gradient(90deg, transparent, rgba(255,255,255,.75), transparent); }
+  .btn-ln::after { background: linear-gradient(90deg, transparent, rgba(255,255,255,.75), transparent); }
   .btn-payid::after { background: linear-gradient(90deg, transparent, rgba(255,255,255,.22), transparent); }
   @keyframes sheen {
     0%, 62% { left: -60%; }
@@ -305,8 +313,9 @@
   reaches the bottom (a shared screenshot, a slow connection, a link that
   only shows the fold) still sees the choice once. The lower set, after the
   story, is the one a reader who came for the account reaches after reading
-  it, not instead of it. Two buttons until 2026-10-01, four since (D9):
-  Lightning and PayID joined Ko-fi and Buy Me a Coffee in both places.
+  it, not instead of it. Two buttons until 2026-10-01, four from then (D9):
+  Lightning and PayID joined Ko-fi and Buy Me a Coffee in both places. Three
+  since 2026-12-15, when Buy Me a Coffee came off both.
 -->
 <div class="support support-top">
   <a class="btn btn-ln" href="#lightning" data-gift>
@@ -331,15 +340,6 @@
       <path d="M4 20h13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
     </svg>
     Ko-fi پر میری حمایت کریں
-  </a>
-  <a class="btn btn-bmc" href="https://buymeacoffee.com/markwebtools" rel="noopener" data-out="bmc">
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-      <path d="M5 8h11v5a5 5 0 0 1-5 5H10a5 5 0 0 1-5-5V8Z" fill="currentColor"/>
-      <path d="M16 9.5h1.5a2.5 2.5 0 0 1 0 5H16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-      <path d="M8 5.2c0-.8 1-.9 1-1.7M11 5.2c0-.8 1-.9 1-1.7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-      <path d="M4 20.5h13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-    </svg>
-    مجھے ایک کافی پلائیں
   </a>
 </div>
 
@@ -479,15 +479,6 @@
       <path d="M4 20h13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
     </svg>
     Ko-fi پر میری حمایت کریں
-  </a>
-  <a class="btn btn-bmc" href="https://buymeacoffee.com/markwebtools" rel="noopener" data-out="bmc">
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-      <path d="M5 8h11v5a5 5 0 0 1-5 5H10a5 5 0 0 1-5-5V8Z" fill="currentColor"/>
-      <path d="M16 9.5h1.5a2.5 2.5 0 0 1 0 5H16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-      <path d="M8 5.2c0-.8 1-.9 1-1.7M11 5.2c0-.8 1-.9 1-1.7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-      <path d="M4 20.5h13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-    </svg>
-    مجھے ایک کافی پلائیں
   </a>
 </div>
 

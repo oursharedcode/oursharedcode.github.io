@@ -35,7 +35,6 @@
 
 // Shared across every locale — never translated, never localised.
 export const KOFI_URL = 'https://ko-fi.com/markwebtools';
-export const BMC_URL = 'https://buymeacoffee.com/markwebtools';
 export const BOOKS_URL = 'https://freeieltsbooks.net/';
 export const BASE_URL = 'https://www.oursharedcode.com/free-english-books';
 
@@ -52,9 +51,9 @@ export const LIGHTNING_LABEL = 'Bitcoin Lightning';
 
 // Where the page reports what is pressed on it (ielts_books steering, FR-17e,
 // 2026-10-04): a small counter on this site's own domain, described on
-// /privacy/#tip-counter. It is sent which of the four buttons was pressed, whether a
-// copy button was, and for how long a card stayed open — never an address, an
-// amount, or anything typed. The environment variable is for a local check
+// /privacy/#tip-counter. It is sent which of the three buttons was pressed,
+// whether a copy button was, and for how long a card stayed open — never an
+// address, an amount, or anything typed. The environment variable is for a local check
 // against a collector on this machine; a build that will be committed is run
 // without it.
 export const COLLECTOR_URL = process.env.COLLECTOR_URL || 'https://stats.oursharedcode.com/e';
@@ -112,7 +111,6 @@ export const CONTENT = {
     tip:
       "You can leave a voluntary tip here. It covers hosting, domain, translation\n  costs &mdash; nothing is sold, and it isn't required to use any of the books.",
     kofi: 'Support me on Ko-fi',
-    bmc: 'Buy me a coffee',
     // The gift buttons' second lines, and the Lightning and PayID cards.
     lnSub: 'Say thanks &mdash; small tip',
     payid: 'PayID (Australia)',
@@ -157,7 +155,6 @@ export const CONTENT = {
     tip:
       'आप यहाँ स्वेच्छा से एक टिप दे सकते हैं। यह केवल होस्टिंग, डोमेन और अनुवाद की\n  लागत में सहायता करती है &mdash; कुछ भी बेचा नहीं जाता, और किसी भी किताब के\n  इस्तेमाल के लिए यह ज़रूरी नहीं है।',
     kofi: 'Ko-fi पर मेरा सहयोग करें',
-    bmc: 'मुझे एक कॉफ़ी पिलाएँ',
     lnSub: 'धन्यवाद कहें &mdash; छोटी-सी टिप',
     payid: 'PayID (ऑस्ट्रेलिया)',
     payidSub: 'छोटी टिप्स का स्वागत है, दोस्त',
@@ -203,7 +200,6 @@ export const CONTENT = {
     tip:
       'Bạn có thể để lại một khoản ủng hộ tự nguyện ở đây. Nó chỉ dùng để trang trải\n  chi phí lưu trữ, tên miền và dịch thuật &mdash; không có gì được bán, và nó không\n  bắt buộc để dùng bất kỳ cuốn sách nào.',
     kofi: 'Ủng hộ tôi trên Ko-fi',
-    bmc: 'Mời tôi một ly cà phê',
     lnSub: 'Nói lời cảm ơn &mdash; một khoản ủng hộ nhỏ',
     payid: 'PayID (Úc)',
     payidSub: 'Những khoản ủng hộ nhỏ đều được chào đón, bạn ơi',
@@ -247,7 +243,6 @@ export const CONTENT = {
     tip:
       'Você pode deixar uma contribuição voluntária aqui. Ela cobre apenas os custos de\n  hospedagem, domínios e tradução &mdash; nada é vendido, e não é necessária para\n  usar nenhum dos livros.',
     kofi: 'Apoie-me no Ko-fi',
-    bmc: 'Pague-me um café',
     lnSub: 'Diga obrigado &mdash; uma pequena contribuição',
     payid: 'PayID (Austrália)',
     payidSub: 'Pequenas contribuições são bem-vindas, amigo',
@@ -302,7 +297,6 @@ export const CONTENT = {
     ],
     tip: '你可以在这里留下一笔自愿的赞赏。它仅用于支付托管、域名与翻译费用——所有资料均不出售，而且使用任何一本书都不需要它。',
     kofi: '在 Ko-fi 上支持我',
-    bmc: '请我喝杯咖啡',
     lnSub: '说声谢谢——小额赞赏',
     payid: 'PayID（澳大利亚）',
     payidSub: '欢迎小额赞赏，朋友',
@@ -353,7 +347,6 @@ export const CONTENT = {
     ],
     tip: '你可以在這裡留下一筆自願的讚賞。它僅用於支付託管、域名與翻譯費用——所有資料均不出售，而且使用任何一本書都不需要它。',
     kofi: '在 Ko-fi 上支持我',
-    bmc: '請我喝杯咖啡',
     lnSub: '說聲謝謝——小額讚賞',
     payid: 'PayID（澳大利亞）',
     payidSub: '歡迎小額讚賞，朋友',
@@ -395,7 +388,6 @@ export const CONTENT = {
     tip:
       'يمكنك أن تترك هنا تبرّعًا طوعيًا. هو يغطي تكاليف الاستضافة والنطاقات والترجمة\n  فقط &mdash; لا يُباع شيء، وليس مطلوبًا لاستخدام أيٍّ من الكتب.',
     kofi: 'ادعمني على Ko-fi',
-    bmc: 'اشترِ لي قهوة',
     lnSub: 'قل شكرًا &mdash; تبرّع صغير',
     payid: 'PayID (أستراليا)',
     payidSub: 'التبرّعات الصغيرة مرحّب بها، يا صديقي',
@@ -447,7 +439,6 @@ export const CONTENT = {
     tip:
       'Możesz zostawić tu dobrowolny napiwek. Pokrywa on wyłącznie koszty hostingu,\n  domen i tłumaczeń &mdash; nic nie jest sprzedawane, i nie jest on wymagany do\n  korzystania z żadnej z książek.',
     kofi: 'Wesprzyj mnie na Ko-fi',
-    bmc: 'Postaw mi kawę',
     lnSub: 'Podziękuj &mdash; mały napiwek',
     payid: 'PayID (Australia)',
     payidSub: 'Małe napiwki mile widziane, kolego',
@@ -500,7 +491,6 @@ export const CONTENT = {
     tip:
       'Puedes dejar aquí una propina voluntaria. Cubre solo costos de alojamiento,\n  dominio y traducción &mdash; no se vende nada, y no es necesaria para usar\n  ninguno de los libros.',
     kofi: 'Apóyame en Ko-fi',
-    bmc: 'Invítame a un café',
     lnSub: 'Da las gracias &mdash; una pequeña propina',
     payid: 'PayID (Australia)',
     payidSub: 'Las pequeñas propinas son bienvenidas, amigo',
@@ -553,7 +543,6 @@ export const CONTENT = {
     tip:
       'আপনি এখানে স্বেচ্ছায় টিপস দিতে পারেন। এটি\n  কেবল হোস্টিং, ডোমেইন এবং অনুবাদ খরচ সমর্থন করে &mdash; কিছুই বিক্রি করা হয়\n  না, এবং বইগুলোর কোনোটি ব্যবহার করতে এটি আবশ্যক নয়।',
     kofi: 'Ko-fi-তে আমাকে সমর্থন করুন',
-    bmc: 'আমাকে একটি কফি কিনে দিন',
     lnSub: 'ধন্যবাদ জানান &mdash; ছোট্ট টিপস',
     payid: 'PayID (অস্ট্রেলিয়া)',
     payidSub: 'ছোট টিপসকে স্বাগত জানাই, বন্ধু',
@@ -609,7 +598,6 @@ export const CONTENT = {
     tip:
       'آپ یہاں ایک رضاکارانہ ٹپ دے سکتے ہیں۔ یہ\n  صرف ہوسٹنگ، ڈومین اور ترجمے کے اخراجات میں مدد دیتی ہے &mdash; کچھ بھی فروخت\n  نہیں کیا جاتا، اور کسی بھی کتاب کے استعمال کے لیے یہ ضروری نہیں ہے۔',
     kofi: 'Ko-fi پر میری حمایت کریں',
-    bmc: 'مجھے ایک کافی پلائیں',
     lnSub: 'شکریہ کہیں &mdash; ایک چھوٹی سی ٹپ',
     payid: 'PayID (آسٹریلیا)',
     payidSub: 'چھوٹی ٹپس کا خیرمقدم ہے، دوست',
@@ -663,7 +651,6 @@ export const CONTENT = {
     tip:
       'Здесь можно оставить добровольные чаевые. Они идут на оплату хостинга, домена\n  и перевода &mdash; ничего не продаётся, и чтобы пользоваться любой из книг,\n  платить не обязательно.',
     kofi: 'Поддержать меня на Ko-fi',
-    bmc: 'Угостить меня кофе',
     lnSub: 'Сказать спасибо &mdash; небольшие чаевые',
     payid: 'PayID (Австралия)',
     payidSub: 'Небольшие чаевые приветствуются, дружище',
@@ -713,7 +700,6 @@ export const CONTENT = {
     tip:
       'Тут можна залишити добровільні чайові. Вони покривають витрати на хостинг, домен\n  і переклад &mdash; нічого не продається, і щоб користуватися будь-якою з книжок,\n  платити не обов’язково.',
     kofi: 'Підтримати мене на Ko-fi',
-    bmc: 'Пригостити мене кавою',
     lnSub: 'Сказати дякую &mdash; невеликі чайові',
     payid: 'PayID (Австралія)',
     payidSub: 'Невеликі чайові вітаються, друже',
@@ -761,7 +747,6 @@ export const CONTENT = {
     tip:
       'اینجا می‌توانید یک کمک مالی داوطلبانه بگذارید. هزینه‌های میزبانی، دامنه و ترجمه را\n  پوشش می‌دهد &mdash; هیچ چیزی فروخته نمی‌شود، و برای استفاده از هیچ‌کدام از\n  کتاب‌ها لازم نیست.',
     kofi: 'در Ko-fi از من حمایت کنید',
-    bmc: 'یک قهوه مهمانم کنید',
     lnSub: 'تشکر کنید &mdash; یک کمک کوچک',
     payid: 'PayID (استرالیا)',
     payidSub: 'کمک‌های کوچک هم خوش‌آمدند، رفیق',
