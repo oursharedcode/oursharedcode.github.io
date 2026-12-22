@@ -7,21 +7,21 @@
     "idle": "Sin conexión.",
     "connecting": "Conectando…",
     "open": "Conectado.",
-    "waiting": "Se ha perdido la conexión. Reintentando en {{seconds}} s…",
+    "waiting": "Se perdió la conexión. Reintentando en {{seconds}} s…",
     "closed": {
       "replaced": "Esta sala está abierta en otra pestaña o en otro dispositivo.",
-      "expired": "Esta sala se ha cerrado tras dos horas sin jugar.",
-      "kicked": "El anfitrión te ha sacado de esta sala.",
+      "expired": "Esta sala se cerró tras dos horas sin jugar.",
+      "kicked": "El anfitrión te sacó de esta sala.",
       "unknown-room": "No hay ninguna sala con este código.",
-      "bad-token": "Este dispositivo ya no puede volver a entrar en esa sala.",
+      "bad-token": "Este dispositivo ya no puede volver a entrar a esa sala.",
       "room-full": "Esta sala está llena.",
-      "left": "Has salido de la sala."
+      "left": "Saliste de la sala."
     }
   },
   "api": {
     "network": "No se puede conectar con el servidor de salas.",
     "rate-limited": "Demasiadas salas nuevas desde aquí. Vuelve a intentarlo en {{minutes}} min.",
-    "other": "Algo ha salido mal ({{code}})."
+    "other": "Algo salió mal ({{code}})."
   },
   "home": {
     "name": "Escribe tu nombre",
@@ -40,9 +40,9 @@
   },
   "lobby": {
     "invite": "Invitar a jugadores",
-    "qr": "Código QR del enlace para unirse",
-    "copy": "Copiar enlace",
-    "copied": "Enlace copiado",
+    "qr": "Código QR del link para unirse",
+    "copy": "Copiar link",
+    "copied": "Link copiado",
     "team": {
       "blue": "Azul",
       "orange": "Naranja"
@@ -79,7 +79,7 @@
     },
     "remove": "Expulsar",
     "removePlayer": "Expulsar a {{name}}",
-    "settings": "Ajustes",
+    "settings": "Configuración",
     "board": "Tablero",
     "boardSize": {
       "4x5": "20 cartas (4×5)",
@@ -103,7 +103,8 @@
       "science": "Ciencia",
       "arts": "Arte y música",
       "sport": "Deporte y juegos",
-      "tales": "Cuentos y fantasía"
+      "tales": "Cuentos y fantasía",
+      "christmas26": "Navidad26"
     },
     "difficulty": "Dificultad",
     "difficulties": {
@@ -128,7 +129,7 @@
       "bot-guesser": "Un bot está adivinando por ese equipo.",
       "not-host": "Solo el anfitrión puede hacer eso.",
       "game-running": "La partida ya está en curso.",
-      "no-such-player": "Ese jugador se ha ido.",
+      "no-such-player": "Ese jugador se fue.",
       "bad-hinters": "Cada equipo necesita un Guía.",
       "no-guesser": "Cada equipo necesita al menos un Adivinador.",
       "too-many-guessers": "Un equipo puede tener como máximo cinco Adivinadores.",
@@ -143,7 +144,7 @@
       "lobby": "La sala de espera: cada equipo elige un Guía y sus Adivinadores, y el anfitrión empieza la partida.",
       "hinter": "El Guía ve el mapa, escribe una palabra y elige el número.",
       "guesser": "Un Adivinador ve la pista, elige una carta y la revela.",
-      "board": "Una tele o un portátil puede mostrar el tablero a todo el grupo.",
+      "board": "Una tele o una laptop puede mostrar el tablero a todo el grupo.",
       "end": "El final: se muestra todo el mapa, con todas las pistas de la partida."
     },
     "idea": {
@@ -164,7 +165,7 @@
       "oneWord": "Tiene que ser una sola palabra.",
       "notOnBoard": "No puede ser una de las palabras que siguen en el tablero, ni parte de una.",
       "guess": "Los Adivinadores lo hablan entre ellos y revelan cartas una a una.",
-      "own": "Carta de tu equipo: ¡bien! Podéis seguir si queréis.",
+      "own": "Carta de tu equipo: ¡bien! Pueden seguir si quieren.",
       "neutral": "Neutral: se acaba el turno.",
       "other": "Carta del otro equipo: cuenta para ellos, y se acaba el turno.",
       "trap": "La trampa: tu equipo pierde.",
@@ -176,7 +177,7 @@
     },
     "bots": {
       "title": "Jugar con bots",
-      "text": "Cualquier lugar puede ser de un bot. Los bots piensan en asociaciones de palabras que han aprendido de muchísimos textos, así que sus pistas pueden ser bastante literales. Los bots fáciles juegan seguro y despacio; los difíciles unen más cartas y se arriesgan más. En Práctica juegas con un bot de compañero contra un equipo de bots."
+      "text": "Cualquier lugar puede ser de un bot. Los bots piensan en asociaciones de palabras que aprendieron de muchísimos textos, así que sus pistas pueden ser bastante literales. Los bots fáciles juegan seguro y despacio; los difíciles unen más cartas y se arriesgan más. En Práctica juegas con un bot de compañero contra un equipo de bots."
     },
     "tips": {
       "title": "Buenas pistas",
@@ -188,7 +189,7 @@
   "board": {
     "badge": "Pantalla de tablero",
     "host": "Anfitrión: {{name}}",
-    "scan": "Escanead el código con el móvil para uniros.",
+    "scan": "Escaneen el código con su celular para unirse.",
     "full": "Esta sala ya tiene tres pantallas de tablero."
   },
   "tv": {
@@ -197,12 +198,12 @@
     "open": "Abrir en TV",
     "steps": {
       "title": "Cómo abrirlo en un televisor:",
-      "phone": "En tu móvil:",
+      "phone": "En tu celular:",
       "create": "Crea una sala y mira su código.",
       "tv": "En el navegador del televisor:",
-      "go": "Entra en {{address}}",
+      "go": "Entra a {{address}}",
       "type": "Escribe el código de sala en el campo de código para TV.",
-      "press": "Pulsa el botón «Abrir en TV»."
+      "press": "Presiona el botón «Abrir en TV»."
     }
   },
   "credits": {
@@ -217,25 +218,25 @@
     "title": "Apoyar al autor",
     "close": "Cerrar",
     "scan": "Escanea para ver formas de apoyar",
-    "panelQr": "Código QR que abre «Apoyar al autor» en tu móvil",
+    "panelQr": "Código QR que abre «Apoyar al autor» en tu celular",
     "copyPayId": "Copiar PayID",
     "copyAddress": "Copiar dirección",
     "copied": "Copiado",
     "selected": "Seleccionado: cópialo",
-    "voluntary": "Un regalo voluntario y único: no debes nada y no se desbloquea nada. Pagas en su sitio web o en tu propio monedero o app del banco, no en este juego.",
+    "voluntary": "Un regalo voluntario y único: no debes nada y no se desbloquea nada. Pagas en su sitio web o en tu propia billetera o app del banco, no en este juego.",
     "payid": {
       "note": "En Australia",
-      "hint": "En la app de tu banco, elige pagar a un PayID, pega esta dirección e indica cualquier importe. Tu banco muestra el nombre de la cuenta antes de que confirmes."
+      "hint": "En la app de tu banco, elige pagar a un PayID, pega esta dirección e ingresa cualquier monto. Tu banco muestra el nombre de la cuenta antes de que confirmes."
     },
     "sponsors": {
       "open": "Abrir GitHub Sponsors",
       "hint": "Elige un nivel de pago único (One-time)."
     },
     "lightning": {
-      "note": "Cualquier monedero Lightning",
-      "open": "Abrir en el monedero",
+      "note": "Cualquier billetera Lightning",
+      "open": "Abrir en la billetera",
       "qr": "Código QR",
-      "hint": "Escanea el código con la app de tu monedero o copia la dirección en ella."
+      "hint": "Escanea el código con tu app de billetera o copia la dirección en ella."
     },
     "kofi": "Apóyame en Ko-fi",
     "paypal": {
@@ -310,12 +311,12 @@
     },
     "won": {
       "blue": {
-        "all-found": "Gana Azul: ha encontrado todas sus palabras.",
-        "trap": "Gana Azul: Naranja ha revelado la trampa."
+        "all-found": "Gana Azul: encontró todas sus palabras.",
+        "trap": "Gana Azul: Naranja reveló la trampa."
       },
       "orange": {
-        "all-found": "Gana Naranja: ha encontrado todas sus palabras.",
-        "trap": "Gana Naranja: Azul ha revelado la trampa."
+        "all-found": "Gana Naranja: encontró todas sus palabras.",
+        "trap": "Gana Naranja: Azul reveló la trampa."
       }
     },
     "log": "Historial",
@@ -333,7 +334,7 @@
       "same-as-card": "La pista no puede ser una palabra del tablero: {{word}}.",
       "contains-card": "La pista no puede contener una palabra del tablero: {{word}}.",
       "inside-card": "La pista no puede ser parte de una palabra del tablero: {{word}}.",
-      "game-over": "La partida ha terminado.",
+      "game-over": "La partida terminó.",
       "wrong-phase": "Eso no se puede hacer ahora.",
       "bad-count": "El número debe ser del 1 al 9.",
       "bad-card": "Esa carta no está en el tablero.",
