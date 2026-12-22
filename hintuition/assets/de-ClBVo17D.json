@@ -1,0 +1,343 @@
+{
+  "app": {
+    "name": "Hintuition",
+    "tagline": "Zwei Teams. Ein-Wort-Tipps. Finde deine Wörter, meide die Falle."
+  },
+  "socket": {
+    "idle": "Nicht verbunden.",
+    "connecting": "Verbinde…",
+    "open": "Verbunden.",
+    "waiting": "Verbindung verloren. Neuer Versuch in {{seconds}} s…",
+    "closed": {
+      "replaced": "Dieser Raum ist in einem anderen Tab oder auf einem anderen Gerät offen.",
+      "expired": "Dieser Raum wurde nach zwei Stunden ohne Spiel geschlossen.",
+      "kicked": "Der Gastgeber hat dich aus dem Raum entfernt.",
+      "unknown-room": "Es gibt keinen Raum mit diesem Code.",
+      "bad-token": "Dieses Gerät kann dem Raum nicht mehr beitreten.",
+      "room-full": "Dieser Raum ist voll.",
+      "left": "Du hast den Raum verlassen."
+    }
+  },
+  "api": {
+    "network": "Der Raumserver ist nicht erreichbar.",
+    "rate-limited": "Zu viele neue Räume von hier. Versuch es in {{minutes}} Min. noch einmal.",
+    "other": "Etwas ist schiefgelaufen ({{code}})."
+  },
+  "home": {
+    "name": "Dein Name",
+    "create": "Raum erstellen",
+    "code": "Raumcode",
+    "join": "Beitreten",
+    "practice": "Mit Bots üben (bald)",
+    "language": "Sprache",
+    "needName": "Gib zuerst deinen Namen ein.",
+    "badCode": "Ein Raumcode hat fünf Buchstaben, ohne Vokale."
+  },
+  "room": {
+    "title": "Raum {{code}}",
+    "away": "{{name}} (abwesend)",
+    "leave": "Verlassen"
+  },
+  "lobby": {
+    "invite": "Spieler einladen",
+    "qr": "QR-Code des Beitrittslinks",
+    "copy": "Link kopieren",
+    "copied": "Link kopiert",
+    "team": {
+      "blue": "Blau",
+      "orange": "Orange"
+    },
+    "role": {
+      "hinter": "Tippgeber",
+      "guesser": "Rater"
+    },
+    "takeSeat": "Hinsetzen",
+    "sit": {
+      "blue": {
+        "hinter": "Tippgeber von Blau werden",
+        "guesser": "Den Ratern von Blau beitreten"
+      },
+      "orange": {
+        "hinter": "Tippgeber von Orange werden",
+        "guesser": "Den Ratern von Orange beitreten"
+      }
+    },
+    "you": "(du)",
+    "leaveSeat": "Aufstehen",
+    "unseated": "Noch ohne Platz",
+    "move": "Umsetzen…",
+    "movePlayer": "{{name}} umsetzen",
+    "target": {
+      "blue": {
+        "hinter": "Tippgeber Blau",
+        "guesser": "Rater Blau"
+      },
+      "orange": {
+        "hinter": "Tippgeber Orange",
+        "guesser": "Rater Orange"
+      }
+    },
+    "remove": "Entfernen",
+    "removePlayer": "{{name}} entfernen",
+    "settings": "Einstellungen",
+    "board": "Spielfeld",
+    "boardSize": {
+      "4x5": "20 Karten (4×5)",
+      "5x5": "25 Karten (5×5)"
+    },
+    "wordLang": "Sprache der Wörter",
+    "beta": "Beta",
+    "theme": "Thema",
+    "secondTheme": "Zweites Thema",
+    "allWords": "Alle Wörter",
+    "themes": {
+      "animals": "Tiere",
+      "plants": "Pflanzen",
+      "food": "Essen",
+      "home": "Zuhause",
+      "body": "Körper und Kleidung",
+      "jobs": "Berufe",
+      "places": "Orte",
+      "transport": "Verkehr",
+      "earth": "Erde und Himmel",
+      "science": "Wissenschaft",
+      "arts": "Kunst und Musik",
+      "sport": "Sport und Spiel",
+      "tales": "Märchen und Fantasy"
+    },
+    "difficulty": "Schwierigkeit",
+    "difficulties": {
+      "easy": "Leicht",
+      "normal": "Normal",
+      "hard": "Schwer"
+    },
+    "difficultyHelp": {
+      "easy": "Leicht: Die Wörter jedes Teams haben mehr gemeinsam.",
+      "normal": "Normal: Die Wörter werden zufällig verteilt.",
+      "hard": "Schwer: Wörter, die zusammenpassen, werden auf beide Teams verteilt."
+    },
+    "hintSec": "Tippzeit",
+    "guessSec": "Ratezeit",
+    "timerOff": "Aus",
+    "timerSeconds": "{{seconds}} s",
+    "start": "Spiel starten",
+    "waitForHost": "Der Gastgeber startet das Spiel.",
+    "error": {
+      "seat-taken": "Dieser Platz ist besetzt.",
+      "team-full": "Dieses Team hat schon fünf Rater.",
+      "bot-guesser": "Für dieses Team rät ein Bot.",
+      "not-host": "Das kann nur der Gastgeber.",
+      "game-running": "Das Spiel läuft schon.",
+      "no-such-player": "Dieser Spieler ist gegangen.",
+      "bad-hinters": "Jedes Team braucht einen Tippgeber.",
+      "no-guesser": "Jedes Team braucht mindestens einen Rater.",
+      "too-many-guessers": "Ein Team kann höchstens fünf Rater haben.",
+      "mixed-guessers": "Ein Bot-Rater kann nicht zusammen mit anderen raten.",
+      "no-human": "Mindestens ein Platz muss mit einem Menschen besetzt sein."
+    }
+  },
+  "howto": {
+    "title": "So wird gespielt",
+    "detail": "Im Detail",
+    "shots": {
+      "lobby": "Die Lobby: Jedes Team wählt einen Tippgeber und seine Rater, dann startet der Gastgeber das Spiel.",
+      "hinter": "Der Tippgeber sieht den Plan, gibt ein Wort ein und stellt die Zahl ein.",
+      "guesser": "Ein Rater sieht den Tipp, wählt eine Karte und deckt sie auf.",
+      "board": "Ein Fernseher oder Laptop kann das Spielfeld für alle sichtbar zeigen.",
+      "end": "Das Ende: Der ganze Plan wird gezeigt, mit allen Tipps des Spiels."
+    },
+    "idea": {
+      "title": "Die Idee",
+      "text": "Zwei Teams, Blau und Orange, suchen um die Wette ihre eigenen Wörter auf einem gemeinsamen Spielfeld. Jedes Team hat einen Tippgeber, der sieht, welche Wörter zu welchem Team gehören. Alle anderen im Team sind Rater. Der Tippgeber darf nur ein Wort und eine Zahl sagen."
+    },
+    "board": {
+      "title": "Das Spielfeld",
+      "size": "Ein Raster aus Wortkarten: 20 (4×5) oder 25 (5×5). Darunter verstecken sich:",
+      "team": "Blaue Karten ● und orange Karten ■. Das Team, das beginnt, hat eine Karte mehr.",
+      "neutral": "Neutrale Karten, die niemandem gehören.",
+      "trap": "Eine Falle ✕. Ein Team, das die Falle aufdeckt, verliert sofort.",
+      "map": "Nur die Tippgeber sehen den Plan, der zeigt, welche Karte zu wem gehört."
+    },
+    "turn": {
+      "title": "Ein Zug",
+      "hint": "Der Tippgeber gibt ein Wort und eine Zahl ein, zum Beispiel „Meer 2“. Das Wort passt zu einigen Karten des eigenen Teams; die Zahl sagt, zu wie vielen.",
+      "oneWord": "Es muss ein einzelnes Wort sein.",
+      "notOnBoard": "Es darf keins der Wörter sein, die noch auf dem Spielfeld liegen, und auch kein Teil davon.",
+      "guess": "Die Rater beraten sich und decken die Karten einzeln auf.",
+      "own": "Karte deines Teams: Gut, mach weiter, wenn du willst.",
+      "neutral": "Neutral: Dein Zug endet.",
+      "other": "Karte des anderen Teams: Sie zählt für die anderen, und dein Zug endet.",
+      "trap": "Die Falle: Dein Team verliert.",
+      "limit": "Die Rater müssen mindestens eine Karte aufdecken. Danach dürfen sie jederzeit aufhören, und sie können höchstens Zahl + 1 Karten aufdecken. Die zusätzliche Karte ist zum Nachholen eines früheren Tipps da."
+    },
+    "winning": {
+      "title": "Gewinnen",
+      "text": "Dein Team gewinnt, wenn zuerst alle seine Karten aufgedeckt sind, auch wenn das andere Team die letzte davon aufdeckt. Oder sofort, wenn das andere Team die Falle aufdeckt."
+    },
+    "bots": {
+      "title": "Mit Bots spielen",
+      "text": "Jeder Platz kann ein Bot sein. Bots denken in Wortassoziationen, die sie aus sehr viel Text gelernt haben, deshalb sind ihre Tipps manchmal recht wörtlich. Auf Leicht spielen Bots sicher und langsam; auf Schwer verbinden sie mehr Karten und gehen mehr Risiko ein. Beim Üben spielst du mit einem Bot als Partner gegen ein Bot-Team."
+    },
+    "tips": {
+      "title": "Gute Tipps",
+      "safe": "Such ein Wort, das zu deinen Karten passt und zu nichts Gefährlichem, vor allem nicht zur Falle.",
+      "risk": "Größere Zahlen sind schneller, aber riskanter.",
+      "quiet": "Erklären, Zeigen und Grimassen sind nicht erlaubt: Der Tipp ist das Wort und die Zahl, sonst nichts."
+    }
+  },
+  "board": {
+    "badge": "Spielfeld-Bildschirm",
+    "host": "Gastgeber: {{name}}",
+    "scan": "Scanne den Code mit deinem Handy, um beizutreten.",
+    "full": "Dieser Raum hat schon drei Spielfeld-Bildschirme."
+  },
+  "tv": {
+    "code": "Raumcode",
+    "hint": "Raumcode eingeben",
+    "open": "TV öffnen",
+    "steps": {
+      "title": "So öffnest du es auf einem Fernseher:",
+      "phone": "Auf deinem Handy:",
+      "create": "Erstelle einen Raum und sieh dir den Raumcode an.",
+      "tv": "Im Browser deines Fernsehers:",
+      "go": "Öffne {{address}}",
+      "type": "Gib den Raumcode in das TV-Code-Feld ein.",
+      "press": "Drück auf „TV öffnen“."
+    }
+  },
+  "credits": {
+    "title": "Credits",
+    "back": "Zurück",
+    "licence": "Hintuition ist freie Software unter der GNU AGPL, Version 3.",
+    "libraries": "Verwendete Bibliotheken",
+    "data": "Verwendete Wortdaten"
+  },
+  "support": {
+    "open": "Unterstützen",
+    "title": "Autor unterstützen",
+    "close": "Schließen",
+    "scan": "Scanne, um zu sehen, wie du etwas geben kannst",
+    "panelQr": "QR-Code, der das Fenster „Autor unterstützen“ auf deinem Handy öffnet",
+    "copyPayId": "PayID kopieren",
+    "copyAddress": "Adresse kopieren",
+    "copied": "Kopiert",
+    "selected": "Markiert: jetzt kopieren",
+    "voluntary": "Ein freiwilliges, einmaliges Geschenk: Du schuldest nichts, und nichts wird freigeschaltet. Du zahlst auf der Seite des Anbieters oder in deiner eigenen Wallet- oder Banking-App, nicht in diesem Spiel.",
+    "payid": {
+      "note": "In Australien",
+      "hint": "Wähle in deiner Banking-App die Zahlung an eine PayID, füge diese Adresse ein und gib einen beliebigen Betrag ein. Deine Bank zeigt den Kontonamen, bevor du bestätigst."
+    },
+    "sponsors": {
+      "open": "GitHub Sponsors öffnen",
+      "hint": "Wähle eine einmalige Stufe (One-time)."
+    },
+    "lightning": {
+      "note": "Jede Lightning-Wallet",
+      "open": "In der Wallet öffnen",
+      "qr": "QR-Code",
+      "hint": "Scanne den Code mit deiner Wallet-App oder kopiere die Adresse hinein."
+    },
+    "kofi": "Unterstütze mich auf Ko-fi",
+    "paypal": {
+      "hint": "Ein einmaliges Geschenk von 20 US-Dollar, per PayPal oder Karte."
+    }
+  },
+  "game": {
+    "left": "noch {{count}}",
+    "leftLabel": {
+      "blue_one": "Blau hat noch {{count}} Karte",
+      "blue_other": "Blau hat noch {{count}} Karten",
+      "orange_one": "Orange hat noch {{count}} Karte",
+      "orange_other": "Orange hat noch {{count}} Karten"
+    },
+    "turn": {
+      "blue": "Blau ist dran",
+      "orange": "Orange ist dran"
+    },
+    "phase": {
+      "hint": "Tippen",
+      "guess": "Raten"
+    },
+    "you": {
+      "blue": {
+        "hinter": "Du: Tippgeber Blau",
+        "guesser": "Du: Rater Blau"
+      },
+      "orange": {
+        "hinter": "Du: Tippgeber Orange",
+        "guesser": "Du: Rater Orange"
+      },
+      "none": "Du schaust zu"
+    },
+    "board": "Das Spielfeld",
+    "card": {
+      "blue": "{{word}}, Blau",
+      "orange": "{{word}}, Orange",
+      "neutral": "{{word}}, neutral",
+      "trap": "{{word}}, die Falle",
+      "notFound": "{{label}}. Nicht gefunden",
+      "picked": "{{label}}. Gewählt von {{names}}"
+    },
+    "timer": "noch {{seconds}} s",
+    "hint": "Tipp",
+    "hintFrom": {
+      "blue": "Tipp von Blau",
+      "orange": "Tipp von Orange"
+    },
+    "hintLine": "{{word}} · {{count}}",
+    "guessesLeft_one": "noch {{count}} Versuch",
+    "guessesLeft_other": "noch {{count}} Versuche",
+    "hintWord": "Tippwort",
+    "count": "Zahl",
+    "less": "Eins weniger",
+    "more": "Eins mehr",
+    "send": "Senden",
+    "reveal": "Aufdecken",
+    "endTurn": "Zug beenden",
+    "pickFirst": "Tippe auf eine Karte, um sie zu wählen, und deck sie dann auf.",
+    "waitHint": {
+      "blue": "Warte auf den Tipp von Blau…",
+      "orange": "Warte auf den Tipp von Orange…"
+    },
+    "waitGuess": {
+      "blue": "Blau rät…",
+      "orange": "Orange rät…"
+    },
+    "won": {
+      "blue": {
+        "all-found": "Blau gewinnt: alle eigenen Wörter gefunden.",
+        "trap": "Blau gewinnt: Orange hat die Falle aufgedeckt."
+      },
+      "orange": {
+        "all-found": "Orange gewinnt: alle eigenen Wörter gefunden.",
+        "trap": "Orange gewinnt: Blau hat die Falle aufgedeckt."
+      }
+    },
+    "log": "Verlauf",
+    "aimedAt": "Gemeint: {{cards}}",
+    "playAgain": "Neues Spiel",
+    "swapTeams": "Teams tauschen",
+    "waitRematch": "Warte, bis der Gastgeber ein neues Spiel startet.",
+    "noHints": "Noch keine Tipps.",
+    "error": {
+      "empty": "Gib ein Tippwort ein.",
+      "has-space": "Der Tipp muss ein einzelnes Wort sein, ohne Leerzeichen.",
+      "too-long": "Dieser Tipp ist zu lang.",
+      "has-digit": "Der Tipp darf keine Ziffern enthalten.",
+      "bad-char": "Nur Buchstaben, dazwischen höchstens ein Bindestrich oder Apostroph.",
+      "same-as-card": "Der Tipp darf kein Wort auf dem Spielfeld sein: {{word}}.",
+      "contains-card": "Der Tipp darf kein Wort auf dem Spielfeld enthalten: {{word}}.",
+      "inside-card": "Der Tipp darf kein Teil eines Worts auf dem Spielfeld sein: {{word}}.",
+      "game-over": "Das Spiel ist vorbei.",
+      "wrong-phase": "Das geht gerade nicht.",
+      "bad-count": "Die Zahl muss zwischen 1 und 9 liegen.",
+      "bad-card": "Diese Karte liegt nicht auf dem Spielfeld.",
+      "already-revealed": "Diese Karte ist schon aufgedeckt.",
+      "no-reveal-yet": "Deck mindestens eine Karte auf, bevor du den Zug beendest.",
+      "not-your-team": "Das andere Team ist dran.",
+      "wrong-role": "Das ist nicht die Aufgabe deiner Rolle.",
+      "not-seated": "Nur Spieler mit einem Platz können mitspielen.",
+      "no-game": "Es läuft kein Spiel."
+    }
+  }
+}

@@ -1,0 +1,348 @@
+{
+  "app": {
+    "name": "Hintuition",
+    "tagline": "Dois times. Dicas de uma palavra. Encontre suas palavras e fuja da armadilha."
+  },
+  "socket": {
+    "idle": "Sem conexão.",
+    "connecting": "Conectando…",
+    "open": "Conectado.",
+    "waiting": "Conexão perdida. Tentando de novo em {{seconds}} s…",
+    "closed": {
+      "replaced": "Esta sala está aberta em outra aba ou em outro aparelho.",
+      "expired": "Esta sala fechou depois de duas horas sem nenhuma jogada.",
+      "kicked": "O anfitrião tirou você desta sala.",
+      "unknown-room": "Não existe sala com este código.",
+      "bad-token": "Este aparelho não pode mais voltar para aquela sala.",
+      "room-full": "Esta sala está cheia.",
+      "left": "Você saiu da sala."
+    }
+  },
+  "api": {
+    "network": "Não foi possível acessar o servidor das salas.",
+    "rate-limited": "Muitas salas novas criadas daqui. Tente de novo em {{minutes}} min.",
+    "other": "Algo deu errado ({{code}})."
+  },
+  "home": {
+    "name": "Digite seu nome",
+    "create": "Criar sala",
+    "code": "Código da sala",
+    "join": "Entrar",
+    "practice": "Treinar com bots (em breve)",
+    "language": "Idioma",
+    "needName": "Digite seu nome primeiro.",
+    "badCode": "O código da sala tem cinco letras, sem vogais."
+  },
+  "room": {
+    "title": "Sala {{code}}",
+    "away": "{{name}} (ausente)",
+    "leave": "Sair"
+  },
+  "lobby": {
+    "invite": "Convidar jogadores",
+    "qr": "QR code do link para entrar",
+    "copy": "Copiar link",
+    "copied": "Link copiado",
+    "team": {
+      "blue": "Azul",
+      "orange": "Laranja"
+    },
+    "role": {
+      "hinter": "Guia",
+      "guesser": "Adivinhos"
+    },
+    "takeSeat": "Sentar aqui",
+    "sit": {
+      "blue": {
+        "hinter": "Ser o Guia do Azul",
+        "guesser": "Adivinhar pelo Azul"
+      },
+      "orange": {
+        "hinter": "Ser o Guia do Laranja",
+        "guesser": "Adivinhar pelo Laranja"
+      }
+    },
+    "you": "(você)",
+    "leaveSeat": "Levantar",
+    "unseated": "Ainda sem lugar",
+    "move": "Mover para…",
+    "movePlayer": "Mover {{name}}",
+    "target": {
+      "blue": {
+        "hinter": "Guia do Azul",
+        "guesser": "Adivinho do Azul"
+      },
+      "orange": {
+        "hinter": "Guia do Laranja",
+        "guesser": "Adivinho do Laranja"
+      }
+    },
+    "remove": "Remover",
+    "removePlayer": "Remover {{name}}",
+    "settings": "Ajustes",
+    "board": "Tabuleiro",
+    "boardSize": {
+      "4x5": "20 cartas (4×5)",
+      "5x5": "25 cartas (5×5)"
+    },
+    "wordLang": "Idioma das palavras",
+    "beta": "beta",
+    "theme": "Tema",
+    "secondTheme": "Segundo tema",
+    "allWords": "Todas as palavras",
+    "themes": {
+      "animals": "Animais",
+      "plants": "Plantas",
+      "food": "Comida",
+      "home": "Casa",
+      "body": "Corpo e roupas",
+      "jobs": "Profissões",
+      "places": "Lugares",
+      "transport": "Transporte",
+      "earth": "Terra e céu",
+      "science": "Ciência",
+      "arts": "Arte e música",
+      "sport": "Esportes e jogos",
+      "tales": "Contos e fantasia"
+    },
+    "difficulty": "Dificuldade",
+    "difficulties": {
+      "easy": "Fácil",
+      "normal": "Normal",
+      "hard": "Difícil"
+    },
+    "difficultyHelp": {
+      "easy": "Fácil: as palavras de cada time têm mais em comum.",
+      "normal": "Normal: as palavras são distribuídas ao acaso.",
+      "hard": "Difícil: palavras que combinam ficam divididas entre os times."
+    },
+    "hintSec": "Tempo da dica",
+    "guessSec": "Tempo dos palpites",
+    "timerOff": "Sem limite",
+    "timerSeconds": "{{seconds}} s",
+    "start": "Começar jogo",
+    "waitForHost": "O anfitrião começa o jogo.",
+    "error": {
+      "seat-taken": "Esse lugar está ocupado.",
+      "team-full": "Esse time já tem cinco Adivinhos.",
+      "bot-guesser": "Um bot está adivinhando por esse time.",
+      "not-host": "Só o anfitrião pode fazer isso.",
+      "game-running": "O jogo já está em andamento.",
+      "no-such-player": "Esse jogador já saiu.",
+      "bad-hinters": "Cada time precisa de um Guia.",
+      "no-guesser": "Cada time precisa de pelo menos um Adivinho.",
+      "too-many-guessers": "Um time pode ter no máximo cinco Adivinhos.",
+      "mixed-guessers": "Um bot Adivinho não pode adivinhar junto com pessoas.",
+      "no-human": "Pelo menos um lugar precisa ser de uma pessoa."
+    }
+  },
+  "howto": {
+    "title": "Como jogar",
+    "detail": "Em detalhes",
+    "shots": {
+      "lobby": "A sala de espera: cada time escolhe um Guia e os Adivinhos, e o anfitrião começa o jogo.",
+      "hinter": "O Guia vê o mapa, digita uma palavra e escolhe o número.",
+      "guesser": "Um Adivinho vê a dica, escolhe uma carta e a revela.",
+      "board": "Uma TV ou um notebook pode mostrar o tabuleiro para todos na sala.",
+      "end": "O fim: o mapa inteiro aparece, com todas as dicas do jogo."
+    },
+    "idea": {
+      "title": "A ideia",
+      "text": "Dois times, Azul e Laranja, disputam quem acha primeiro as próprias palavras num tabuleiro comum. Cada time tem um Guia, que vê quais palavras são de qual time. Todos os outros do time são Adivinhos. O Guia só pode dizer uma palavra e um número."
+    },
+    "board": {
+      "title": "O tabuleiro",
+      "size": "Uma grade de cartas com palavras: 20 (4×5) ou 25 (5×5). Escondidas entre elas há:",
+      "team": "Cartas azuis ● e cartas laranja ■. O time que começa tem uma carta a mais.",
+      "neutral": "Cartas neutras, que não são de ninguém.",
+      "trap": "Uma armadilha ✕. O time que revelar a armadilha perde na hora.",
+      "map": "Só os Guias veem o mapa de qual carta é de quem."
+    },
+    "turn": {
+      "title": "A vez de cada time",
+      "hint": "O Guia digita uma palavra e um número, por exemplo “mar 2”. A palavra liga algumas cartas do time; o número diz quantas.",
+      "oneWord": "Tem que ser uma palavra só.",
+      "notOnBoard": "Não pode ser uma das palavras que ainda estão no tabuleiro, nem parte de uma delas.",
+      "guess": "Os Adivinhos conversam e revelam as cartas uma de cada vez.",
+      "own": "Carta do seu time: ótimo, continue se quiser.",
+      "neutral": "Neutra: a vez do seu time acaba.",
+      "other": "Carta do outro time: ela conta para eles, e a vez do seu time acaba.",
+      "trap": "A armadilha: seu time perde.",
+      "limit": "Os Adivinhos têm que revelar pelo menos uma carta. Depois disso, podem parar quando quiserem, e podem revelar no máximo o número + 1 cartas. A carta extra serve para recuperar uma dica anterior."
+    },
+    "winning": {
+      "title": "Como ganhar",
+      "text": "Revele primeiro todas as cartas do seu time, mesmo que o outro time revele a última por vocês. Ou ganhe na hora quando o outro time revelar a armadilha."
+    },
+    "bots": {
+      "title": "Jogando com bots",
+      "text": "Qualquer lugar pode ser de um bot. Os bots pensam em associações de palavras que aprenderam com muitos textos, então as dicas deles podem ser bem literais. Bots fáceis jogam com cuidado e devagar; bots difíceis ligam mais cartas e arriscam mais. No Treino, você joga com um bot parceiro contra um time de bots."
+    },
+    "tips": {
+      "title": "Boas dicas",
+      "safe": "Procure uma palavra que combine com suas cartas e não combine com nada perigoso, principalmente com a armadilha.",
+      "risk": "Números maiores são mais rápidos, mas mais arriscados.",
+      "quiet": "Não vale explicar, apontar nem fazer caretas: a dica é a palavra e o número, mais nada."
+    }
+  },
+  "board": {
+    "badge": "Tela do tabuleiro",
+    "host": "Anfitrião: {{name}}",
+    "scan": "Escaneie o código com o celular para entrar.",
+    "full": "Esta sala já tem três telas do tabuleiro."
+  },
+  "tv": {
+    "code": "Código da sala",
+    "hint": "Digite o código da sala",
+    "open": "Abrir na TV",
+    "steps": {
+      "title": "Como abrir numa TV:",
+      "phone": "No celular:",
+      "create": "Crie uma sala e veja o código dela.",
+      "tv": "No navegador da TV:",
+      "go": "Acesse {{address}}",
+      "type": "Digite o código da sala no campo de código da TV.",
+      "press": "Aperte o botão “Abrir na TV”."
+    }
+  },
+  "credits": {
+    "title": "Créditos",
+    "back": "Voltar",
+    "licence": "Hintuition é software livre, sob a GNU AGPL, versão 3.",
+    "libraries": "Bibliotecas que usamos",
+    "data": "Dados de palavras que usamos"
+  },
+  "support": {
+    "open": "Apoiar o autor",
+    "title": "Apoiar o autor",
+    "close": "Fechar",
+    "scan": "Escaneie para ver formas de contribuir",
+    "panelQr": "QR code que abre “Apoiar o autor” no seu celular",
+    "copyPayId": "Copiar PayID",
+    "copyAddress": "Copiar endereço",
+    "copied": "Copiado",
+    "selected": "Selecionado: copie",
+    "voluntary": "Uma doação voluntária e única: você não deve nada e nada é desbloqueado. O pagamento é feito no site deles, ou na sua carteira ou no app do seu banco, não neste jogo.",
+    "payid": {
+      "note": "Na Austrália",
+      "hint": "No app do seu banco, escolha pagar por PayID, cole este endereço e digite qualquer valor. O banco mostra o nome da conta antes de você confirmar."
+    },
+    "sponsors": {
+      "open": "Abrir o GitHub Sponsors",
+      "hint": "Escolha um valor único (One-time)."
+    },
+    "lightning": {
+      "note": "Qualquer carteira Lightning",
+      "open": "Abrir na carteira",
+      "qr": "QR code",
+      "hint": "Escaneie o código com o app da carteira ou copie o endereço para ele."
+    },
+    "kofi": "Me apoie no Ko-fi",
+    "paypal": {
+      "hint": "Uma doação única de US$ 20, pelo PayPal ou cartão."
+    }
+  },
+  "game": {
+    "left_one": "falta {{count}}",
+    "left_many": "faltam {{count}}",
+    "left_other": "faltam {{count}}",
+    "leftLabel": {
+      "blue_one": "Cartas que faltam ao Azul: {{count}}",
+      "blue_many": "Cartas que faltam ao Azul: {{count}}",
+      "blue_other": "Cartas que faltam ao Azul: {{count}}",
+      "orange_one": "Cartas que faltam ao Laranja: {{count}}",
+      "orange_many": "Cartas que faltam ao Laranja: {{count}}",
+      "orange_other": "Cartas que faltam ao Laranja: {{count}}"
+    },
+    "turn": {
+      "blue": "Vez do Azul",
+      "orange": "Vez do Laranja"
+    },
+    "phase": {
+      "hint": "Dica",
+      "guess": "Palpites"
+    },
+    "you": {
+      "blue": {
+        "hinter": "Você: Guia do Azul",
+        "guesser": "Você: Adivinho do Azul"
+      },
+      "orange": {
+        "hinter": "Você: Guia do Laranja",
+        "guesser": "Você: Adivinho do Laranja"
+      },
+      "none": "Você está assistindo"
+    },
+    "board": "O tabuleiro",
+    "card": {
+      "blue": "{{word}}, Azul",
+      "orange": "{{word}}, Laranja",
+      "neutral": "{{word}}, neutra",
+      "trap": "{{word}}, a armadilha",
+      "notFound": "{{label}}. Não encontrada",
+      "picked": "{{label}}. Escolhida por {{names}}"
+    },
+    "timer": "faltam {{seconds}} s",
+    "hint": "Dica",
+    "hintFrom": {
+      "blue": "Dica do Azul",
+      "orange": "Dica do Laranja"
+    },
+    "hintLine": "{{word}} · {{count}}",
+    "guessesLeft_one": "resta {{count}} palpite",
+    "guessesLeft_many": "restam {{count}} palpites",
+    "guessesLeft_other": "restam {{count}} palpites",
+    "hintWord": "Palavra da dica",
+    "count": "Número",
+    "less": "Um a menos",
+    "more": "Um a mais",
+    "send": "Enviar",
+    "reveal": "Revelar carta",
+    "endTurn": "Passar a vez",
+    "pickFirst": "Toque numa carta para escolher, depois revele.",
+    "waitHint": {
+      "blue": "Esperando a dica do Azul…",
+      "orange": "Esperando a dica do Laranja…"
+    },
+    "waitGuess": {
+      "blue": "O Azul está adivinhando…",
+      "orange": "O Laranja está adivinhando…"
+    },
+    "won": {
+      "blue": {
+        "all-found": "Azul vence: achou todas as suas palavras.",
+        "trap": "Azul vence: o Laranja revelou a armadilha."
+      },
+      "orange": {
+        "all-found": "Laranja vence: achou todas as suas palavras.",
+        "trap": "Laranja vence: o Azul revelou a armadilha."
+      }
+    },
+    "log": "Histórico",
+    "aimedAt": "Pensada para: {{cards}}",
+    "playAgain": "Jogar de novo",
+    "swapTeams": "Trocar times",
+    "waitRematch": "Esperando o anfitrião começar um novo jogo.",
+    "noHints": "Nenhuma dica ainda.",
+    "error": {
+      "empty": "Digite a palavra da dica.",
+      "has-space": "A dica tem que ser uma palavra só, sem espaços.",
+      "too-long": "Essa dica é longa demais.",
+      "has-digit": "A dica não pode ter números.",
+      "bad-char": "Use só letras, no máximo com um hífen ou apóstrofo entre elas.",
+      "same-as-card": "A dica não pode ser uma palavra do tabuleiro: {{word}}.",
+      "contains-card": "A dica não pode conter uma palavra do tabuleiro: {{word}}.",
+      "inside-card": "A dica não pode ser parte de uma palavra do tabuleiro: {{word}}.",
+      "game-over": "O jogo acabou.",
+      "wrong-phase": "Isso não pode ser feito agora.",
+      "bad-count": "O número tem que ser de 1 a 9.",
+      "bad-card": "Essa carta não está no tabuleiro.",
+      "already-revealed": "Essa carta já foi revelada.",
+      "no-reveal-yet": "Revele pelo menos uma carta antes de passar a vez.",
+      "not-your-team": "É a vez do outro time.",
+      "wrong-role": "Seu papel não permite essa jogada.",
+      "not-seated": "Só quem está sentado pode jogar.",
+      "no-game": "Nenhum jogo em andamento."
+    }
+  }
+}

@@ -1,0 +1,346 @@
+{
+  "app": {
+    "name": "Hintuition",
+    "tagline": "Deux équipes. Des indices en un mot. Trouve tes mots, évite le piège."
+  },
+  "socket": {
+    "idle": "Non connecté.",
+    "connecting": "Connexion…",
+    "open": "Connecté.",
+    "waiting": "Connexion perdue. Nouvel essai dans {{seconds}} s…",
+    "closed": {
+      "replaced": "Ce salon est ouvert dans un autre onglet ou sur un autre appareil.",
+      "expired": "Ce salon a été fermé après deux heures sans partie.",
+      "kicked": "L’hôte t’a retiré de ce salon.",
+      "unknown-room": "Il n’y a aucun salon avec ce code.",
+      "bad-token": "Cet appareil ne peut plus rejoindre ce salon.",
+      "room-full": "Ce salon est complet.",
+      "left": "Tu as quitté le salon."
+    }
+  },
+  "api": {
+    "network": "Impossible de joindre le serveur des salons.",
+    "rate-limited": "Trop de nouveaux salons depuis ici. Réessaie dans {{minutes}} min.",
+    "other": "Une erreur s’est produite ({{code}})."
+  },
+  "home": {
+    "name": "Écris ton nom",
+    "create": "Créer un salon",
+    "code": "Code du salon",
+    "join": "Rejoindre",
+    "practice": "S’entraîner avec des bots (bientôt)",
+    "language": "Langue",
+    "needName": "Écris d’abord ton nom.",
+    "badCode": "Un code de salon a cinq lettres, sans voyelle."
+  },
+  "room": {
+    "title": "Salon {{code}}",
+    "away": "{{name}} (hors ligne)",
+    "leave": "Quitter"
+  },
+  "lobby": {
+    "invite": "Inviter des joueurs",
+    "qr": "Code QR du lien pour rejoindre",
+    "copy": "Copier le lien",
+    "copied": "Lien copié",
+    "team": {
+      "blue": "Bleus",
+      "orange": "Orange"
+    },
+    "role": {
+      "hinter": "Guide",
+      "guesser": "Devineurs"
+    },
+    "takeSeat": "S’asseoir ici",
+    "sit": {
+      "blue": {
+        "hinter": "Devenir Guide des Bleus",
+        "guesser": "Rejoindre les Devineurs des Bleus"
+      },
+      "orange": {
+        "hinter": "Devenir Guide des Orange",
+        "guesser": "Rejoindre les Devineurs des Orange"
+      }
+    },
+    "you": "(toi)",
+    "leaveSeat": "Se lever",
+    "unseated": "Pas encore de place",
+    "move": "Déplacer vers…",
+    "movePlayer": "Déplacer {{name}}",
+    "target": {
+      "blue": {
+        "hinter": "Guide des Bleus",
+        "guesser": "Devineur des Bleus"
+      },
+      "orange": {
+        "hinter": "Guide des Orange",
+        "guesser": "Devineur des Orange"
+      }
+    },
+    "remove": "Retirer",
+    "removePlayer": "Retirer {{name}}",
+    "settings": "Réglages",
+    "board": "Plateau",
+    "boardSize": {
+      "4x5": "20 cartes (4×5)",
+      "5x5": "25 cartes (5×5)"
+    },
+    "wordLang": "Langue des mots",
+    "beta": "bêta",
+    "theme": "Thème",
+    "secondTheme": "Second thème",
+    "allWords": "Tous les mots",
+    "themes": {
+      "animals": "Animaux",
+      "plants": "Plantes",
+      "food": "Nourriture",
+      "home": "Maison",
+      "body": "Corps et vêtements",
+      "jobs": "Métiers",
+      "places": "Lieux",
+      "transport": "Transports",
+      "earth": "Terre et ciel",
+      "science": "Sciences",
+      "arts": "Art et musique",
+      "sport": "Sport et jeux",
+      "tales": "Contes et légendes"
+    },
+    "difficulty": "Difficulté",
+    "difficulties": {
+      "easy": "Facile",
+      "normal": "Normal",
+      "hard": "Difficile"
+    },
+    "difficultyHelp": {
+      "easy": "Facile : les mots de chaque équipe ont plus de points communs.",
+      "normal": "Normal : les mots sont répartis au hasard.",
+      "hard": "Difficile : les mots qui vont ensemble sont partagés entre les équipes."
+    },
+    "hintSec": "Temps pour l’indice",
+    "guessSec": "Temps pour deviner",
+    "timerOff": "Illimité",
+    "timerSeconds": "{{seconds}} s",
+    "start": "Lancer la partie",
+    "waitForHost": "C’est l’hôte qui lance la partie.",
+    "error": {
+      "seat-taken": "Cette place est prise.",
+      "team-full": "Cette équipe a déjà cinq Devineurs.",
+      "bot-guesser": "Un bot devine pour cette équipe.",
+      "not-host": "Seul l’hôte peut faire ça.",
+      "game-running": "La partie est déjà en cours.",
+      "no-such-player": "Cette personne a quitté le salon.",
+      "bad-hinters": "Chaque équipe a besoin d’un Guide.",
+      "no-guesser": "Chaque équipe a besoin d’au moins un Devineur.",
+      "too-many-guessers": "Une équipe peut avoir au plus cinq Devineurs.",
+      "mixed-guessers": "Un bot Devineur ne peut pas deviner avec des humains.",
+      "no-human": "Au moins une place doit être occupée par une personne."
+    }
+  },
+  "howto": {
+    "title": "Comment jouer",
+    "detail": "En détail",
+    "shots": {
+      "lobby": "Avant la partie : chaque équipe prend un Guide et des Devineurs, puis l’hôte lance la partie.",
+      "hinter": "Le Guide voit le plan, écrit un mot et choisit le nombre.",
+      "guesser": "Un Devineur voit l’indice, choisit une carte et la révèle.",
+      "board": "Une télé ou un ordinateur portable peut afficher le plateau pour toute la pièce.",
+      "end": "La fin : tout le plan est dévoilé, avec tous les indices de la partie."
+    },
+    "idea": {
+      "title": "Le principe",
+      "text": "Deux équipes, les Bleus et les Orange, font la course pour trouver leurs mots sur un plateau commun. Chaque équipe a un Guide, qui voit à quelle équipe appartient chaque mot. Tous les autres joueurs de l’équipe sont des Devineurs. Le Guide n’a le droit de dire qu’un seul mot et un nombre."
+    },
+    "board": {
+      "title": "Le plateau",
+      "size": "Une grille de cartes portant chacune un mot : 20 (4×5) ou 25 (5×5). Parmi elles se cachent :",
+      "team": "Des cartes bleues ● et des cartes orange ■. L’équipe qui commence a une carte de plus.",
+      "neutral": "Des cartes neutres, qui ne sont à personne.",
+      "trap": "Un piège ✕. L’équipe qui révèle le piège perd aussitôt.",
+      "map": "Seuls les Guides voient le plan, qui montre à qui est chaque carte."
+    },
+    "turn": {
+      "title": "Un tour",
+      "hint": "Le Guide écrit un mot et un nombre, par exemple « mer 2 ». Le mot relie des cartes de l’équipe ; le nombre dit combien.",
+      "oneWord": "Ce doit être un seul mot.",
+      "notOnBoard": "Ce ne peut pas être un mot encore sur le plateau, ni une partie de l’un d’eux.",
+      "guess": "Les Devineurs en discutent et révèlent les cartes une à une.",
+      "own": "Une carte de ton équipe : bien joué, continue si tu veux.",
+      "neutral": "Neutre : ton tour s’arrête.",
+      "other": "Une carte de l’autre équipe : elle compte pour eux, et ton tour s’arrête.",
+      "trap": "Le piège : ton équipe perd.",
+      "limit": "Les Devineurs doivent révéler au moins une carte. Ensuite, ils peuvent s’arrêter quand ils veulent, et révéler au plus le nombre + 1 cartes. La carte en plus sert à rattraper un indice précédent."
+    },
+    "winning": {
+      "title": "Gagner",
+      "text": "Révèle toutes les cartes de ton équipe en premier, même si c’est l’autre équipe qui révèle la dernière pour toi. Ou gagne aussitôt quand l’autre équipe révèle le piège."
+    },
+    "bots": {
+      "title": "Jouer avec des bots",
+      "text": "N’importe quelle place peut être prise par un bot. Les bots pensent par associations de mots, apprises dans énormément de textes, donc leurs indices peuvent être assez littéraux. Les bots faciles jouent prudemment et lentement ; les bots difficiles relient plus de cartes et prennent plus de risques. À l’entraînement, tu joues avec un bot comme partenaire contre une équipe de bots."
+    },
+    "tips": {
+      "title": "Les bons indices",
+      "safe": "Choisis un mot qui évoque tes cartes, mais rien de dangereux, et surtout pas le piège.",
+      "risk": "Un grand nombre va plus vite, mais c’est plus risqué.",
+      "quiet": "Interdit d’expliquer, de montrer du doigt ou de faire des grimaces : l’indice, c’est le mot et le nombre, rien d’autre."
+    }
+  },
+  "board": {
+    "badge": "Écran commun",
+    "host": "Hôte : {{name}}",
+    "scan": "Scanne le code avec ton téléphone pour rejoindre.",
+    "full": "Ce salon a déjà trois écrans communs."
+  },
+  "tv": {
+    "code": "Code du salon",
+    "hint": "Écris le code du salon",
+    "open": "Ouvrir sur la télé",
+    "steps": {
+      "title": "Pour ouvrir sur une télé :",
+      "phone": "Sur ton téléphone :",
+      "create": "Crée un salon et regarde son code.",
+      "tv": "Dans le navigateur de la télé :",
+      "go": "Va sur {{address}}",
+      "type": "Écris le code du salon dans la case prévue sur la télé.",
+      "press": "Appuie sur le bouton « Ouvrir sur la télé »."
+    }
+  },
+  "credits": {
+    "title": "Crédits",
+    "back": "Retour",
+    "licence": "Hintuition est un logiciel libre sous licence GNU AGPL, version 3.",
+    "libraries": "Bibliothèques utilisées",
+    "data": "Données de mots utilisées"
+  },
+  "support": {
+    "open": "Soutenir l’auteur",
+    "title": "Soutenir l’auteur",
+    "close": "Fermer",
+    "scan": "Scanne pour voir comment faire un don",
+    "panelQr": "Code QR qui ouvre la fiche « Soutenir l’auteur » sur ton téléphone",
+    "copyPayId": "Copier le PayID",
+    "copyAddress": "Copier l’adresse",
+    "copied": "Copié",
+    "selected": "Sélectionné : copie-le",
+    "voluntary": "Un don libre, en une fois : rien n’est dû et rien ne se débloque. Tu paies sur leur site, ou dans ton propre portefeuille ou ton appli bancaire, pas dans ce jeu.",
+    "payid": {
+      "note": "En Australie",
+      "hint": "Dans ton appli bancaire, choisis de payer vers un PayID, colle cette adresse et saisis le montant de ton choix. Ta banque affiche le nom du titulaire du compte avant que tu confirmes."
+    },
+    "sponsors": {
+      "open": "Ouvrir GitHub Sponsors",
+      "hint": "Choisis un montant unique (One-time)."
+    },
+    "lightning": {
+      "note": "N’importe quel portefeuille Lightning",
+      "open": "Ouvrir le portefeuille",
+      "qr": "Code QR",
+      "hint": "Scanne le code avec ton appli de portefeuille, ou copie l’adresse dedans."
+    },
+    "kofi": "Soutiens-moi sur Ko-fi",
+    "paypal": {
+      "hint": "Un don unique de 20 $ US, par PayPal ou par carte."
+    }
+  },
+  "game": {
+    "left": "{{count}} à trouver",
+    "leftLabel": {
+      "blue_one": "Les Bleus ont encore {{count}} carte à trouver",
+      "blue_many": "Les Bleus ont encore {{count}} cartes à trouver",
+      "blue_other": "Les Bleus ont encore {{count}} cartes à trouver",
+      "orange_one": "Les Orange ont encore {{count}} carte à trouver",
+      "orange_many": "Les Orange ont encore {{count}} cartes à trouver",
+      "orange_other": "Les Orange ont encore {{count}} cartes à trouver"
+    },
+    "turn": {
+      "blue": "Au tour des Bleus",
+      "orange": "Au tour des Orange"
+    },
+    "phase": {
+      "hint": "Indice",
+      "guess": "Recherche"
+    },
+    "you": {
+      "blue": {
+        "hinter": "Toi : Guide des Bleus",
+        "guesser": "Toi : Devineur des Bleus"
+      },
+      "orange": {
+        "hinter": "Toi : Guide des Orange",
+        "guesser": "Toi : Devineur des Orange"
+      },
+      "none": "Tu regardes la partie"
+    },
+    "board": "Le plateau",
+    "card": {
+      "blue": "{{word}}, aux Bleus",
+      "orange": "{{word}}, aux Orange",
+      "neutral": "{{word}}, neutre",
+      "trap": "{{word}}, le piège",
+      "notFound": "{{label}}. Non trouvée",
+      "picked": "{{label}}. Choisie par {{names}}"
+    },
+    "timer": "Encore {{seconds}} s",
+    "hint": "Indice",
+    "hintFrom": {
+      "blue": "Indice des Bleus",
+      "orange": "Indice des Orange"
+    },
+    "hintLine": "{{word}} · {{count}}",
+    "guessesLeft_one": "encore {{count}} essai",
+    "guessesLeft_many": "encore {{count}} essais",
+    "guessesLeft_other": "encore {{count}} essais",
+    "hintWord": "Ton indice",
+    "count": "Nombre",
+    "less": "Un de moins",
+    "more": "Un de plus",
+    "send": "Envoyer",
+    "reveal": "Révéler",
+    "endTurn": "Finir le tour",
+    "pickFirst": "Touche une carte pour la choisir, puis révèle-la.",
+    "waitHint": {
+      "blue": "On attend l’indice des Bleus…",
+      "orange": "On attend l’indice des Orange…"
+    },
+    "waitGuess": {
+      "blue": "Les Bleus cherchent…",
+      "orange": "Les Orange cherchent…"
+    },
+    "won": {
+      "blue": {
+        "all-found": "Les Bleus gagnent : tous leurs mots sont trouvés.",
+        "trap": "Les Bleus gagnent : les Orange ont révélé le piège."
+      },
+      "orange": {
+        "all-found": "Les Orange gagnent : tous leurs mots sont trouvés.",
+        "trap": "Les Orange gagnent : les Bleus ont révélé le piège."
+      }
+    },
+    "log": "Historique",
+    "aimedAt": "Cartes visées : {{cards}}",
+    "playAgain": "Rejouer",
+    "swapTeams": "Échanger les équipes",
+    "waitRematch": "On attend que l’hôte lance une nouvelle partie.",
+    "noHints": "Pas encore d’indice.",
+    "error": {
+      "empty": "Écris ton indice.",
+      "has-space": "L’indice doit être un seul mot, sans espace.",
+      "too-long": "Cet indice est trop long.",
+      "has-digit": "L’indice ne peut pas contenir de chiffres.",
+      "bad-char": "Uniquement des lettres, avec au plus un trait d’union ou une apostrophe entre deux lettres.",
+      "same-as-card": "L’indice ne peut pas être un mot du plateau : {{word}}.",
+      "contains-card": "L’indice ne peut pas contenir un mot du plateau : {{word}}.",
+      "inside-card": "L’indice ne peut pas faire partie d’un mot du plateau : {{word}}.",
+      "game-over": "La partie est terminée.",
+      "wrong-phase": "Ce n’est pas possible pour l’instant.",
+      "bad-count": "Le nombre doit être entre 1 et 9.",
+      "bad-card": "Cette carte n’est pas sur le plateau.",
+      "already-revealed": "Cette carte est déjà révélée.",
+      "no-reveal-yet": "Révèle au moins une carte avant de finir le tour.",
+      "not-your-team": "C’est au tour de l’autre équipe.",
+      "wrong-role": "Ton rôle ne permet pas cette action.",
+      "not-seated": "Seuls les joueurs assis peuvent jouer.",
+      "no-game": "Aucune partie en cours."
+    }
+  }
+}

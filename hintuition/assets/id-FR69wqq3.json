@@ -1,0 +1,340 @@
+{
+  "app": {
+    "name": "Hintuition",
+    "tagline": "Dua tim. Petunjuk satu kata. Temukan kata-katamu, hindari jebakan."
+  },
+  "socket": {
+    "idle": "Tidak terhubung.",
+    "connecting": "Menghubungkan…",
+    "open": "Terhubung.",
+    "waiting": "Koneksi terputus. Mencoba lagi dalam {{seconds}} detik…",
+    "closed": {
+      "replaced": "Ruang ini terbuka di tab lain atau di perangkat lain.",
+      "expired": "Ruang ini ditutup karena dua jam tidak ada permainan.",
+      "kicked": "Tuan rumah mengeluarkanmu dari ruang ini.",
+      "unknown-room": "Tidak ada ruang dengan kode ini.",
+      "bad-token": "Perangkat ini tidak bisa lagi masuk kembali ke ruang itu.",
+      "room-full": "Ruang ini sudah penuh.",
+      "left": "Kamu sudah keluar dari ruang."
+    }
+  },
+  "api": {
+    "network": "Server ruang tidak bisa dihubungi.",
+    "rate-limited": "Terlalu banyak ruang baru dari sini. Coba lagi dalam {{minutes}} menit.",
+    "other": "Terjadi kesalahan ({{code}})."
+  },
+  "home": {
+    "name": "Ketik namamu",
+    "create": "Buat ruang",
+    "code": "Kode ruang",
+    "join": "Gabung",
+    "practice": "Latihan dengan bot (segera hadir)",
+    "language": "Bahasa",
+    "needName": "Ketik namamu dulu.",
+    "badCode": "Kode ruang terdiri dari lima huruf, tanpa huruf vokal."
+  },
+  "room": {
+    "title": "Ruang {{code}}",
+    "away": "{{name}} (tidak aktif)",
+    "leave": "Keluar"
+  },
+  "lobby": {
+    "invite": "Undang pemain",
+    "qr": "Kode QR tautan untuk bergabung",
+    "copy": "Salin tautan",
+    "copied": "Tautan disalin",
+    "team": {
+      "blue": "Biru",
+      "orange": "Oranye"
+    },
+    "role": {
+      "hinter": "Pemberi Petunjuk",
+      "guesser": "Penebak"
+    },
+    "takeSeat": "Duduk di sini",
+    "sit": {
+      "blue": {
+        "hinter": "Jadi Pemberi Petunjuk Biru",
+        "guesser": "Gabung ke Penebak Biru"
+      },
+      "orange": {
+        "hinter": "Jadi Pemberi Petunjuk Oranye",
+        "guesser": "Gabung ke Penebak Oranye"
+      }
+    },
+    "you": "(kamu)",
+    "leaveSeat": "Berdiri",
+    "unseated": "Belum duduk",
+    "move": "Pindahkan ke…",
+    "movePlayer": "Pindahkan {{name}}",
+    "target": {
+      "blue": {
+        "hinter": "Pemberi Petunjuk Biru",
+        "guesser": "Penebak Biru"
+      },
+      "orange": {
+        "hinter": "Pemberi Petunjuk Oranye",
+        "guesser": "Penebak Oranye"
+      }
+    },
+    "remove": "Keluarkan",
+    "removePlayer": "Keluarkan {{name}}",
+    "settings": "Pengaturan",
+    "board": "Papan",
+    "boardSize": {
+      "4x5": "20 kartu (4×5)",
+      "5x5": "25 kartu (5×5)"
+    },
+    "wordLang": "Bahasa kata",
+    "beta": "beta",
+    "theme": "Tema",
+    "secondTheme": "Tema kedua",
+    "allWords": "Semua kata",
+    "themes": {
+      "animals": "Hewan",
+      "plants": "Tumbuhan",
+      "food": "Makanan",
+      "home": "Rumah",
+      "body": "Tubuh dan pakaian",
+      "jobs": "Pekerjaan",
+      "places": "Tempat",
+      "transport": "Transportasi",
+      "earth": "Bumi dan langit",
+      "science": "Sains",
+      "arts": "Seni dan musik",
+      "sport": "Olahraga dan permainan",
+      "tales": "Dongeng dan fantasi"
+    },
+    "difficulty": "Tingkat kesulitan",
+    "difficulties": {
+      "easy": "Mudah",
+      "normal": "Normal",
+      "hard": "Sulit"
+    },
+    "difficultyHelp": {
+      "easy": "Mudah: kata-kata tiap tim lebih banyak kesamaannya.",
+      "normal": "Normal: kata-kata dibagikan secara acak.",
+      "hard": "Sulit: kata-kata yang berkaitan dipisah di antara kedua tim."
+    },
+    "hintSec": "Waktu petunjuk",
+    "guessSec": "Waktu menebak",
+    "timerOff": "Mati",
+    "timerSeconds": "{{seconds}} dtk",
+    "start": "Mulai main",
+    "waitForHost": "Tuan rumah yang memulai permainan.",
+    "error": {
+      "seat-taken": "Kursi itu sudah terisi.",
+      "team-full": "Tim itu sudah punya lima Penebak.",
+      "bot-guesser": "Yang menebak untuk tim itu adalah bot.",
+      "not-host": "Hanya tuan rumah yang bisa melakukannya.",
+      "game-running": "Permainan sudah berjalan.",
+      "no-such-player": "Pemain itu sudah pergi.",
+      "bad-hinters": "Tiap tim butuh satu Pemberi Petunjuk.",
+      "no-guesser": "Tiap tim butuh minimal satu Penebak.",
+      "too-many-guessers": "Satu tim paling banyak punya lima Penebak.",
+      "mixed-guessers": "Penebak bot tidak bisa menebak bersama pemain lain.",
+      "no-human": "Minimal satu kursi harus diisi orang."
+    }
+  },
+  "howto": {
+    "title": "Cara bermain",
+    "detail": "Selengkapnya",
+    "shots": {
+      "lobby": "Lobi: tiap tim memilih Pemberi Petunjuk dan Penebak, lalu tuan rumah memulai permainan.",
+      "hinter": "Pemberi Petunjuk melihat peta, mengetik satu kata, dan memilih angkanya.",
+      "guesser": "Penebak melihat petunjuk, memilih kartu, lalu membukanya.",
+      "board": "TV atau laptop bisa menampilkan papan untuk seisi ruangan.",
+      "end": "Akhir permainan: seluruh peta terlihat, beserta semua petunjuk selama permainan."
+    },
+    "idea": {
+      "title": "Idenya",
+      "text": "Dua tim, Biru dan Oranye, berlomba menemukan kata-kata mereka sendiri di satu papan bersama. Tiap tim punya satu Pemberi Petunjuk, yang bisa melihat kata mana milik tim mana. Anggota tim lainnya adalah Penebak. Pemberi Petunjuk hanya boleh menyebut satu kata dan satu angka."
+    },
+    "board": {
+      "title": "Papan",
+      "size": "Kisi berisi kartu kata: 20 (4×5) atau 25 (5×5). Di antaranya tersembunyi:",
+      "team": "Kartu Biru ● dan kartu Oranye ■. Tim yang jalan duluan punya satu kartu lebih banyak.",
+      "neutral": "Kartu netral, yang bukan milik siapa pun.",
+      "trap": "Satu jebakan ✕. Tim yang membuka jebakan langsung kalah.",
+      "map": "Hanya Pemberi Petunjuk yang melihat peta: kartu mana milik siapa."
+    },
+    "turn": {
+      "title": "Satu giliran",
+      "hint": "Pemberi Petunjuk mengetik satu kata dan satu angka, misalnya “laut 2”. Kata itu menghubungkan beberapa kartu timnya; angkanya menyebut berapa banyak.",
+      "oneWord": "Petunjuk harus satu kata saja.",
+      "notOnBoard": "Petunjuk tidak boleh berupa kata yang masih ada di papan, atau bagian dari kata itu.",
+      "guess": "Para Penebak berdiskusi, lalu membuka kartu satu per satu.",
+      "own": "Kartu timmu: bagus, lanjutkan kalau mau.",
+      "neutral": "Netral: giliranmu selesai.",
+      "other": "Kartu tim lawan: dihitung untuk mereka, dan giliranmu selesai.",
+      "trap": "Jebakan: timmu kalah.",
+      "limit": "Penebak harus membuka paling sedikit satu kartu. Setelah itu mereka boleh berhenti kapan saja, dan paling banyak boleh membuka sebanyak angka + 1 kartu. Kartu tambahan itu untuk mengejar petunjuk sebelumnya."
+    },
+    "winning": {
+      "title": "Menang",
+      "text": "Buka semua kartu timmu lebih dulu, walaupun tim lawan yang membuka kartu terakhirmu. Atau langsung menang saat tim lawan membuka jebakan."
+    },
+    "bots": {
+      "title": "Bermain dengan bot",
+      "text": "Kursi mana pun bisa diisi bot. Bot berpikir lewat asosiasi kata yang mereka pelajari dari banyak sekali teks, jadi petunjuknya bisa cukup harfiah. Bot Mudah bermain aman dan pelan; bot Sulit menghubungkan lebih banyak kartu dan lebih berani mengambil risiko. Di Latihan, kamu bermain bersama rekan bot melawan tim bot."
+    },
+    "tips": {
+      "title": "Petunjuk yang bagus",
+      "safe": "Carilah kata yang cocok dengan kartu-kartumu dan tidak cocok dengan apa pun yang berbahaya, terutama jebakan.",
+      "risk": "Angka yang lebih besar lebih cepat, tapi lebih berisiko.",
+      "quiet": "Kamu tidak boleh menjelaskan, menunjuk, atau memasang raut wajah: petunjuknya hanya kata dan angka, tidak lebih."
+    }
+  },
+  "board": {
+    "badge": "Layar bersama",
+    "host": "Tuan rumah: {{name}}",
+    "scan": "Pindai kode dengan ponselmu untuk bergabung.",
+    "full": "Ruang ini sudah punya tiga layar bersama."
+  },
+  "tv": {
+    "code": "Kode ruang",
+    "hint": "Ketik kode ruang",
+    "open": "Buka TV",
+    "steps": {
+      "title": "Cara membuka di TV:",
+      "phone": "Di ponselmu:",
+      "create": "Buat ruang dan lihat kode ruangnya.",
+      "tv": "Di browser TV-mu:",
+      "go": "Buka {{address}}",
+      "type": "Ketik kode ruang di kotak kode TV.",
+      "press": "Tekan tombol “Buka TV”."
+    }
+  },
+  "credits": {
+    "title": "Kredit",
+    "back": "Kembali",
+    "licence": "Hintuition adalah perangkat lunak bebas dengan lisensi GNU AGPL, versi 3.",
+    "libraries": "Pustaka yang kami pakai",
+    "data": "Data kata yang kami pakai"
+  },
+  "support": {
+    "open": "Dukung Pembuat",
+    "title": "Dukung Pembuat",
+    "close": "Tutup",
+    "scan": "Pindai untuk melihat cara memberi",
+    "panelQr": "Kode QR yang membuka lembar Dukung Pembuat di ponselmu",
+    "copyPayId": "Salin PayID",
+    "copyAddress": "Salin alamat",
+    "copied": "Disalin",
+    "selected": "Terpilih: salin",
+    "voluntary": "Hadiah sukarela, satu kali saja: kamu tidak berutang apa pun dan tidak ada yang terbuka karenanya. Kamu membayar di situs mereka, atau di aplikasi dompet atau bank milikmu sendiri, bukan di dalam permainan ini.",
+    "payid": {
+      "note": "Di Australia",
+      "hint": "Di aplikasi bankmu, pilih bayar ke PayID, tempel alamat ini, lalu masukkan jumlah berapa pun. Bankmu menampilkan nama pemilik rekening sebelum kamu mengonfirmasi."
+    },
+    "sponsors": {
+      "open": "Buka GitHub Sponsors",
+      "hint": "Pilih tingkat sekali bayar (One-time)."
+    },
+    "lightning": {
+      "note": "Dompet Lightning apa pun",
+      "open": "Buka di dompet",
+      "qr": "Kode QR",
+      "hint": "Pindai kode dengan aplikasi dompetmu, atau salin alamatnya ke sana."
+    },
+    "kofi": "Dukung aku di Ko-fi",
+    "paypal": {
+      "hint": "Hadiah satu kali sebesar US$20, lewat PayPal atau kartu."
+    }
+  },
+  "game": {
+    "left": "sisa {{count}}",
+    "leftLabel": {
+      "blue_other": "Biru masih punya {{count}} kartu",
+      "orange_other": "Oranye masih punya {{count}} kartu"
+    },
+    "turn": {
+      "blue": "Giliran Biru",
+      "orange": "Giliran Oranye"
+    },
+    "phase": {
+      "hint": "Memberi petunjuk",
+      "guess": "Menebak"
+    },
+    "you": {
+      "blue": {
+        "hinter": "Kamu: Pemberi Petunjuk Biru",
+        "guesser": "Kamu: Penebak Biru"
+      },
+      "orange": {
+        "hinter": "Kamu: Pemberi Petunjuk Oranye",
+        "guesser": "Kamu: Penebak Oranye"
+      },
+      "none": "Kamu menonton"
+    },
+    "board": "Papan",
+    "card": {
+      "blue": "{{word}}, Biru",
+      "orange": "{{word}}, Oranye",
+      "neutral": "{{word}}, netral",
+      "trap": "{{word}}, jebakan",
+      "notFound": "{{label}}. Tidak ditemukan",
+      "picked": "{{label}}. Dipilih oleh {{names}}"
+    },
+    "timer": "Sisa {{seconds}} dtk",
+    "hint": "Petunjuk",
+    "hintFrom": {
+      "blue": "Petunjuk Biru",
+      "orange": "Petunjuk Oranye"
+    },
+    "hintLine": "{{word}} · {{count}}",
+    "guessesLeft_other": "Sisa {{count}} tebakan",
+    "hintWord": "Kata petunjuk",
+    "count": "Angka",
+    "less": "Kurangi satu",
+    "more": "Tambah satu",
+    "send": "Kirim",
+    "reveal": "Buka kartu",
+    "endTurn": "Akhiri giliran",
+    "pickFirst": "Ketuk kartu untuk memilihnya, lalu buka.",
+    "waitHint": {
+      "blue": "Menunggu petunjuk Biru…",
+      "orange": "Menunggu petunjuk Oranye…"
+    },
+    "waitGuess": {
+      "blue": "Biru sedang menebak…",
+      "orange": "Oranye sedang menebak…"
+    },
+    "won": {
+      "blue": {
+        "all-found": "Biru menang: semua kata mereka ditemukan.",
+        "trap": "Biru menang: Oranye membuka jebakan."
+      },
+      "orange": {
+        "all-found": "Oranye menang: semua kata mereka ditemukan.",
+        "trap": "Oranye menang: Biru membuka jebakan."
+      }
+    },
+    "log": "Riwayat",
+    "aimedAt": "Sasaran: {{cards}}",
+    "playAgain": "Main lagi",
+    "swapTeams": "Tukar tim",
+    "waitRematch": "Menunggu tuan rumah memulai permainan baru.",
+    "noHints": "Belum ada petunjuk.",
+    "error": {
+      "empty": "Ketik kata petunjuk.",
+      "has-space": "Petunjuk harus satu kata, tanpa spasi.",
+      "too-long": "Petunjuk itu terlalu panjang.",
+      "has-digit": "Petunjuk tidak boleh berisi angka.",
+      "bad-char": "Pakai huruf saja, paling banyak dengan tanda hubung atau apostrof di antaranya.",
+      "same-as-card": "Petunjuk tidak boleh sama dengan kata di papan: {{word}}.",
+      "contains-card": "Petunjuk tidak boleh memuat kata di papan: {{word}}.",
+      "inside-card": "Petunjuk tidak boleh menjadi bagian dari kata di papan: {{word}}.",
+      "game-over": "Permainan sudah selesai.",
+      "wrong-phase": "Itu tidak bisa dilakukan sekarang.",
+      "bad-count": "Angkanya harus 1 sampai 9.",
+      "bad-card": "Kartu itu tidak ada di papan.",
+      "already-revealed": "Kartu itu sudah dibuka.",
+      "no-reveal-yet": "Buka paling sedikit satu kartu sebelum mengakhiri giliran.",
+      "not-your-team": "Sekarang giliran tim lawan.",
+      "wrong-role": "Itu bukan langkah untuk peranmu.",
+      "not-seated": "Hanya pemain yang sudah duduk yang bisa bermain.",
+      "no-game": "Tidak ada permainan yang sedang berjalan."
+    }
+  }
+}

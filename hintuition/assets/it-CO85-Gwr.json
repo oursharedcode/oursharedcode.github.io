@@ -1,0 +1,348 @@
+{
+  "app": {
+    "name": "Hintuition",
+    "tagline": "Due squadre. Indizi di una parola. Trova le tue parole, evita la trappola."
+  },
+  "socket": {
+    "idle": "Non connesso.",
+    "connecting": "Connessione…",
+    "open": "Connesso.",
+    "waiting": "Connessione persa. Nuovo tentativo tra {{seconds}} s…",
+    "closed": {
+      "replaced": "Questa stanza è aperta in un’altra scheda o su un altro dispositivo.",
+      "expired": "Questa stanza si è chiusa dopo due ore senza gioco.",
+      "kicked": "L’host ti ha tolto da questa stanza.",
+      "unknown-room": "Non c’è nessuna stanza con questo codice.",
+      "bad-token": "Questo dispositivo non può più rientrare in quella stanza.",
+      "room-full": "Questa stanza è piena.",
+      "left": "Hai lasciato la stanza."
+    }
+  },
+  "api": {
+    "network": "Il server delle stanze non è raggiungibile.",
+    "rate-limited": "Troppe stanze nuove da qui. Riprova tra {{minutes}} min.",
+    "other": "Qualcosa è andato storto ({{code}})."
+  },
+  "home": {
+    "name": "Scrivi il tuo nome",
+    "create": "Crea stanza",
+    "code": "Codice stanza",
+    "join": "Entra",
+    "practice": "Allenati con i bot (in arrivo)",
+    "language": "Lingua",
+    "needName": "Prima scrivi il tuo nome.",
+    "badCode": "Il codice di una stanza ha cinque lettere, senza vocali."
+  },
+  "room": {
+    "title": "Stanza {{code}}",
+    "away": "{{name}} (assente)",
+    "leave": "Esci"
+  },
+  "lobby": {
+    "invite": "Invita giocatori",
+    "qr": "Codice QR del link per entrare",
+    "copy": "Copia link",
+    "copied": "Link copiato",
+    "team": {
+      "blue": "Blu",
+      "orange": "Arancione"
+    },
+    "role": {
+      "hinter": "Suggeritore",
+      "guesser": "Indovini"
+    },
+    "takeSeat": "Siediti qui",
+    "sit": {
+      "blue": {
+        "hinter": "Siediti come Suggeritore Blu",
+        "guesser": "Unisciti agli Indovini Blu"
+      },
+      "orange": {
+        "hinter": "Siediti come Suggeritore Arancione",
+        "guesser": "Unisciti agli Indovini Arancioni"
+      }
+    },
+    "you": "(tu)",
+    "leaveSeat": "Alzati",
+    "unseated": "Ancora senza posto",
+    "move": "Sposta in…",
+    "movePlayer": "Sposta {{name}}",
+    "target": {
+      "blue": {
+        "hinter": "Suggeritore Blu",
+        "guesser": "Indovino Blu"
+      },
+      "orange": {
+        "hinter": "Suggeritore Arancione",
+        "guesser": "Indovino Arancione"
+      }
+    },
+    "remove": "Rimuovi",
+    "removePlayer": "Rimuovi {{name}}",
+    "settings": "Impostazioni",
+    "board": "Tabellone",
+    "boardSize": {
+      "4x5": "20 carte (4×5)",
+      "5x5": "25 carte (5×5)"
+    },
+    "wordLang": "Lingua delle parole",
+    "beta": "beta",
+    "theme": "Tema",
+    "secondTheme": "Secondo tema",
+    "allWords": "Tutte le parole",
+    "themes": {
+      "animals": "Animali",
+      "plants": "Piante",
+      "food": "Cibo",
+      "home": "Casa",
+      "body": "Corpo e vestiti",
+      "jobs": "Mestieri",
+      "places": "Luoghi",
+      "transport": "Trasporti",
+      "earth": "Terra e cielo",
+      "science": "Scienza",
+      "arts": "Arte e musica",
+      "sport": "Sport e giochi",
+      "tales": "Fiabe e fantasia"
+    },
+    "difficulty": "Difficoltà",
+    "difficulties": {
+      "easy": "Facile",
+      "normal": "Normale",
+      "hard": "Difficile"
+    },
+    "difficultyHelp": {
+      "easy": "Facile: le parole di ogni squadra hanno più cose in comune.",
+      "normal": "Normale: le parole sono distribuite a caso.",
+      "hard": "Difficile: le parole che vanno insieme sono divise tra le squadre."
+    },
+    "hintSec": "Tempo per l’indizio",
+    "guessSec": "Tempo per indovinare",
+    "timerOff": "No",
+    "timerSeconds": "{{seconds}} s",
+    "start": "Inizia partita",
+    "waitForHost": "L’host avvia la partita.",
+    "error": {
+      "seat-taken": "Quel posto è occupato.",
+      "team-full": "Quella squadra ha già cinque Indovini.",
+      "bot-guesser": "Per quella squadra indovina un bot.",
+      "not-host": "Solo l’host può farlo.",
+      "game-running": "La partita è già in corso.",
+      "no-such-player": "Quel giocatore è uscito.",
+      "bad-hinters": "Ogni squadra deve avere un Suggeritore.",
+      "no-guesser": "Ogni squadra deve avere almeno un Indovino.",
+      "too-many-guessers": "Una squadra può avere al massimo cinque Indovini.",
+      "mixed-guessers": "Un Indovino bot deve essere l’unico Indovino della squadra.",
+      "no-human": "Almeno un posto deve essere occupato da una persona."
+    }
+  },
+  "howto": {
+    "title": "Come si gioca",
+    "detail": "Nel dettaglio",
+    "shots": {
+      "lobby": "La lobby: ogni squadra sceglie un Suggeritore e degli Indovini, e l’host avvia la partita.",
+      "hinter": "Il Suggeritore vede la mappa, scrive una parola e sceglie il numero.",
+      "guesser": "Un Indovino vede l’indizio, sceglie una carta e la scopre.",
+      "board": "Una TV o un portatile può mostrare il tabellone a tutti i presenti.",
+      "end": "La fine: si vede tutta la mappa, con ogni indizio della partita."
+    },
+    "idea": {
+      "title": "L’idea",
+      "text": "Due squadre, Blu e Arancione, fanno a gara a trovare le proprie parole su un tabellone comune. Ogni squadra ha un Suggeritore, che vede quali parole sono di quale squadra. Tutti gli altri della squadra sono Indovini. Il Suggeritore può dire solo una parola e un numero."
+    },
+    "board": {
+      "title": "Il tabellone",
+      "size": "Una griglia di carte con una parola ciascuna: 20 (4×5) o 25 (5×5). Tra queste sono nascoste:",
+      "team": "Carte Blu ● e carte Arancioni ■. La squadra che inizia ha una carta in più.",
+      "neutral": "Carte neutre, che non sono di nessuno.",
+      "trap": "Una trappola ✕. La squadra che scopre la trappola perde subito.",
+      "map": "Solo i Suggeritori vedono la mappa, che mostra di chi è ogni carta."
+    },
+    "turn": {
+      "title": "Un turno",
+      "hint": "Il Suggeritore scrive una parola e un numero, per esempio «mare 2». La parola collega alcune carte della sua squadra; il numero dice quante.",
+      "oneWord": "Deve essere una sola parola.",
+      "notOnBoard": "Non può essere una parola ancora sul tabellone, né parte di una.",
+      "guess": "Gli Indovini ne parlano e scoprono le carte una alla volta.",
+      "own": "Carta della tua squadra: bene, puoi continuare se vuoi.",
+      "neutral": "Neutra: il tuo turno finisce.",
+      "other": "Carta dell’altra squadra: vale per loro, e il tuo turno finisce.",
+      "trap": "La trappola: la tua squadra perde.",
+      "limit": "Gli Indovini devono scoprire almeno una carta. Poi possono fermarsi quando vogliono, e possono scoprire al massimo il numero + 1 carte. Quella in più serve a recuperare un indizio precedente."
+    },
+    "winning": {
+      "title": "Come si vince",
+      "text": "La tua squadra vince se scopre per prima tutte le sue carte, anche se l’ultima gliela scopre l’altra squadra. Oppure vince subito quando l’altra squadra scopre la trappola."
+    },
+    "bots": {
+      "title": "Giocare con i bot",
+      "text": "Ogni posto può essere un bot. I bot ragionano per associazioni di parole imparate da tantissimi testi, quindi i loro indizi possono essere piuttosto letterali. I bot Facili giocano sul sicuro e con calma; quelli Difficili collegano più carte e rischiano di più. Nell’allenamento giochi in coppia con un bot contro una squadra di bot."
+    },
+    "tips": {
+      "title": "Buoni indizi",
+      "safe": "Cerca una parola che si adatti alle tue carte e a niente di pericoloso, soprattutto alla trappola.",
+      "risk": "Numeri più alti sono più veloci ma più rischiosi.",
+      "quiet": "Non puoi spiegare, indicare o fare smorfie: l’indizio è la parola e il numero, nient’altro."
+    }
+  },
+  "board": {
+    "badge": "Schermo condiviso",
+    "host": "Host: {{name}}",
+    "scan": "Inquadra il codice con il telefono per entrare.",
+    "full": "Questa stanza ha già tre schermi condivisi."
+  },
+  "tv": {
+    "code": "Codice stanza",
+    "hint": "Scrivi il codice stanza",
+    "open": "Apri su TV",
+    "steps": {
+      "title": "Come aprire su una TV:",
+      "phone": "Sul telefono:",
+      "create": "Crea una stanza e guarda il codice stanza.",
+      "tv": "Nel browser della TV:",
+      "go": "Vai su {{address}}",
+      "type": "Scrivi il codice stanza nella casella per la TV.",
+      "press": "Premi il pulsante «Apri su TV»."
+    }
+  },
+  "credits": {
+    "title": "Riconoscimenti",
+    "back": "Indietro",
+    "licence": "Hintuition è software libero con licenza GNU AGPL, versione 3.",
+    "libraries": "Librerie che usiamo",
+    "data": "Dati sulle parole che usiamo"
+  },
+  "support": {
+    "open": "Sostieni l’autore",
+    "title": "Sostieni l’autore",
+    "close": "Chiudi",
+    "scan": "Inquadra per vedere come donare",
+    "panelQr": "Codice QR che apre la scheda «Sostieni l’autore» sul telefono",
+    "copyPayId": "Copia PayID",
+    "copyAddress": "Copia indirizzo",
+    "copied": "Copiato",
+    "selected": "Selezionato: copialo",
+    "voluntary": "Un dono volontario, una tantum: non devi niente e non si sblocca niente. Paghi sul loro sito, o nel tuo wallet o nell’app della banca, non in questo gioco.",
+    "payid": {
+      "note": "In Australia",
+      "hint": "Nell’app della banca scegli di pagare un PayID, incolla questo indirizzo e inserisci un importo qualsiasi. Prima della conferma la banca ti mostra il nome del conto."
+    },
+    "sponsors": {
+      "open": "Apri GitHub Sponsors",
+      "hint": "Scegli un’opzione una tantum (One-time)."
+    },
+    "lightning": {
+      "note": "Qualsiasi wallet Lightning",
+      "open": "Apri nel wallet",
+      "qr": "Codice QR",
+      "hint": "Inquadra il codice con l’app del wallet, o copia l’indirizzo nell’app."
+    },
+    "kofi": "Sostienimi su Ko-fi",
+    "paypal": {
+      "hint": "Un dono una tantum di 20 dollari USA, con PayPal o carta."
+    }
+  },
+  "game": {
+    "left_one": "{{count}} rimasta",
+    "left_many": "{{count}} rimaste",
+    "left_other": "{{count}} rimaste",
+    "leftLabel": {
+      "blue_one": "Ai Blu resta {{count}} carta",
+      "blue_many": "Ai Blu restano {{count}} carte",
+      "blue_other": "Ai Blu restano {{count}} carte",
+      "orange_one": "Agli Arancioni resta {{count}} carta",
+      "orange_many": "Agli Arancioni restano {{count}} carte",
+      "orange_other": "Agli Arancioni restano {{count}} carte"
+    },
+    "turn": {
+      "blue": "Turno dei Blu",
+      "orange": "Turno degli Arancioni"
+    },
+    "phase": {
+      "hint": "Indizio",
+      "guess": "Si indovina"
+    },
+    "you": {
+      "blue": {
+        "hinter": "Tu: Suggeritore Blu",
+        "guesser": "Tu: Indovino Blu"
+      },
+      "orange": {
+        "hinter": "Tu: Suggeritore Arancione",
+        "guesser": "Tu: Indovino Arancione"
+      },
+      "none": "Stai guardando"
+    },
+    "board": "Il tabellone",
+    "card": {
+      "blue": "{{word}}, Blu",
+      "orange": "{{word}}, Arancione",
+      "neutral": "{{word}}, neutra",
+      "trap": "{{word}}, la trappola",
+      "notFound": "{{label}}. Non trovata",
+      "picked": "{{label}}. Scelta da {{names}}"
+    },
+    "timer": "Ancora {{seconds}} s",
+    "hint": "Indizio",
+    "hintFrom": {
+      "blue": "Indizio dei Blu",
+      "orange": "Indizio degli Arancioni"
+    },
+    "hintLine": "{{word}} · {{count}}",
+    "guessesLeft_one": "ancora {{count}} tentativo",
+    "guessesLeft_many": "ancora {{count}} tentativi",
+    "guessesLeft_other": "ancora {{count}} tentativi",
+    "hintWord": "Parola indizio",
+    "count": "Numero",
+    "less": "Uno in meno",
+    "more": "Uno in più",
+    "send": "Invia",
+    "reveal": "Scopri carta",
+    "endTurn": "Fine turno",
+    "pickFirst": "Tocca una carta per sceglierla, poi scoprila.",
+    "waitHint": {
+      "blue": "In attesa dell’indizio dei Blu…",
+      "orange": "In attesa dell’indizio degli Arancioni…"
+    },
+    "waitGuess": {
+      "blue": "I Blu stanno indovinando…",
+      "orange": "Gli Arancioni stanno indovinando…"
+    },
+    "won": {
+      "blue": {
+        "all-found": "Vincono i Blu: tutte le loro parole trovate.",
+        "trap": "Vincono i Blu: gli Arancioni hanno scoperto la trappola."
+      },
+      "orange": {
+        "all-found": "Vincono gli Arancioni: tutte le loro parole trovate.",
+        "trap": "Vincono gli Arancioni: i Blu hanno scoperto la trappola."
+      }
+    },
+    "log": "Cronologia",
+    "aimedAt": "Pensato per: {{cards}}",
+    "playAgain": "Gioca ancora",
+    "swapTeams": "Scambia squadre",
+    "waitRematch": "In attesa che l’host avvii una nuova partita.",
+    "noHints": "Ancora nessun indizio.",
+    "error": {
+      "empty": "Scrivi una parola indizio.",
+      "has-space": "L’indizio deve essere una sola parola, senza spazi.",
+      "too-long": "Questo indizio è troppo lungo.",
+      "has-digit": "L’indizio non può contenere cifre.",
+      "bad-char": "Usa solo lettere, al massimo con un trattino o un apostrofo in mezzo.",
+      "same-as-card": "L’indizio non può essere una parola sul tabellone: {{word}}.",
+      "contains-card": "L’indizio non può contenere una parola sul tabellone: {{word}}.",
+      "inside-card": "L’indizio non può essere parte di una parola sul tabellone: {{word}}.",
+      "game-over": "La partita è finita.",
+      "wrong-phase": "Adesso non si può fare.",
+      "bad-count": "Il numero deve essere da 1 a 9.",
+      "bad-card": "Quella carta non è sul tabellone.",
+      "already-revealed": "Quella carta è già scoperta.",
+      "no-reveal-yet": "Scopri almeno una carta prima di finire il turno.",
+      "not-your-team": "È il turno dell’altra squadra.",
+      "wrong-role": "Questa mossa non spetta al tuo ruolo.",
+      "not-seated": "Solo chi ha un posto può giocare.",
+      "no-game": "Nessuna partita in corso."
+    }
+  }
+}
