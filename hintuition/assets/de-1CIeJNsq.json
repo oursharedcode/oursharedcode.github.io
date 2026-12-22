@@ -36,7 +36,8 @@
   "room": {
     "title": "Raum {{code}}",
     "away": "{{name}} (abwesend)",
-    "leave": "Verlassen"
+    "leave": "Verlassen",
+    "sound": "Ton"
   },
   "lobby": {
     "invite": "Spieler einladen",
@@ -212,7 +213,8 @@
     "back": "Zurück",
     "licence": "Hintuition ist freie Software unter der GNU AGPL, Version 3.",
     "libraries": "Verwendete Bibliotheken",
-    "data": "Verwendete Wortdaten"
+    "data": "Verwendete Wortdaten",
+    "sounds": "Unsere Klänge"
   },
   "support": {
     "open": "Unterstützen",

@@ -36,7 +36,8 @@
   "room": {
     "title": "Salon {{code}}",
     "away": "{{name}} (hors ligne)",
-    "leave": "Quitter"
+    "leave": "Quitter",
+    "sound": "Son"
   },
   "lobby": {
     "invite": "Inviter des joueurs",
@@ -212,7 +213,8 @@
     "back": "Retour",
     "licence": "Hintuition est un logiciel libre sous licence GNU AGPL, version 3.",
     "libraries": "Bibliothèques utilisées",
-    "data": "Données de mots utilisées"
+    "data": "Données de mots utilisées",
+    "sounds": "Sons utilisés"
   },
   "support": {
     "open": "Soutenir l’auteur",

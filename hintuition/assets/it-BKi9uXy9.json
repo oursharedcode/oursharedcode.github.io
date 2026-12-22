@@ -36,7 +36,8 @@
   "room": {
     "title": "Stanza {{code}}",
     "away": "{{name}} (assente)",
-    "leave": "Esci"
+    "leave": "Esci",
+    "sound": "Audio"
   },
   "lobby": {
     "invite": "Invita giocatori",
@@ -212,7 +213,8 @@
     "back": "Indietro",
     "licence": "Hintuition è software libero con licenza GNU AGPL, versione 3.",
     "libraries": "Librerie che usiamo",
-    "data": "Dati sulle parole che usiamo"
+    "data": "Dati sulle parole che usiamo",
+    "sounds": "Suoni che usiamo"
   },
   "support": {
     "open": "Sostieni l’autore",

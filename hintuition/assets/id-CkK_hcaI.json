@@ -36,7 +36,8 @@
   "room": {
     "title": "Ruang {{code}}",
     "away": "{{name}} (tidak aktif)",
-    "leave": "Keluar"
+    "leave": "Keluar",
+    "sound": "Suara"
   },
   "lobby": {
     "invite": "Undang pemain",
@@ -212,7 +213,8 @@
     "back": "Kembali",
     "licence": "Hintuition adalah perangkat lunak bebas dengan lisensi GNU AGPL, versi 3.",
     "libraries": "Pustaka yang kami pakai",
-    "data": "Data kata yang kami pakai"
+    "data": "Data kata yang kami pakai",
+    "sounds": "Suara yang kami pakai"
   },
   "support": {
     "open": "Dukung Pembuat",
