@@ -121,6 +121,7 @@
     "guessSec": "Ratezeit",
     "timerOff": "Aus",
     "timerSeconds": "{{seconds}} s",
+    "christmas": "Weihnachten 2026",
     "start": "Spiel starten",
     "waitForHost": "Der Gastgeber startet das Spiel.",
     "error": {

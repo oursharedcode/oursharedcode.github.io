@@ -121,6 +121,7 @@
     "guessSec": "Tempo per indovinare",
     "timerOff": "No",
     "timerSeconds": "{{seconds}} s",
+    "christmas": "Natale 2026",
     "start": "Inizia partita",
     "waitForHost": "L’host avvia la partita.",
     "error": {

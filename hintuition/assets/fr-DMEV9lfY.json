@@ -121,6 +121,7 @@
     "guessSec": "Temps pour deviner",
     "timerOff": "Illimité",
     "timerSeconds": "{{seconds}} s",
+    "christmas": "Noël 2026",
     "start": "Lancer la partie",
     "waitForHost": "C’est l’hôte qui lance la partie.",
     "error": {

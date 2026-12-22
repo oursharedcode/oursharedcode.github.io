@@ -121,6 +121,7 @@
     "guessSec": "Tempo dos palpites",
     "timerOff": "Sem limite",
     "timerSeconds": "{{seconds}} s",
+    "christmas": "Natal 2026",
     "start": "Começar jogo",
     "waitForHost": "O anfitrião começa o jogo.",
     "error": {

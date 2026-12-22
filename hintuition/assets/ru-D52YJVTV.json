@@ -121,6 +121,7 @@
     "guessSec": "Таймер отгадывания",
     "timerOff": "Нет",
     "timerSeconds": "{{seconds}} с",
+    "christmas": "Новый год 2027",
     "start": "Начать игру",
     "waitForHost": "Игру начинает хозяин комнаты.",
     "error": {
