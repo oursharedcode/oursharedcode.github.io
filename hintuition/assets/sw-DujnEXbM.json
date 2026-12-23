@@ -1,0 +1,347 @@
+{
+  "app": {
+    "name": "Hintuition",
+    "tagline": "Timu mbili. Vidokezo vya neno moja. Tafuta maneno yako, epuka mtego."
+  },
+  "socket": {
+    "idle": "Hujaunganishwa.",
+    "connecting": "Inaunganisha…",
+    "open": "Umeunganishwa.",
+    "waiting": "Muunganisho umekatika. Tutajaribu tena baada ya sekunde {{seconds}}…",
+    "closed": {
+      "replaced": "Chumba hiki kimefunguliwa kwenye kichupo kingine au kwenye kifaa kingine.",
+      "expired": "Chumba hiki kimefungwa kwa sababu hakuna aliyecheza kwa saa mbili.",
+      "kicked": "Mwenyeji amekuondoa kwenye chumba hiki.",
+      "unknown-room": "Hakuna chumba chenye msimbo huu.",
+      "bad-token": "Kifaa hiki hakiwezi tena kujiunga upya na chumba hicho.",
+      "room-full": "Chumba hiki kimejaa.",
+      "left": "Umetoka kwenye chumba."
+    }
+  },
+  "api": {
+    "network": "Seva ya vyumba haipatikani.",
+    "rate-limited": "Vyumba vipya vingi mno kutoka hapa. Jaribu tena baada ya dakika {{minutes}}.",
+    "other": "Hitilafu imetokea ({{code}})."
+  },
+  "home": {
+    "name": "Andika jina lako",
+    "create": "Unda chumba",
+    "code": "Msimbo wa chumba",
+    "join": "Jiunge",
+    "practice": "Fanya mazoezi na roboti (hivi karibuni)",
+    "language": "Lugha",
+    "needName": "Andika jina lako kwanza.",
+    "badCode": "Msimbo wa chumba una herufi tano, bila irabu."
+  },
+  "room": {
+    "title": "Chumba {{code}}",
+    "away": "{{name}} (hayupo)",
+    "leave": "Ondoka",
+    "sound": "Sauti"
+  },
+  "lobby": {
+    "invite": "Alika wachezaji",
+    "qr": "Msimbo wa QR wa kiungo cha kujiunga",
+    "copy": "Nakili kiungo",
+    "copied": "Kiungo kimenakiliwa",
+    "team": {
+      "blue": "Bluu",
+      "orange": "Chungwa"
+    },
+    "role": {
+      "hinter": "Mdokezaji",
+      "guesser": "Wakisiaji"
+    },
+    "takeSeat": "Kaa hapa",
+    "sit": {
+      "blue": {
+        "hinter": "Kuwa Mdokezaji wa Bluu",
+        "guesser": "Jiunge na Wakisiaji wa Bluu"
+      },
+      "orange": {
+        "hinter": "Kuwa Mdokezaji wa Chungwa",
+        "guesser": "Jiunge na Wakisiaji wa Chungwa"
+      }
+    },
+    "you": "(wewe)",
+    "leaveSeat": "Simama",
+    "unseated": "Bado hawana kiti",
+    "move": "Hamishia…",
+    "movePlayer": "Hamisha {{name}}",
+    "target": {
+      "blue": {
+        "hinter": "Mdokezaji wa Bluu",
+        "guesser": "Mkisiaji wa Bluu"
+      },
+      "orange": {
+        "hinter": "Mdokezaji wa Chungwa",
+        "guesser": "Mkisiaji wa Chungwa"
+      }
+    },
+    "remove": "Ondoa",
+    "removePlayer": "Ondoa {{name}}",
+    "settings": "Mipangilio",
+    "board": "Ubao",
+    "boardSize": {
+      "4x5": "Kadi 20 (4×5)",
+      "5x5": "Kadi 25 (5×5)"
+    },
+    "wordLang": "Lugha ya maneno",
+    "beta": "majaribio",
+    "theme": "Mada",
+    "secondTheme": "Mada ya pili",
+    "allWords": "Maneno yote",
+    "themes": {
+      "animals": "Wanyama",
+      "plants": "Mimea",
+      "food": "Chakula",
+      "home": "Nyumbani",
+      "body": "Mwili na mavazi",
+      "jobs": "Kazi",
+      "places": "Mahali",
+      "transport": "Usafiri",
+      "earth": "Dunia na anga",
+      "science": "Sayansi",
+      "arts": "Sanaa na muziki",
+      "sport": "Michezo",
+      "tales": "Hadithi na miujiza",
+      "christmas26": "Sikukuu26"
+    },
+    "difficulty": "Kiwango cha ugumu",
+    "difficulties": {
+      "easy": "Rahisi",
+      "normal": "Kawaida",
+      "hard": "Ngumu"
+    },
+    "difficultyHelp": {
+      "easy": "Rahisi: maneno ya kila timu yanahusiana zaidi.",
+      "normal": "Kawaida: maneno yanagawanywa kwa nasibu.",
+      "hard": "Ngumu: maneno yanayohusiana yanagawanywa kati ya timu mbili."
+    },
+    "hintSec": "Muda wa kidokezo",
+    "guessSec": "Muda wa kukisia",
+    "timerOff": "Bila kikomo",
+    "timerSeconds": "sekunde {{seconds}}",
+    "christmas": "Krismasi 2026",
+    "start": "Anza mchezo",
+    "waitForHost": "Mwenyeji ndiye anayeanzisha mchezo.",
+    "error": {
+      "seat-taken": "Kiti hicho kimeshachukuliwa.",
+      "team-full": "Timu hiyo tayari ina Wakisiaji watano.",
+      "bot-guesser": "Roboti inakisia kwa niaba ya timu hiyo.",
+      "not-host": "Ni mwenyeji pekee anayeweza kufanya hivyo.",
+      "game-running": "Mchezo tayari unaendelea.",
+      "no-such-player": "Mchezaji huyo ameondoka.",
+      "bad-hinters": "Kila timu inahitaji Mdokezaji.",
+      "no-guesser": "Kila timu inahitaji angalau Mkisiaji mmoja.",
+      "too-many-guessers": "Timu inaweza kuwa na Wakisiaji wasiozidi watano.",
+      "mixed-guessers": "Mkisiaji roboti hawezi kukisia pamoja na wengine kwenye timu.",
+      "no-human": "Angalau kiti kimoja lazima kikaliwe na mtu."
+    }
+  },
+  "howto": {
+    "title": "Jinsi ya kucheza",
+    "detail": "Kwa undani",
+    "shots": {
+      "lobby": "Kabla ya mchezo: kila timu inapata Mdokezaji na Wakisiaji, kisha mwenyeji anaanzisha mchezo.",
+      "hinter": "Mdokezaji anaona ramani, anaandika neno moja na kuchagua namba.",
+      "guesser": "Mkisiaji anaona kidokezo, anachagua kadi na kuifunua.",
+      "board": "TV au kompyuta mpakato inaweza kuonyesha ubao kwa kila mtu aliyepo.",
+      "end": "Mwisho: ramani nzima inaonyeshwa, pamoja na kila kidokezo cha mchezo."
+    },
+    "idea": {
+      "title": "Wazo kuu",
+      "text": "Timu mbili, Bluu na Chungwa, zinashindana kupata maneno yao kwenye ubao wa pamoja. Kila timu ina Mdokezaji mmoja, anayeona ni maneno yapi ni ya timu ipi. Wengine wote kwenye timu ni Wakisiaji. Mdokezaji anaruhusiwa kusema neno moja tu na namba."
+    },
+    "board": {
+      "title": "Ubao",
+      "size": "Kadi za maneno zilizopangwa kwa safu: 20 (4×5) au 25 (5×5). Miongoni mwa kadi hizo kumefichwa:",
+      "team": "Kadi za Bluu ● na kadi za Chungwa ■. Timu inayoanza ina kadi moja zaidi.",
+      "neutral": "Kadi huru, ambazo si za mtu yeyote.",
+      "trap": "Mtego mmoja ✕. Timu inayofunua mtego inashindwa papo hapo.",
+      "map": "Wadokezaji pekee ndio wanaoona ramani, inayoonyesha kila kadi ni ya nani."
+    },
+    "turn": {
+      "title": "Zamu moja",
+      "hint": "Mdokezaji anaandika neno moja na namba, kwa mfano “bahari 2”. Neno linaunganisha baadhi ya kadi za timu; namba inaonyesha ni ngapi.",
+      "oneWord": "Lazima liwe neno moja tu.",
+      "notOnBoard": "Haliwezi kuwa neno ambalo bado liko ubaoni, wala sehemu ya neno kama hilo.",
+      "guess": "Wakisiaji wanajadiliana, kisha wanafunua kadi moja baada ya nyingine.",
+      "own": "Kadi ya timu yako: vizuri, endelea ukipenda.",
+      "neutral": "Kadi huru: zamu yenu inaisha.",
+      "other": "Kadi ya timu nyingine: inahesabiwa kwao, na zamu yenu inaisha.",
+      "trap": "Mtego: timu yako inashindwa.",
+      "limit": "Wakisiaji lazima wafunue angalau kadi moja. Baada ya hapo wanaweza kuacha wakati wowote, na wanaweza kufunua kadi zisizozidi namba + 1. Kadi hiyo ya ziada ni ya kukamilisha kidokezo cha awali."
+    },
+    "winning": {
+      "title": "Kushinda",
+      "text": "Funua kadi zote za timu yako kwanza, hata kama ya mwisho itafunuliwa na timu nyingine. Au shinda papo hapo timu nyingine ikifunua mtego."
+    },
+    "bots": {
+      "title": "Kucheza na roboti",
+      "text": "Kiti chochote kinaweza kukaliwa na roboti. Roboti hufikiri kwa kuhusisha maneno, kama zilivyojifunza kutoka kwenye maandishi mengi, kwa hiyo vidokezo vyao vinaweza kuwa vya moja kwa moja sana. Kwenye kiwango Rahisi roboti hucheza kwa tahadhari na polepole; kwenye kiwango Ngumu huunganisha kadi nyingi zaidi na kujihatarisha zaidi. Katika Mazoezi, wewe na roboti mwenzako mnacheza dhidi ya timu ya roboti."
+    },
+    "tips": {
+      "title": "Vidokezo bora",
+      "safe": "Chagua neno linalolingana na kadi zako lakini lisilolingana na chochote hatari, hasa mtego.",
+      "risk": "Namba kubwa ni za kasi zaidi, lakini zina hatari zaidi.",
+      "quiet": "Huruhusiwi kueleza, kuonyesha kwa kidole wala kufanya ishara za uso: kidokezo ni neno na namba tu, basi."
+    }
+  },
+  "board": {
+    "badge": "Skrini ya pamoja",
+    "host": "Mwenyeji: {{name}}",
+    "scan": "Changanua msimbo kwa simu yako ili ujiunge.",
+    "full": "Chumba hiki tayari kina skrini tatu za pamoja."
+  },
+  "tv": {
+    "code": "Msimbo wa chumba",
+    "hint": "Andika msimbo wa chumba",
+    "open": "Fungua kwenye TV",
+    "steps": {
+      "title": "Jinsi ya kufungua kwenye TV:",
+      "phone": "Kwenye simu yako:",
+      "create": "Unda chumba na uangalie msimbo wake.",
+      "tv": "Kwenye kivinjari cha TV yako:",
+      "go": "Nenda kwenye {{address}}",
+      "type": "Andika msimbo wa chumba kwenye kisanduku cha msimbo kilicho kwenye TV.",
+      "press": "Bonyeza kitufe cha “Fungua kwenye TV”."
+    }
+  },
+  "credits": {
+    "title": "Shukrani",
+    "back": "Rudi",
+    "licence": "Hintuition ni programu huria chini ya leseni ya GNU AGPL, toleo la 3.",
+    "libraries": "Maktaba tunazotumia",
+    "data": "Data ya maneno tunayotumia",
+    "sounds": "Sauti tunazotumia"
+  },
+  "support": {
+    "open": "Muunge mkono mwandishi",
+    "title": "Muunge mkono mwandishi",
+    "close": "Funga",
+    "scan": "Changanua uone njia za kuchangia",
+    "panelQr": "Msimbo wa QR unaofungua ukurasa wa “Muunge mkono mwandishi” kwenye simu yako",
+    "copyPayId": "Nakili PayID",
+    "copyAddress": "Nakili anwani",
+    "copied": "Imenakiliwa",
+    "selected": "Imechaguliwa: inakili",
+    "voluntary": "Zawadi ya hiari, ya mara moja: hudaiwi chochote na hakuna kinachofunguliwa. Unalipa kwenye tovuti yao, au kwenye pochi yako mwenyewe au programu ya benki yako, si ndani ya mchezo huu.",
+    "payid": {
+      "note": "Nchini Australia",
+      "hint": "Kwenye programu ya benki yako, chagua kulipa kwa PayID, bandika anwani hii, kisha weka kiasi chochote. Benki yako itaonyesha jina la akaunti kabla hujathibitisha."
+    },
+    "sponsors": {
+      "open": "Fungua GitHub Sponsors",
+      "hint": "Chagua kiwango cha mara moja (One-time)."
+    },
+    "lightning": {
+      "note": "Pochi yoyote ya Lightning",
+      "open": "Fungua kwenye pochi",
+      "qr": "Msimbo wa QR",
+      "hint": "Changanua msimbo kwa programu ya pochi yako, au nakili anwani uiweke humo."
+    },
+    "kofi": "Niunge mkono kwenye Ko-fi",
+    "paypal": {
+      "hint": "Zawadi ya mara moja ya US$20, kwa PayPal au kadi."
+    }
+  },
+  "game": {
+    "left": "Bado {{count}}",
+    "leftLabel": {
+      "blue_one": "Bluu ina kadi {{count}} iliyobaki",
+      "blue_other": "Bluu ina kadi {{count}} zilizobaki",
+      "orange_one": "Chungwa ina kadi {{count}} iliyobaki",
+      "orange_other": "Chungwa ina kadi {{count}} zilizobaki"
+    },
+    "turn": {
+      "blue": "Zamu ya Bluu",
+      "orange": "Zamu ya Chungwa"
+    },
+    "phase": {
+      "hint": "Kudokeza",
+      "guess": "Kukisia"
+    },
+    "you": {
+      "blue": {
+        "hinter": "Wewe: Mdokezaji wa Bluu",
+        "guesser": "Wewe: Mkisiaji wa Bluu"
+      },
+      "orange": {
+        "hinter": "Wewe: Mdokezaji wa Chungwa",
+        "guesser": "Wewe: Mkisiaji wa Chungwa"
+      },
+      "none": "Unatazama mchezo"
+    },
+    "board": "Ubao",
+    "card": {
+      "blue": "{{word}}, ya Bluu",
+      "orange": "{{word}}, ya Chungwa",
+      "neutral": "{{word}}, huru",
+      "trap": "{{word}}, mtego",
+      "notFound": "{{label}}. Haijapatikana",
+      "picked": "{{label}}. Imechaguliwa na {{names}}"
+    },
+    "timer": "Bado sekunde {{seconds}}",
+    "hint": "Kidokezo",
+    "hintFrom": {
+      "blue": "Kidokezo cha Bluu",
+      "orange": "Kidokezo cha Chungwa"
+    },
+    "hintLine": "{{word}} · {{count}}",
+    "guessesLeft_one": "Imebaki nafasi {{count}} ya kukisia",
+    "guessesLeft_other": "Zimebaki nafasi {{count}} za kukisia",
+    "hintWord": "Neno la kidokezo",
+    "count": "Namba",
+    "less": "Punguza moja",
+    "more": "Ongeza moja",
+    "send": "Tuma",
+    "reveal": "Funua",
+    "endTurn": "Maliza zamu",
+    "pickFirst": "Gusa kadi ili uichague, kisha uifunue.",
+    "waitHint": {
+      "blue": "Tunasubiri kidokezo cha Bluu…",
+      "orange": "Tunasubiri kidokezo cha Chungwa…"
+    },
+    "waitGuess": {
+      "blue": "Bluu inakisia…",
+      "orange": "Chungwa inakisia…"
+    },
+    "won": {
+      "blue": {
+        "all-found": "Bluu imeshinda: maneno yake yote yamepatikana.",
+        "trap": "Bluu imeshinda: Chungwa imefunua mtego."
+      },
+      "orange": {
+        "all-found": "Chungwa imeshinda: maneno yake yote yamepatikana.",
+        "trap": "Chungwa imeshinda: Bluu imefunua mtego."
+      }
+    },
+    "log": "Historia",
+    "aimedAt": "Kadi lengwa: {{cards}}",
+    "playAgain": "Cheza tena",
+    "swapTeams": "Badilisha timu",
+    "waitRematch": "Tunasubiri mwenyeji aanzishe mchezo mpya.",
+    "noHints": "Bado hakuna vidokezo.",
+    "error": {
+      "empty": "Andika neno la kidokezo.",
+      "has-space": "Kidokezo lazima kiwe neno moja, bila nafasi.",
+      "too-long": "Kidokezo hicho ni kirefu mno.",
+      "has-digit": "Kidokezo hakiwezi kuwa na tarakimu.",
+      "bad-char": "Tumia herufi tu. Kati ya herufi unaweza kuweka kistari (-) au ritifaa (’), si zaidi.",
+      "same-as-card": "Kidokezo hakiwezi kuwa neno lililo ubaoni: {{word}}.",
+      "contains-card": "Kidokezo hakiwezi kuwa na neno lililo ubaoni ndani yake: {{word}}.",
+      "inside-card": "Kidokezo hakiwezi kuwa sehemu ya neno lililo ubaoni: {{word}}.",
+      "game-over": "Mchezo umekwisha.",
+      "wrong-phase": "Hilo haliwezekani kwa sasa.",
+      "bad-count": "Namba lazima iwe kati ya 1 na 9.",
+      "bad-card": "Kadi hiyo haiko ubaoni.",
+      "already-revealed": "Kadi hiyo imeshafunuliwa.",
+      "no-reveal-yet": "Funua angalau kadi moja kabla ya kumaliza zamu.",
+      "not-your-team": "Ni zamu ya timu nyingine.",
+      "wrong-role": "Jukumu lako haliruhusu hatua hiyo.",
+      "not-seated": "Wachezaji wenye viti pekee ndio wanaoweza kucheza.",
+      "no-game": "Hakuna mchezo unaoendelea."
+    }
+  }
+}

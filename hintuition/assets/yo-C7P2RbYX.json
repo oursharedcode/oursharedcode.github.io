@@ -1,0 +1,344 @@
+{
+  "app": {
+    "name": "Hintuition",
+    "tagline": "Ẹgbẹ́ méjì. Ìtọ́ka ọ̀rọ̀ kan. Wá àwọn ọ̀rọ̀ rẹ, yẹra fún pańpẹ́."
+  },
+  "socket": {
+    "idle": "Kò sí ìsopọ̀.",
+    "connecting": "Ó ń sopọ̀…",
+    "open": "Ó ti sopọ̀.",
+    "waiting": "Ìsopọ̀ ti já. A ó tún gbìyànjú lẹ́yìn ìṣẹ́jú-àáyá {{seconds}}…",
+    "closed": {
+      "replaced": "Yàrá yìí ti ṣí ní táàbù mìíràn tàbí lórí ẹ̀rọ mìíràn.",
+      "expired": "Yàrá yìí ti tì lẹ́yìn wákàtí méjì láìsí eré.",
+      "kicked": "Agbàlejò ti yọ ọ́ kúrò nínú yàrá yìí.",
+      "unknown-room": "Kò sí yàrá kankan tó ní kóòdù yìí.",
+      "bad-token": "Ẹ̀rọ yìí kò lè padà wọ yàrá yẹn mọ́.",
+      "room-full": "Yàrá yìí ti kún.",
+      "left": "O ti kúrò nínú yàrá."
+    }
+  },
+  "api": {
+    "network": "A kò lè kàn sí sáàfà àwọn yàrá.",
+    "rate-limited": "Yàrá tuntun ti pọ̀ jù láti ibí. Tún gbìyànjú lẹ́yìn ìṣẹ́jú {{minutes}}.",
+    "other": "Àṣìṣe kan ṣẹlẹ̀ ({{code}})."
+  },
+  "home": {
+    "name": "Tẹ orúkọ rẹ",
+    "create": "Ṣẹ̀dá yàrá",
+    "code": "Kóòdù yàrá",
+    "join": "Darapọ̀",
+    "practice": "Ìdánrawò pẹ̀lú bọ́ọ̀tì (ó ń bọ̀ láìpẹ́)",
+    "language": "Èdè",
+    "needName": "Kọ́kọ́ tẹ orúkọ rẹ.",
+    "badCode": "Kóòdù yàrá ní lẹ́tà márùn-ún, kò sì ní fáwẹ̀lì kankan."
+  },
+  "room": {
+    "title": "Yàrá {{code}}",
+    "away": "{{name}} (kò sí níbẹ̀)",
+    "leave": "Kúrò",
+    "sound": "Ìró"
+  },
+  "lobby": {
+    "invite": "Pe àwọn òṣèré",
+    "qr": "Kóòdù QR fún lińkì ìdarapọ̀",
+    "copy": "Daakọ lińkì",
+    "copied": "A ti daakọ lińkì",
+    "team": {
+      "blue": "Búlúù",
+      "orange": "Ọsàn"
+    },
+    "role": {
+      "hinter": "Olùtọ́ka",
+      "guesser": "Àwọn Olùméfò"
+    },
+    "takeSeat": "Jókòó síbí",
+    "sit": {
+      "blue": {
+        "hinter": "Jókòó bí Olùtọ́ka Búlúù",
+        "guesser": "Darapọ̀ mọ́ àwọn Olùméfò Búlúù"
+      },
+      "orange": {
+        "hinter": "Jókòó bí Olùtọ́ka Ọsàn",
+        "guesser": "Darapọ̀ mọ́ àwọn Olùméfò Ọsàn"
+      }
+    },
+    "you": "(ìwọ)",
+    "leaveSeat": "Dìde",
+    "unseated": "Kò tíì ní ìjókòó",
+    "move": "Gbé lọ sí…",
+    "movePlayer": "Gbé {{name}} lọ",
+    "target": {
+      "blue": {
+        "hinter": "Olùtọ́ka Búlúù",
+        "guesser": "Olùméfò Búlúù"
+      },
+      "orange": {
+        "hinter": "Olùtọ́ka Ọsàn",
+        "guesser": "Olùméfò Ọsàn"
+      }
+    },
+    "remove": "Yọ kúrò",
+    "removePlayer": "Yọ {{name}} kúrò",
+    "settings": "Ètò",
+    "board": "Pátákó",
+    "boardSize": {
+      "4x5": "Káàdì 20 (4×5)",
+      "5x5": "Káàdì 25 (5×5)"
+    },
+    "wordLang": "Èdè ọ̀rọ̀",
+    "beta": "ìdánwò",
+    "theme": "Àkòrí",
+    "secondTheme": "Àkòrí kejì",
+    "allWords": "Gbogbo ọ̀rọ̀",
+    "themes": {
+      "animals": "Ẹranko",
+      "plants": "Ewéko",
+      "food": "Oúnjẹ",
+      "home": "Ilé",
+      "body": "Ara àti aṣọ",
+      "jobs": "Iṣẹ́",
+      "places": "Àwọn ibi",
+      "transport": "Ìrìnnà",
+      "earth": "Ilẹ̀ àti sánmà",
+      "science": "Sáyẹ́ǹsì",
+      "arts": "Ọnà àti orin",
+      "sport": "Eré àti ìdárayá",
+      "tales": "Àlọ́ àti àròsọ",
+      "christmas26": "Àjọ̀dún26"
+    },
+    "difficulty": "Ìṣòro",
+    "difficulties": {
+      "easy": "Rọrùn",
+      "normal": "Déédé",
+      "hard": "Líle"
+    },
+    "difficultyHelp": {
+      "easy": "Rọrùn: ọ̀rọ̀ ẹgbẹ́ kọ̀ọ̀kan bá ara wọn mu jù.",
+      "normal": "Déédé: a pín àwọn ọ̀rọ̀ láìṣe ètò kankan.",
+      "hard": "Líle: a pín àwọn ọ̀rọ̀ tó bá ara wọn mu sí ẹgbẹ́ méjèèjì."
+    },
+    "hintSec": "Àkókò ìtọ́ka",
+    "guessSec": "Àkókò àméfò",
+    "timerOff": "Kò sí",
+    "timerSeconds": "ìṣẹ́jú-àáyá {{seconds}}",
+    "christmas": "Kérésìmesì 2026",
+    "start": "Bẹ̀rẹ̀ eré",
+    "waitForHost": "Agbàlejò ni yóò bẹ̀rẹ̀ eré.",
+    "error": {
+      "seat-taken": "Ẹnìkan ti wà ní ìjókòó yẹn.",
+      "team-full": "Ẹgbẹ́ yẹn ti ní Olùméfò márùn-ún.",
+      "bot-guesser": "Bọ́ọ̀tì kan ló ń méfò fún ẹgbẹ́ yẹn.",
+      "not-host": "Agbàlejò nìkan ló lè ṣe ìyẹn.",
+      "game-running": "Eré ti ń lọ lọ́wọ́.",
+      "no-such-player": "Òṣèré yẹn ti kúrò.",
+      "bad-hinters": "Ẹgbẹ́ kọ̀ọ̀kan nílò Olùtọ́ka kan.",
+      "no-guesser": "Ẹgbẹ́ kọ̀ọ̀kan nílò Olùméfò kan, ó kéré tán.",
+      "too-many-guessers": "Ẹgbẹ́ kan kò lè ní ju Olùméfò márùn-ún lọ.",
+      "mixed-guessers": "Olùméfò bọ́ọ̀tì kò lè bá ẹlòmíràn méfò nínú ẹgbẹ́.",
+      "no-human": "Ó kéré tán, ènìyàn kan gbọ́dọ̀ wà ní ìjókòó kan."
+    }
+  },
+  "howto": {
+    "title": "Bí a ṣe ń ṣeré",
+    "detail": "Ní kíkún",
+    "shots": {
+      "lobby": "Ṣáájú eré: ẹgbẹ́ kọ̀ọ̀kan mú Olùtọ́ka àti àwọn Olùméfò, agbàlejò yóò sì bẹ̀rẹ̀ eré.",
+      "hinter": "Olùtọ́ka rí máàpù, ó tẹ ọ̀rọ̀ kan, ó sì yan iye.",
+      "guesser": "Olùméfò rí ìtọ́ka, ó yan káàdì kan, ó sì ṣí i.",
+      "board": "Tẹlifíṣọ̀n tàbí kọ̀ǹpútà alágbèéká lè fi pátákó hàn gbogbo ènìyàn tó wà níbẹ̀.",
+      "end": "Ìparí: a ṣí gbogbo máàpù payá, pẹ̀lú gbogbo ìtọ́ka inú eré."
+    },
+    "idea": {
+      "title": "Kókó eré",
+      "text": "Ẹgbẹ́ méjì, Búlúù àti Ọsàn, ń díje láti wá ọ̀rọ̀ tiwọn lórí pátákó kan náà. Ẹgbẹ́ kọ̀ọ̀kan ní Olùtọ́ka kan, tí ó lè rí ẹgbẹ́ tí ọ̀rọ̀ kọ̀ọ̀kan jẹ́ tirẹ̀. Gbogbo àwọn yòókù nínú ẹgbẹ́ jẹ́ Olùméfò. Ọ̀rọ̀ kan àti iye kan nìkan ni Olùtọ́ka lè sọ."
+    },
+    "board": {
+      "title": "Pátákó",
+      "size": "Àwọn káàdì ọ̀rọ̀ tí a tò ní ìlà-ìlà: 20 (4×5) tàbí 25 (5×5). Ohun tí a fi pamọ́ sáàárín wọn ni:",
+      "team": "Káàdì Búlúù ● àti káàdì Ọsàn ■. Ẹgbẹ́ tó bá kọ́kọ́ ṣeré ní káàdì kan ju èkejì lọ.",
+      "neutral": "Káàdì òfo, tí kì í ṣe ti ẹnikẹ́ni.",
+      "trap": "Pańpẹ́ kan ✕. Ẹgbẹ́ tó bá ṣí pańpẹ́ ti pàdánù lẹ́sẹ̀kẹsẹ̀.",
+      "map": "Àwọn Olùtọ́ka nìkan ló ń rí máàpù tó fi irú káàdì kọ̀ọ̀kan hàn."
+    },
+    "turn": {
+      "title": "Ìgbà kan",
+      "hint": "Olùtọ́ka yóò tẹ ọ̀rọ̀ kan àti iye kan, fún àpẹẹrẹ “òkun 2”. Ọ̀rọ̀ náà so àwọn káàdì kan ti ẹgbẹ́ pọ̀; iye náà sọ iye wọn.",
+      "oneWord": "Ọ̀rọ̀ kan ṣoṣo ni ó gbọ́dọ̀ jẹ́.",
+      "notOnBoard": "Kò gbọ́dọ̀ jẹ́ ọ̀kan lára àwọn ọ̀rọ̀ tó ṣì wà lórí pátákó, tàbí apá kan rẹ̀.",
+      "guess": "Àwọn Olùméfò yóò jíròrò, wọn yóò sì ṣí káàdì lọ́kọ̀ọ̀kan.",
+      "own": "Káàdì ẹgbẹ́ rẹ: ó dára, tẹ̀síwájú tí o bá fẹ́.",
+      "neutral": "Òfo: ìgbà rẹ parí.",
+      "other": "Káàdì ẹgbẹ́ kejì: ó kà fún wọn, ìgbà rẹ sì parí.",
+      "trap": "Pańpẹ́: ẹgbẹ́ rẹ pàdánù.",
+      "limit": "Àwọn Olùméfò gbọ́dọ̀ ṣí káàdì kan, ó kéré tán. Lẹ́yìn náà wọ́n lè dúró nígbàkígbà, wọ́n sì lè ṣí iye náà + 1 káàdì, ó pọ̀ jù lọ. Káàdì àfikún náà wà fún ìtọ́ka àtẹ̀yìnwá tí wọn kò tíì parí."
+    },
+    "winning": {
+      "title": "Bí a ṣe ń borí",
+      "text": "Kọ́kọ́ ṣí gbogbo káàdì ẹgbẹ́ rẹ tán, bí ẹgbẹ́ kejì tilẹ̀ ṣí èyí tó kẹ́yìn fún ọ. Tàbí kí o borí lẹ́sẹ̀kẹsẹ̀ nígbà tí ẹgbẹ́ kejì bá ṣí pańpẹ́."
+    },
+    "bots": {
+      "title": "Ṣíṣeré pẹ̀lú bọ́ọ̀tì",
+      "text": "Bọ́ọ̀tì lè jókòó sí ìjókòó èyíkéyìí. Àwọn bọ́ọ̀tì ń ronú nípa àjọṣe ọ̀rọ̀ tí wọ́n kọ́ láti inú ọ̀pọ̀lọpọ̀ àkọsílẹ̀, nítorí náà ìtọ́ka wọn lè jẹ́ tààrà gan-an. Àwọn bọ́ọ̀tì Rọrùn ń ṣeré pẹ̀lú ìṣọ́ra, díẹ̀díẹ̀; àwọn bọ́ọ̀tì Líle ń so káàdì púpọ̀ pọ̀, wọ́n sì ń wewu jù. Nínú Ìdánrawò, ìwọ àti bọ́ọ̀tì kan yóò jọ ṣeré lòdì sí ẹgbẹ́ bọ́ọ̀tì."
+    },
+    "tips": {
+      "title": "Ìtọ́ka tó dára",
+      "safe": "Wá ọ̀rọ̀ tó bá àwọn káàdì rẹ mu, tí kò sì bá ohunkóhun eléwu mu, pàápàá jù lọ pańpẹ́.",
+      "risk": "Iye tó pọ̀ máa ń yára jù, ṣùgbọ́n ewu rẹ̀ pọ̀ jù.",
+      "quiet": "O kò gbọ́dọ̀ ṣàlàyé, nà ìka, tàbí ṣe àmì ojú: ìtọ́ka ni ọ̀rọ̀ àti iye náà, kò sí nǹkan mìíràn."
+    }
+  },
+  "board": {
+    "badge": "Ìbòjú pátákó",
+    "host": "Agbàlejò: {{name}}",
+    "scan": "Ṣe síkáànù kóòdù náà pẹ̀lú fóònù rẹ láti darapọ̀.",
+    "full": "Yàrá yìí ti ní Ìbòjú pátákó mẹ́ta."
+  },
+  "tv": {
+    "code": "Kóòdù yàrá",
+    "hint": "Tẹ kóòdù yàrá",
+    "open": "Ṣí lórí tẹlifíṣọ̀n",
+    "steps": {
+      "title": "Bí a ṣe ń ṣí i lórí tẹlifíṣọ̀n:",
+      "phone": "Lórí fóònù rẹ:",
+      "create": "Ṣẹ̀dá yàrá kan kí o sì wo kóòdù yàrá.",
+      "tv": "Lórí aṣàwákiri tẹlifíṣọ̀n rẹ:",
+      "go": "Lọ sí {{address}}",
+      "type": "Tẹ kóòdù yàrá sínú àpótí kóòdù lórí tẹlifíṣọ̀n.",
+      "press": "Tẹ bọ́tìnnì “Ṣí lórí tẹlifíṣọ̀n”."
+    }
+  },
+  "credits": {
+    "title": "Ìdúpẹ́",
+    "back": "Padà",
+    "licence": "Hintuition jẹ́ ètò kọ̀ǹpútà ọ̀fẹ́ lábẹ́ GNU AGPL, ẹ̀dà 3.",
+    "libraries": "Àwọn àkójọ kóòdù tí a lò",
+    "data": "Dátà ọ̀rọ̀ tí a lò",
+    "sounds": "Àwọn ìró tí a lò"
+  },
+  "support": {
+    "open": "Ṣàtìlẹ́yìn fún olùṣẹ̀dá",
+    "title": "Ṣàtìlẹ́yìn fún olùṣẹ̀dá",
+    "close": "Pa á dé",
+    "scan": "Ṣe síkáànù láti rí ọ̀nà ìfúnni",
+    "panelQr": "Kóòdù QR tó ń ṣí ojú-ewé “Ṣàtìlẹ́yìn fún olùṣẹ̀dá” lórí fóònù rẹ",
+    "copyPayId": "Daakọ PayID",
+    "copyAddress": "Daakọ àdírẹ́sì",
+    "copied": "A ti daakọ",
+    "selected": "A ti yàn án: daakọ rẹ̀",
+    "voluntary": "Ẹ̀bùn àtinúwá, ẹ̀ẹ̀kan ṣoṣo: o kò jẹ gbèsè kankan, kò sì sí ohun tí yóò ṣí sílẹ̀. Orí ìkànnì wọn ni o ti máa sanwó, tàbí nínú àpò-owó tàbí áàpù báǹkì tìrẹ, kì í ṣe nínú eré yìí.",
+    "payid": {
+      "note": "Ní Ọsirélíà",
+      "hint": "Nínú áàpù báǹkì rẹ, yan láti sanwó sí PayID, lẹ̀ àdírẹ́sì yìí síbẹ̀, kí o sì tẹ iye owó èyíkéyìí. Báǹkì rẹ yóò fi orúkọ àkáǹtì hàn kí o tó fọwọ́ sí i."
+    },
+    "sponsors": {
+      "open": "Ṣí GitHub Sponsors",
+      "hint": "Yan ìpele ẹ̀ẹ̀kan ṣoṣo (One-time)."
+    },
+    "lightning": {
+      "note": "Àpò-owó Lightning èyíkéyìí",
+      "open": "Ṣí nínú àpò-owó",
+      "qr": "Kóòdù QR",
+      "hint": "Fi áàpù àpò-owó rẹ ṣe síkáànù kóòdù náà, tàbí daakọ àdírẹ́sì sínú rẹ̀."
+    },
+    "kofi": "Ṣàtìlẹ́yìn fún mi lórí Ko-fi",
+    "paypal": {
+      "hint": "Ẹ̀bùn ẹ̀ẹ̀kan ṣoṣo ti US$20, nípasẹ̀ PayPal tàbí káàdì."
+    }
+  },
+  "game": {
+    "left": "Ó kù {{count}}",
+    "leftLabel": {
+      "blue_other": "Káàdì {{count}} ló kù fún Búlúù",
+      "orange_other": "Káàdì {{count}} ló kù fún Ọsàn"
+    },
+    "turn": {
+      "blue": "Búlúù ló kàn",
+      "orange": "Ọsàn ló kàn"
+    },
+    "phase": {
+      "hint": "Ìtọ́ka",
+      "guess": "Àméfò"
+    },
+    "you": {
+      "blue": {
+        "hinter": "Ìwọ: Olùtọ́ka Búlúù",
+        "guesser": "Ìwọ: Olùméfò Búlúù"
+      },
+      "orange": {
+        "hinter": "Ìwọ: Olùtọ́ka Ọsàn",
+        "guesser": "Ìwọ: Olùméfò Ọsàn"
+      },
+      "none": "Ò ń wòran"
+    },
+    "board": "Pátákó",
+    "card": {
+      "blue": "{{word}}, Búlúù",
+      "orange": "{{word}}, Ọsàn",
+      "neutral": "{{word}}, òfo",
+      "trap": "{{word}}, pańpẹ́",
+      "notFound": "{{label}}. A kò rí i",
+      "picked": "{{label}}. {{names}} ló yàn án"
+    },
+    "timer": "Ó kù ìṣẹ́jú-àáyá {{seconds}}",
+    "hint": "Ìtọ́ka",
+    "hintFrom": {
+      "blue": "Ìtọ́ka Búlúù",
+      "orange": "Ìtọ́ka Ọsàn"
+    },
+    "hintLine": "{{word}} · {{count}}",
+    "guessesLeft_other": "Àméfò {{count}} ló kù",
+    "hintWord": "Ọ̀rọ̀ ìtọ́ka",
+    "count": "Iye",
+    "less": "Dín ọ̀kan kù",
+    "more": "Fi ọ̀kan kún",
+    "send": "Fi ránṣẹ́",
+    "reveal": "Ṣí èyí tí o yàn",
+    "endTurn": "Parí ìgbà",
+    "pickFirst": "Tẹ káàdì kan láti yàn án, lẹ́yìn náà ṣí i.",
+    "waitHint": {
+      "blue": "À ń dúró de ìtọ́ka Búlúù…",
+      "orange": "À ń dúró de ìtọ́ka Ọsàn…"
+    },
+    "waitGuess": {
+      "blue": "Búlúù ń méfò…",
+      "orange": "Ọsàn ń méfò…"
+    },
+    "won": {
+      "blue": {
+        "all-found": "Búlúù borí: wọ́n rí gbogbo ọ̀rọ̀ wọn.",
+        "trap": "Búlúù borí: Ọsàn ṣí pańpẹ́."
+      },
+      "orange": {
+        "all-found": "Ọsàn borí: wọ́n rí gbogbo ọ̀rọ̀ wọn.",
+        "trap": "Ọsàn borí: Búlúù ṣí pańpẹ́."
+      }
+    },
+    "log": "Àkọsílẹ̀",
+    "aimedAt": "Ó tọ́ka sí: {{cards}}",
+    "playAgain": "Tún ṣeré",
+    "swapTeams": "Pààrọ̀ ẹgbẹ́",
+    "waitRematch": "À ń dúró de agbàlejò láti bẹ̀rẹ̀ eré tuntun.",
+    "noHints": "Kò tíì sí ìtọ́ka.",
+    "error": {
+      "empty": "Tẹ ọ̀rọ̀ ìtọ́ka.",
+      "has-space": "Ìtọ́ka gbọ́dọ̀ jẹ́ ọ̀rọ̀ kan, láìsí àlàfo.",
+      "too-long": "Ìtọ́ka yẹn ti gùn jù.",
+      "has-digit": "Ìtọ́ka kò gbọ́dọ̀ ní nọ́ńbà nínú.",
+      "bad-char": "Lo lẹ́tà nìkan; àmì - tàbí ’ kan péré ló lè wà láàárín wọn.",
+      "same-as-card": "Ìtọ́ka kò lè jẹ́ ọ̀rọ̀ tó wà lórí pátákó: {{word}}.",
+      "contains-card": "Ìtọ́ka kò lè ní ọ̀rọ̀ tó wà lórí pátákó nínú: {{word}}.",
+      "inside-card": "Ìtọ́ka kò lè jẹ́ apá kan ọ̀rọ̀ tó wà lórí pátákó: {{word}}.",
+      "game-over": "Eré ti parí.",
+      "wrong-phase": "A kò lè ṣe ìyẹn báyìí.",
+      "bad-count": "Iye gbọ́dọ̀ wà láti 1 dé 9.",
+      "bad-card": "Káàdì yẹn kò sí lórí pátákó.",
+      "already-revealed": "A ti ṣí káàdì yẹn tẹ́lẹ̀.",
+      "no-reveal-yet": "Ṣí káàdì kan, ó kéré tán, kí o tó parí ìgbà rẹ.",
+      "not-your-team": "Ẹgbẹ́ kejì ló kàn.",
+      "wrong-role": "Kì í ṣe ipa rẹ láti ṣe èyí.",
+      "not-seated": "Àwọn tó jókòó nìkan ló lè ṣeré.",
+      "no-game": "Kò sí eré tó ń lọ lọ́wọ́."
+    }
+  }
+}

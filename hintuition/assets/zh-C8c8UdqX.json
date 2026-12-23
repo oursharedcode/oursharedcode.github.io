@@ -1,0 +1,344 @@
+{
+  "app": {
+    "name": "Hintuition",
+    "tagline": "两队对战，一词提示。找出自己队的词，避开陷阱。"
+  },
+  "socket": {
+    "idle": "未连接。",
+    "connecting": "正在连接……",
+    "open": "已连接。",
+    "waiting": "连接已断开，{{seconds}} 秒后重试……",
+    "closed": {
+      "replaced": "这个房间已在另一个标签页或另一台设备上打开。",
+      "expired": "这个房间两小时没人玩，已经关闭。",
+      "kicked": "房主已把你移出房间。",
+      "unknown-room": "没有这个房间码对应的房间。",
+      "bad-token": "这台设备已经无法重新加入那个房间。",
+      "room-full": "这个房间已满。",
+      "left": "你已离开房间。"
+    }
+  },
+  "api": {
+    "network": "无法连接房间服务器。",
+    "rate-limited": "这里新建的房间太多了，请在 {{minutes}} 分钟后重试。",
+    "other": "出了点问题（{{code}}）。"
+  },
+  "home": {
+    "name": "输入你的名字",
+    "create": "创建房间",
+    "code": "房间码",
+    "join": "加入",
+    "practice": "和机器人练习（即将上线）",
+    "language": "语言",
+    "needName": "请先输入名字。",
+    "badCode": "房间码是五个英文字母，不含元音字母。"
+  },
+  "room": {
+    "title": "房间 {{code}}",
+    "away": "{{name}}（暂离）",
+    "leave": "离开",
+    "sound": "声音"
+  },
+  "lobby": {
+    "invite": "邀请玩家",
+    "qr": "加入链接的二维码",
+    "copy": "复制链接",
+    "copied": "链接已复制",
+    "team": {
+      "blue": "蓝队",
+      "orange": "橙队"
+    },
+    "role": {
+      "hinter": "提示者",
+      "guesser": "猜词者"
+    },
+    "takeSeat": "坐这里",
+    "sit": {
+      "blue": {
+        "hinter": "当蓝队提示者",
+        "guesser": "当蓝队猜词者"
+      },
+      "orange": {
+        "hinter": "当橙队提示者",
+        "guesser": "当橙队猜词者"
+      }
+    },
+    "you": "（我）",
+    "leaveSeat": "离开座位",
+    "unseated": "还没入座",
+    "move": "移到……",
+    "movePlayer": "移动 {{name}}",
+    "target": {
+      "blue": {
+        "hinter": "蓝队提示者",
+        "guesser": "蓝队猜词者"
+      },
+      "orange": {
+        "hinter": "橙队提示者",
+        "guesser": "橙队猜词者"
+      }
+    },
+    "remove": "移出",
+    "removePlayer": "移出 {{name}}",
+    "settings": "设置",
+    "board": "棋盘",
+    "boardSize": {
+      "4x5": "20 张卡片（4×5）",
+      "5x5": "25 张卡片（5×5）"
+    },
+    "wordLang": "词库语言",
+    "beta": "测试版",
+    "theme": "主题",
+    "secondTheme": "第二主题",
+    "allWords": "全部词语",
+    "themes": {
+      "animals": "动物",
+      "plants": "植物",
+      "food": "食物",
+      "home": "家居",
+      "body": "身体与服饰",
+      "jobs": "职业",
+      "places": "地点",
+      "transport": "交通",
+      "earth": "大地与天空",
+      "science": "科学",
+      "arts": "艺术与音乐",
+      "sport": "运动与游戏",
+      "tales": "童话与奇幻",
+      "christmas26": "冬日节庆26"
+    },
+    "difficulty": "难度",
+    "difficulties": {
+      "easy": "简单",
+      "normal": "普通",
+      "hard": "困难"
+    },
+    "difficultyHelp": {
+      "easy": "简单：同一队的词之间关联更多。",
+      "normal": "普通：词语随机分给两队。",
+      "hard": "困难：容易联想到一起的词会被分到不同的队。"
+    },
+    "hintSec": "提示限时",
+    "guessSec": "猜词限时",
+    "timerOff": "不限时",
+    "timerSeconds": "{{seconds}} 秒",
+    "christmas": "2026 圣诞节",
+    "start": "开始游戏",
+    "waitForHost": "由房主开始游戏。",
+    "error": {
+      "seat-taken": "这个座位已经有人了。",
+      "team-full": "这一队已经有五名猜词者了。",
+      "bot-guesser": "这一队由机器人负责猜词。",
+      "not-host": "只有房主可以这样做。",
+      "game-running": "游戏已经在进行中。",
+      "no-such-player": "这名玩家已经离开了。",
+      "bad-hinters": "每队都需要一名提示者。",
+      "no-guesser": "每队至少需要一名猜词者。",
+      "too-many-guessers": "每队最多五名猜词者。",
+      "mixed-guessers": "机器人猜词时，队里不能有其他猜词者。",
+      "no-human": "至少要有一个座位由真人来坐。"
+    }
+  },
+  "howto": {
+    "title": "怎么玩",
+    "detail": "详细规则",
+    "shots": {
+      "lobby": "准备阶段：每队选出一名提示者和几名猜词者，再由房主开始游戏。",
+      "hinter": "提示者能看到分布图，输入一个词并设定数字。",
+      "guesser": "猜词者看到提示后，选一张卡片并翻开。",
+      "board": "电视或笔记本电脑可以把棋盘展示给全场的人看。",
+      "end": "游戏结束：公开整张分布图，以及这一局的所有提示。"
+    },
+    "idea": {
+      "title": "游戏简介",
+      "text": "蓝队和橙队在同一个棋盘上比赛，看谁先找出自己队的词。每队有一名提示者，只有提示者能看到哪些词属于哪一队，队里的其他人都是猜词者。提示者只能说一个词和一个数字。"
+    },
+    "board": {
+      "title": "棋盘",
+      "size": "由词语卡片排成的网格：20 张（4×5）或 25 张（5×5）。其中藏着：",
+      "team": "蓝队卡片 ● 和橙队卡片 ■。先手的一队多一张卡片。",
+      "neutral": "中立卡片，不属于任何一队。",
+      "trap": "一张陷阱卡 ✕。翻开陷阱的队伍立刻输掉。",
+      "map": "只有提示者能看到分布图，上面标着每张卡片属于谁。"
+    },
+    "turn": {
+      "title": "回合流程",
+      "hint": "提示者输入一个词和一个数字，例如“大海 2”。这个词要能让人联想到本队的几张卡片，数字就是这些卡片的张数。",
+      "oneWord": "提示必须是一个词。",
+      "notOnBoard": "不能是棋盘上还没翻开的词，也不能是其中某个词的一部分。",
+      "guess": "猜词者一起商量，然后一张一张地翻开卡片。",
+      "own": "本队的卡片：猜对了，想继续就继续。",
+      "neutral": "中立卡片：你们的回合结束。",
+      "other": "对方的卡片：算对方的，你们的回合也结束。",
+      "trap": "陷阱：你们队直接输掉。",
+      "limit": "猜词者至少要翻开一张卡片。之后可以随时停下，但最多只能翻开“数字 + 1”张。多出来的那一张，是留给之前没猜完的提示的。"
+    },
+    "winning": {
+      "title": "获胜",
+      "text": "抢先翻开本队的全部卡片就获胜，哪怕最后一张是对方替你们翻开的。另外，只要对方翻开陷阱，你们就立刻获胜。"
+    },
+    "bots": {
+      "title": "和机器人一起玩",
+      "text": "任何座位都可以交给机器人。机器人靠从大量文本中学来的词语联想来思考，所以它们的提示有时会很直白。“简单”机器人打得稳、节奏慢；“困难”机器人会把更多卡片联系在一起，也更敢冒险。在练习模式里，你和一名机器人搭档，对战一支机器人队伍。"
+    },
+    "tips": {
+      "title": "如何给出好提示",
+      "safe": "找一个贴合本队卡片、又不会让人想到危险卡片的词，尤其要避开陷阱。",
+      "risk": "数字越大，进展越快，但风险也越大。",
+      "quiet": "不能解释，不能用手去指，也不能挤眉弄眼：提示就是一个词加一个数字，仅此而已。"
+    }
+  },
+  "board": {
+    "badge": "大屏幕",
+    "host": "房主：{{name}}",
+    "scan": "用手机扫码即可加入。",
+    "full": "这个房间已经有三块大屏幕了。"
+  },
+  "tv": {
+    "code": "房间码",
+    "hint": "输入房间码",
+    "open": "在电视上打开",
+    "steps": {
+      "title": "如何在电视上打开：",
+      "phone": "在手机上：",
+      "create": "创建房间，查看房间码。",
+      "tv": "在电视的浏览器里：",
+      "go": "打开 {{address}}",
+      "type": "在电视页面的输入框里输入房间码。",
+      "press": "按“在电视上打开”按钮。"
+    }
+  },
+  "credits": {
+    "title": "致谢",
+    "back": "返回",
+    "licence": "Hintuition 是自由软件，采用 GNU AGPL 第 3 版许可证。",
+    "libraries": "我们使用的程序库",
+    "data": "我们使用的词语数据",
+    "sounds": "我们使用的音效"
+  },
+  "support": {
+    "open": "支持作者",
+    "title": "支持作者",
+    "close": "关闭",
+    "scan": "扫码查看支持方式",
+    "panelQr": "用手机打开“支持作者”页面的二维码",
+    "copyPayId": "复制 PayID",
+    "copyAddress": "复制地址",
+    "copied": "已复制",
+    "selected": "已选中，请手动复制",
+    "voluntary": "这是自愿的一次性打赏：你没有任何义务，也不会解锁任何内容。付款在这些平台的网站上，或在你自己的钱包、银行应用里完成，不在本游戏内进行。",
+    "payid": {
+      "note": "适用于澳大利亚",
+      "hint": "在银行应用里选择向 PayID 付款，粘贴这个地址，再输入任意金额。确认之前，银行会显示收款账户的名称。"
+    },
+    "sponsors": {
+      "open": "打开 GitHub Sponsors",
+      "hint": "请选择一次性（One-time）档位。"
+    },
+    "lightning": {
+      "note": "任意 Lightning 钱包",
+      "open": "在钱包中打开",
+      "qr": "二维码",
+      "hint": "用钱包应用扫码，或把地址复制到钱包里。"
+    },
+    "kofi": "在 Ko-fi 上支持我",
+    "paypal": {
+      "hint": "一次性打赏 20 美元，可用 PayPal 或银行卡支付。"
+    }
+  },
+  "game": {
+    "left": "剩 {{count}} 张",
+    "leftLabel": {
+      "blue_other": "蓝队还剩 {{count}} 张卡片",
+      "orange_other": "橙队还剩 {{count}} 张卡片"
+    },
+    "turn": {
+      "blue": "蓝队回合",
+      "orange": "橙队回合"
+    },
+    "phase": {
+      "hint": "提示阶段",
+      "guess": "猜词阶段"
+    },
+    "you": {
+      "blue": {
+        "hinter": "你是蓝队提示者",
+        "guesser": "你是蓝队猜词者"
+      },
+      "orange": {
+        "hinter": "你是橙队提示者",
+        "guesser": "你是橙队猜词者"
+      },
+      "none": "你在观战"
+    },
+    "board": "棋盘",
+    "card": {
+      "blue": "{{word}}，蓝队",
+      "orange": "{{word}}，橙队",
+      "neutral": "{{word}}，中立",
+      "trap": "{{word}}，陷阱",
+      "notFound": "{{label}}。未找到",
+      "picked": "{{label}}。选择者：{{names}}"
+    },
+    "timer": "剩余 {{seconds}} 秒",
+    "hint": "提示",
+    "hintFrom": {
+      "blue": "蓝队的提示",
+      "orange": "橙队的提示"
+    },
+    "hintLine": "{{word}} · {{count}}",
+    "guessesLeft_other": "还可以猜 {{count}} 次",
+    "hintWord": "提示词",
+    "count": "数字",
+    "less": "减一",
+    "more": "加一",
+    "send": "发送",
+    "reveal": "翻开所选",
+    "endTurn": "结束回合",
+    "pickFirst": "先点一张卡片选中它，再翻开。",
+    "waitHint": {
+      "blue": "等待蓝队的提示……",
+      "orange": "等待橙队的提示……"
+    },
+    "waitGuess": {
+      "blue": "蓝队正在猜词……",
+      "orange": "橙队正在猜词……"
+    },
+    "won": {
+      "blue": {
+        "all-found": "蓝队获胜：他们的词已全部找出。",
+        "trap": "蓝队获胜：橙队翻开了陷阱。"
+      },
+      "orange": {
+        "all-found": "橙队获胜：他们的词已全部找出。",
+        "trap": "橙队获胜：蓝队翻开了陷阱。"
+      }
+    },
+    "log": "历史记录",
+    "aimedAt": "目标：{{cards}}",
+    "playAgain": "再来一局",
+    "swapTeams": "交换队伍",
+    "waitRematch": "等待房主开始新一局。",
+    "noHints": "还没有提示。",
+    "error": {
+      "empty": "请输入提示词。",
+      "has-space": "提示必须是一个词，不能有空格。",
+      "too-long": "这个提示太长了。",
+      "has-digit": "提示里不能有数字。",
+      "bad-char": "只能用文字，字与字之间最多夹一个连字符或撇号。",
+      "same-as-card": "提示不能是棋盘上的词：{{word}}。",
+      "contains-card": "提示里不能包含棋盘上的词：{{word}}。",
+      "inside-card": "提示不能是棋盘上某个词的一部分：{{word}}。",
+      "game-over": "游戏已结束。",
+      "wrong-phase": "现在不能这样做。",
+      "bad-count": "数字必须在 1 到 9 之间。",
+      "bad-card": "棋盘上没有这张卡片。",
+      "already-revealed": "这张卡片已经翻开了。",
+      "no-reveal-yet": "至少翻开一张卡片，才能结束回合。",
+      "not-your-team": "现在是对方的回合。",
+      "wrong-role": "你的角色不能进行这个操作。",
+      "not-seated": "只有入座的玩家才能玩。",
+      "no-game": "当前没有正在进行的游戏。"
+    }
+  }
+}

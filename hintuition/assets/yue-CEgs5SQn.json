@@ -1,0 +1,344 @@
+{
+  "app": {
+    "name": "Hintuition",
+    "tagline": "兩隊對決，一詞提示。搵出自己隊嘅詞，避開陷阱。"
+  },
+  "socket": {
+    "idle": "未連線。",
+    "connecting": "連線中……",
+    "open": "已連線。",
+    "waiting": "斷咗線，{{seconds}} 秒後再試……",
+    "closed": {
+      "replaced": "呢個房間已經喺另一個分頁或者另一部裝置開咗。",
+      "expired": "呢個房間兩個鐘冇人玩，已經關閉。",
+      "kicked": "房主已經將你移出呢個房間。",
+      "unknown-room": "搵唔到呢個房號嘅房間。",
+      "bad-token": "呢部裝置已經唔可以重新加入嗰個房間。",
+      "room-full": "呢個房間已經滿人。",
+      "left": "你已經離開房間。"
+    }
+  },
+  "api": {
+    "network": "連唔到房間伺服器。",
+    "rate-limited": "呢度建立咗太多新房間，請 {{minutes}} 分鐘後再試。",
+    "other": "出咗啲問題（{{code}}）。"
+  },
+  "home": {
+    "name": "輸入你嘅名",
+    "create": "建立房間",
+    "code": "房號",
+    "join": "加入",
+    "practice": "同機械人練習（即將推出）",
+    "language": "語言",
+    "needName": "請先輸入你嘅名。",
+    "badCode": "房號由五個英文字母組成，冇元音。"
+  },
+  "room": {
+    "title": "房間 {{code}}",
+    "away": "{{name}}（暫離）",
+    "leave": "離開",
+    "sound": "聲效"
+  },
+  "lobby": {
+    "invite": "邀請玩家",
+    "qr": "加入連結嘅 QR 碼",
+    "copy": "複製連結",
+    "copied": "已複製連結",
+    "team": {
+      "blue": "藍隊",
+      "orange": "橙隊"
+    },
+    "role": {
+      "hinter": "提示者",
+      "guesser": "估詞者"
+    },
+    "takeSeat": "坐呢度",
+    "sit": {
+      "blue": {
+        "hinter": "做藍隊提示者",
+        "guesser": "做藍隊估詞者"
+      },
+      "orange": {
+        "hinter": "做橙隊提示者",
+        "guesser": "做橙隊估詞者"
+      }
+    },
+    "you": "（你）",
+    "leaveSeat": "離座",
+    "unseated": "未入座",
+    "move": "移去……",
+    "movePlayer": "幫 {{name}} 換位",
+    "target": {
+      "blue": {
+        "hinter": "藍隊提示者",
+        "guesser": "藍隊估詞者"
+      },
+      "orange": {
+        "hinter": "橙隊提示者",
+        "guesser": "橙隊估詞者"
+      }
+    },
+    "remove": "移除",
+    "removePlayer": "移除 {{name}}",
+    "settings": "設定",
+    "board": "棋盤",
+    "boardSize": {
+      "4x5": "20 張卡（4×5）",
+      "5x5": "25 張卡（5×5）"
+    },
+    "wordLang": "字卡語言",
+    "beta": "測試版",
+    "theme": "主題",
+    "secondTheme": "第二主題",
+    "allWords": "全部詞語",
+    "themes": {
+      "animals": "動物",
+      "plants": "植物",
+      "food": "飲食",
+      "home": "家居",
+      "body": "身體同衣服",
+      "jobs": "職業",
+      "places": "地方",
+      "transport": "交通",
+      "earth": "大地同天空",
+      "science": "科學",
+      "arts": "藝術同音樂",
+      "sport": "運動同遊戲",
+      "tales": "童話同奇幻",
+      "christmas26": "聖誕26"
+    },
+    "difficulty": "難度",
+    "difficulties": {
+      "easy": "簡單",
+      "normal": "普通",
+      "hard": "困難"
+    },
+    "difficultyHelp": {
+      "easy": "簡單：每隊嘅詞之間有較多共通點。",
+      "normal": "普通：啲詞會隨機分俾兩隊。",
+      "hard": "困難：有關聯嘅詞會拆開分俾兩隊。"
+    },
+    "hintSec": "提示限時",
+    "guessSec": "估詞限時",
+    "timerOff": "唔限時",
+    "timerSeconds": "{{seconds}} 秒",
+    "christmas": "聖誕 2026",
+    "start": "開始遊戲",
+    "waitForHost": "由房主開始遊戲。",
+    "error": {
+      "seat-taken": "呢個位已經有人坐咗。",
+      "team-full": "嗰隊已經有五個估詞者。",
+      "bot-guesser": "嗰隊由機械人負責估詞。",
+      "not-host": "只有房主先可以咁做。",
+      "game-running": "遊戲已經開始咗。",
+      "no-such-player": "嗰位玩家已經走咗。",
+      "bad-hinters": "每隊都要有一個提示者。",
+      "no-guesser": "每隊最少要有一個估詞者。",
+      "too-many-guessers": "每隊最多只可以有五個估詞者。",
+      "mixed-guessers": "機械人估詞者唔可以同其他人一齊估。",
+      "no-human": "最少要有一個位係真人。"
+    }
+  },
+  "howto": {
+    "title": "點樣玩",
+    "detail": "詳細規則",
+    "shots": {
+      "lobby": "大廳：每隊揀好提示者同估詞者，然後由房主開始遊戲。",
+      "hinter": "提示者睇到分佈圖，輸入一個詞，再揀數字。",
+      "guesser": "估詞者睇到提示，揀一張卡再揭開佢。",
+      "board": "電視或者手提電腦可以將棋盤顯示俾全場人睇。",
+      "end": "完場：成張分佈圖會公開，連同成局嘅所有提示。"
+    },
+    "idea": {
+      "title": "玩法簡介",
+      "text": "藍隊同橙隊喺同一個棋盤上鬥快，搵出自己隊嘅詞。每隊有一個提示者，佢睇得到邊啲詞屬於邊隊；隊入面其他人都係估詞者。提示者只可以講一個詞同一個數字。"
+    },
+    "board": {
+      "title": "棋盤",
+      "size": "棋盤由字卡排成一格格：20 張（4×5）或者 25 張（5×5）。當中藏住：",
+      "team": "藍隊卡 ● 同橙隊卡 ■。先行嗰隊會多一張卡。",
+      "neutral": "中立卡，唔屬於任何一隊。",
+      "trap": "一個陷阱 ✕。邊隊揭開陷阱，就即刻輸。",
+      "map": "只有提示者睇到分佈圖，知道每張卡係邊種卡。"
+    },
+    "turn": {
+      "title": "一個回合",
+      "hint": "提示者輸入一個詞同一個數字，例如「大海 2」。個詞要連繫到自己隊嘅幾張卡；個數字就講明係幾多張。",
+      "oneWord": "提示一定要係一個詞。",
+      "notOnBoard": "提示唔可以係棋盤上仲未揭開嘅詞，亦唔可以係呢啲詞嘅一部分。",
+      "guess": "估詞者一齊傾，然後逐張揭開卡。",
+      "own": "自己隊嘅卡：好嘢，想繼續就繼續。",
+      "neutral": "中立卡：你哋嘅回合完結。",
+      "other": "對方嘅卡：算佢哋嘅，你哋嘅回合亦完結。",
+      "trap": "陷阱：你哋隊輸咗。",
+      "limit": "估詞者最少要揭一張卡。之後隨時可以停，但最多只可以揭「數字 + 1」張。多出嗰張，係俾你哋追返之前嘅提示。"
+    },
+    "winning": {
+      "title": "點樣贏",
+      "text": "搶先揭晒自己隊所有卡就贏，就算最後一張係對方幫你哋揭都算。另外，對方揭開陷阱，你哋就即刻贏。"
+    },
+    "bots": {
+      "title": "同機械人玩",
+      "text": "每個位都可以由機械人坐。機械人靠喺大量文字入面學到嘅詞語聯想去諗，所以佢哋嘅提示可能會幾直白。「簡單」機械人玩得穩陣但慢；「困難」機械人會連繫更多卡，亦會冒更大風險。喺練習模式，你會同一個機械人拍檔，對戰一隊機械人。"
+    },
+    "tips": {
+      "title": "好提示嘅竅門",
+      "safe": "揀一個配合自己隊啲卡、又唔會令人聯想到危險卡嘅詞，最緊要避開陷阱。",
+      "risk": "數字越大越快，但風險亦越大。",
+      "quiet": "唔可以解釋、指嚟指去或者做表情：提示就只係一個詞加一個數字，冇其他。"
+    }
+  },
+  "board": {
+    "badge": "共用螢幕",
+    "host": "房主：{{name}}",
+    "scan": "用手機掃描 QR 碼加入。",
+    "full": "呢個房間已經有三部共用螢幕。"
+  },
+  "tv": {
+    "code": "房號",
+    "hint": "輸入房號",
+    "open": "開電視畫面",
+    "steps": {
+      "title": "點樣喺電視開：",
+      "phone": "喺手機：",
+      "create": "建立房間，睇吓房號。",
+      "tv": "喺電視嘅瀏覽器：",
+      "go": "打開 {{address}}",
+      "type": "喺電視嘅房號欄輸入房號。",
+      "press": "撳「開電視畫面」掣。"
+    }
+  },
+  "credits": {
+    "title": "鳴謝",
+    "back": "返回",
+    "licence": "Hintuition 係自由軟件，按 GNU AGPL 第 3 版授權。",
+    "libraries": "我哋用到嘅程式庫",
+    "data": "我哋用到嘅詞語資料",
+    "sounds": "我哋用到嘅聲效"
+  },
+  "support": {
+    "open": "支持作者",
+    "title": "支持作者",
+    "close": "關閉",
+    "scan": "掃描 QR 碼，睇吓點樣支持",
+    "panelQr": "用手機打開「支持作者」頁面嘅 QR 碼",
+    "copyPayId": "複製 PayID",
+    "copyAddress": "複製地址",
+    "copied": "已複製",
+    "selected": "已選取，請自行複製",
+    "voluntary": "自願嘅一次性打賞：你唔欠任何嘢，亦唔會解鎖任何嘢。付款喺對方網站，或者你自己嘅錢包或銀行應用程式完成，唔係喺呢個遊戲入面。",
+    "payid": {
+      "note": "適用於澳洲",
+      "hint": "喺銀行應用程式揀用 PayID 付款，貼上呢個地址，再輸入任何金額。確認之前，銀行會顯示收款戶口嘅名稱。"
+    },
+    "sponsors": {
+      "open": "打開 GitHub Sponsors",
+      "hint": "揀一次性（One-time）方案。"
+    },
+    "lightning": {
+      "note": "任何 Lightning 錢包",
+      "open": "喺錢包打開",
+      "qr": "QR 碼",
+      "hint": "用錢包應用程式掃描個碼，或者將地址複製入去。"
+    },
+    "kofi": "喺 Ko-fi 支持我",
+    "paypal": {
+      "hint": "一次性打賞 US$20，可以用 PayPal 或者信用卡。"
+    }
+  },
+  "game": {
+    "left": "剩 {{count}} 張",
+    "leftLabel": {
+      "blue_other": "藍隊仲剩 {{count}} 張卡",
+      "orange_other": "橙隊仲剩 {{count}} 張卡"
+    },
+    "turn": {
+      "blue": "輪到藍隊",
+      "orange": "輪到橙隊"
+    },
+    "phase": {
+      "hint": "提示中",
+      "guess": "估詞中"
+    },
+    "you": {
+      "blue": {
+        "hinter": "你：藍隊提示者",
+        "guesser": "你：藍隊估詞者"
+      },
+      "orange": {
+        "hinter": "你：橙隊提示者",
+        "guesser": "你：橙隊估詞者"
+      },
+      "none": "你喺度觀戰"
+    },
+    "board": "棋盤",
+    "card": {
+      "blue": "{{word}}，藍隊",
+      "orange": "{{word}}，橙隊",
+      "neutral": "{{word}}，中立",
+      "trap": "{{word}}，陷阱",
+      "notFound": "{{label}}。未搵到",
+      "picked": "{{label}}。{{names}} 揀咗"
+    },
+    "timer": "剩 {{seconds}} 秒",
+    "hint": "提示",
+    "hintFrom": {
+      "blue": "藍隊嘅提示",
+      "orange": "橙隊嘅提示"
+    },
+    "hintLine": "{{word}} · {{count}}",
+    "guessesLeft_other": "仲可以估 {{count}} 次",
+    "hintWord": "提示詞",
+    "count": "數字",
+    "less": "減一",
+    "more": "加一",
+    "send": "送出",
+    "reveal": "揭開呢張",
+    "endTurn": "結束回合",
+    "pickFirst": "撳一張卡揀佢，再揭開。",
+    "waitHint": {
+      "blue": "等緊藍隊嘅提示……",
+      "orange": "等緊橙隊嘅提示……"
+    },
+    "waitGuess": {
+      "blue": "藍隊估緊……",
+      "orange": "橙隊估緊……"
+    },
+    "won": {
+      "blue": {
+        "all-found": "藍隊贏：自己隊嘅詞全部搵到。",
+        "trap": "藍隊贏：橙隊揭開咗陷阱。"
+      },
+      "orange": {
+        "all-found": "橙隊贏：自己隊嘅詞全部搵到。",
+        "trap": "橙隊贏：藍隊揭開咗陷阱。"
+      }
+    },
+    "log": "紀錄",
+    "aimedAt": "目標：{{cards}}",
+    "playAgain": "再玩一局",
+    "swapTeams": "兩隊對調",
+    "waitRematch": "等緊房主開始新一局。",
+    "noHints": "暫時未有提示。",
+    "error": {
+      "empty": "請輸入提示詞。",
+      "has-space": "提示要係一個詞，唔可以有空格。",
+      "too-long": "呢個提示太長。",
+      "has-digit": "提示唔可以有數字。",
+      "bad-char": "只可以用文字，中間最多夾一個連字號或者撇號。",
+      "same-as-card": "提示唔可以係棋盤上嘅詞：{{word}}。",
+      "contains-card": "提示唔可以包含棋盤上嘅詞：{{word}}。",
+      "inside-card": "提示唔可以係棋盤上某個詞嘅一部分：{{word}}。",
+      "game-over": "遊戲已經完咗。",
+      "wrong-phase": "而家唔可以咁做。",
+      "bad-count": "數字要喺 1 至 9 之間。",
+      "bad-card": "棋盤上冇呢張卡。",
+      "already-revealed": "呢張卡已經揭開咗。",
+      "no-reveal-yet": "結束回合之前，最少要揭開一張卡。",
+      "not-your-team": "而家輪到對方。",
+      "wrong-role": "你嘅角色唔可以咁做。",
+      "not-seated": "要入咗座嘅玩家先可以玩。",
+      "no-game": "而家冇遊戲進行緊。"
+    }
+  }
+}
