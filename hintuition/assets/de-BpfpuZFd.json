@@ -175,7 +175,8 @@
     },
     "winning": {
       "title": "Gewinnen",
-      "text": "Dein Team gewinnt, wenn zuerst alle seine Karten aufgedeckt sind, auch wenn das andere Team die letzte davon aufdeckt. Oder sofort, wenn das andere Team die Falle aufdeckt."
+      "text": "Dein Team gewinnt, wenn zuerst alle seine Karten aufgedeckt sind, auch wenn das andere Team die letzte davon aufdeckt. Oder sofort, wenn das andere Team die Falle aufdeckt.",
+      "left": "Oben auf dem Bildschirm zeigt „● 7 ■ 8“, wie viele Karten jedes Team noch hat."
     },
     "bots": {
       "title": "Mit Bots spielen",

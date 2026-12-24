@@ -175,7 +175,8 @@
     },
     "winning": {
       "title": "Como ganhar",
-      "text": "Revele primeiro todas as cartas do seu time, mesmo que o outro time revele a última por vocês. Ou ganhe na hora quando o outro time revelar a armadilha."
+      "text": "Revele primeiro todas as cartas do seu time, mesmo que o outro time revele a última por vocês. Ou ganhe na hora quando o outro time revelar a armadilha.",
+      "left": "No alto da tela, “● 7 ■ 8” mostra quantas cartas faltam para cada time."
     },
     "bots": {
       "title": "Jogando com bots",

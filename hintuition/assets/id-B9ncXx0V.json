@@ -175,7 +175,8 @@
     },
     "winning": {
       "title": "Menang",
-      "text": "Buka semua kartu timmu lebih dulu, walaupun tim lawan yang membuka kartu terakhirmu. Atau langsung menang saat tim lawan membuka jebakan."
+      "text": "Buka semua kartu timmu lebih dulu, walaupun tim lawan yang membuka kartu terakhirmu. Atau langsung menang saat tim lawan membuka jebakan.",
+      "left": "Di bagian atas layar, “● 7 ■ 8” menunjukkan sisa kartu tiap tim."
     },
     "bots": {
       "title": "Bermain dengan bot",

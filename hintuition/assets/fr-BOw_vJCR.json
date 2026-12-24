@@ -175,7 +175,8 @@
     },
     "winning": {
       "title": "Gagner",
-      "text": "Révèle toutes les cartes de ton équipe en premier, même si c’est l’autre équipe qui révèle la dernière pour toi. Ou gagne aussitôt quand l’autre équipe révèle le piège."
+      "text": "Révèle toutes les cartes de ton équipe en premier, même si c’est l’autre équipe qui révèle la dernière pour toi. Ou gagne aussitôt quand l’autre équipe révèle le piège.",
+      "left": "En haut de l’écran, « ● 7 ■ 8 » indique combien de cartes il reste à trouver à chaque équipe."
     },
     "bots": {
       "title": "Jouer avec des bots",

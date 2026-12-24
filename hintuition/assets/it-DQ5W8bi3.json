@@ -175,7 +175,8 @@
     },
     "winning": {
       "title": "Come si vince",
-      "text": "La tua squadra vince se scopre per prima tutte le sue carte, anche se l’ultima gliela scopre l’altra squadra. Oppure vince subito quando l’altra squadra scopre la trappola."
+      "text": "La tua squadra vince se scopre per prima tutte le sue carte, anche se l’ultima gliela scopre l’altra squadra. Oppure vince subito quando l’altra squadra scopre la trappola.",
+      "left": "In alto sullo schermo, «● 7 ■ 8» indica quante carte restano a ogni squadra."
     },
     "bots": {
       "title": "Giocare con i bot",
