@@ -189,7 +189,6 @@
     }
   },
   "board": {
-    "badge": "Schermo condiviso",
     "host": "Host: {{name}}",
     "scan": "Inquadra il codice con il telefono per entrare.",
     "full": "Questa stanza ha già tre schermi condivisi."

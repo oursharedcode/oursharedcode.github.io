@@ -189,7 +189,6 @@
     }
   },
   "board": {
-    "badge": "Tela do tabuleiro",
     "host": "Anfitrião: {{name}}",
     "scan": "Escaneie o código com o celular para entrar.",
     "full": "Esta sala já tem três telas do tabuleiro."

@@ -189,7 +189,6 @@
     }
   },
   "board": {
-    "badge": "Layar bersama",
     "host": "Tuan rumah: {{name}}",
     "scan": "Pindai kode dengan ponselmu untuk bergabung.",
     "full": "Ruang ini sudah punya tiga layar bersama."

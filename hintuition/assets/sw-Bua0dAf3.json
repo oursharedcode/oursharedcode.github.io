@@ -189,7 +189,6 @@
     }
   },
   "board": {
-    "badge": "Skrini ya pamoja",
     "host": "Mwenyeji: {{name}}",
     "scan": "Changanua msimbo kwa simu yako ili ujiunge.",
     "full": "Chumba hiki tayari kina skrini tatu za pamoja."

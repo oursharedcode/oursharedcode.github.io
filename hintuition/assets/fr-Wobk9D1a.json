@@ -189,7 +189,6 @@
     }
   },
   "board": {
-    "badge": "Écran commun",
     "host": "Hôte : {{name}}",
     "scan": "Scanne le code avec ton téléphone pour rejoindre.",
     "full": "Ce salon a déjà trois écrans communs."

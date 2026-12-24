@@ -189,7 +189,6 @@
     }
   },
   "board": {
-    "badge": "Spielfeld-Bildschirm",
     "host": "Gastgeber: {{name}}",
     "scan": "Scanne den Code mit deinem Handy, um beizutreten.",
     "full": "Dieser Raum hat schon drei Spielfeld-Bildschirme."
