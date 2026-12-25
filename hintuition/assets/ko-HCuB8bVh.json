@@ -37,7 +37,8 @@
     "title": "방 {{code}}",
     "away": "{{name}} (자리 비움)",
     "leave": "나가기",
-    "sound": "소리"
+    "sound": "소리",
+    "hurray": "만세!"
   },
   "lobby": {
     "invite": "플레이어 초대",

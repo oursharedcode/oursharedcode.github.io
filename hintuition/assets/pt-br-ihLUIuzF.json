@@ -37,7 +37,8 @@
     "title": "Sala {{code}}",
     "away": "{{name}} (ausente)",
     "leave": "Sair",
-    "sound": "Som"
+    "sound": "Som",
+    "hurray": "Viva!"
   },
   "lobby": {
     "invite": "Convidar jogadores",

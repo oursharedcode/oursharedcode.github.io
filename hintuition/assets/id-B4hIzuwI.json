@@ -37,7 +37,8 @@
     "title": "Ruang {{code}}",
     "away": "{{name}} (tidak aktif)",
     "leave": "Keluar",
-    "sound": "Suara"
+    "sound": "Suara",
+    "hurray": "Hore!"
   },
   "lobby": {
     "invite": "Undang pemain",

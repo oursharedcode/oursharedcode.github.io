@@ -37,7 +37,8 @@
     "title": "房间 {{code}}",
     "away": "{{name}}（暂离）",
     "leave": "离开",
-    "sound": "声音"
+    "sound": "声音",
+    "hurray": "好耶！"
   },
   "lobby": {
     "invite": "邀请玩家",

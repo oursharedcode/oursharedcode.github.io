@@ -37,7 +37,8 @@
     "title": "Stanza {{code}}",
     "away": "{{name}} (assente)",
     "leave": "Esci",
-    "sound": "Audio"
+    "sound": "Audio",
+    "hurray": "Evviva!"
   },
   "lobby": {
     "invite": "Invita giocatori",

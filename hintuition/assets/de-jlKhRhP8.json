@@ -37,7 +37,8 @@
     "title": "Raum {{code}}",
     "away": "{{name}} (abwesend)",
     "leave": "Verlassen",
-    "sound": "Ton"
+    "sound": "Ton",
+    "hurray": "Hurra!"
   },
   "lobby": {
     "invite": "Spieler einladen",

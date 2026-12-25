@@ -37,7 +37,8 @@
     "title": "Salon {{code}}",
     "away": "{{name}} (hors ligne)",
     "leave": "Quitter",
-    "sound": "Son"
+    "sound": "Son",
+    "hurray": "Hourra !"
   },
   "lobby": {
     "invite": "Inviter des joueurs",

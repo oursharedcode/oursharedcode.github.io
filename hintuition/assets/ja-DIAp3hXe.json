@@ -37,7 +37,8 @@
     "title": "ルーム：{{code}}",
     "away": "{{name}}（離席中）",
     "leave": "退出",
-    "sound": "サウンド"
+    "sound": "サウンド",
+    "hurray": "やったー！"
   },
   "lobby": {
     "invite": "プレイヤーを招待",

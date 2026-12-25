@@ -37,7 +37,8 @@
     "title": "اتاق {{code}}",
     "away": "{{name}} (آفلاین)",
     "leave": "خروج",
-    "sound": "صدا"
+    "sound": "صدا",
+    "hurray": "هورا!"
   },
   "lobby": {
     "invite": "دعوت از بازیکن‌ها",

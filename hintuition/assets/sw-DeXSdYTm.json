@@ -37,7 +37,8 @@
     "title": "Chumba {{code}}",
     "away": "{{name}} (hayupo)",
     "leave": "Ondoka",
-    "sound": "Sauti"
+    "sound": "Sauti",
+    "hurray": "Hongera!"
   },
   "lobby": {
     "invite": "Alika wachezaji",
