@@ -153,7 +153,7 @@
     },
     "idea": {
       "title": "L’idea",
-      "text": "Due squadre, Blu e Arancione, fanno a gara a trovare le proprie parole su un tabellone comune. Ogni squadra ha un Suggeritore, che vede quali parole sono di quale squadra. Tutti gli altri della squadra sono Indovini. Il Suggeritore può dire solo una parola e un numero."
+      "text": "Due squadre, Blu e Arancione, fanno a gara a trovare le proprie parole su un tabellone comune. Un indizio è solo una parola e un numero.\nOgni squadra ha un Suggeritore e degli Indovini. Il Suggeritore sa quali parole del tabellone comune sono della sua squadra e dà un indizio. Gli Indovini capiscono che cosa intendeva."
     },
     "board": {
       "title": "Il tabellone",

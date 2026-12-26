@@ -153,7 +153,7 @@
     },
     "idea": {
       "title": "La idea",
-      "text": "Dos equipos, Azul y Naranja, compiten por encontrar sus propias palabras en un tablero común. Cada equipo tiene un Guía, que ve qué palabras son de qué equipo. Todos los demás del equipo son Adivinadores. El Guía solo puede decir una palabra y un número."
+      "text": "Dos equipos, Azul y Naranja, compiten por encontrar sus propias palabras en un tablero común. Una pista es solo una palabra y un número.\nCada equipo tiene un Guía y varios Adivinadores. El Guía sabe qué palabras del tablero común son de su equipo y da una pista. Los Adivinadores deciden qué ha querido decir."
     },
     "board": {
       "title": "El tablero",

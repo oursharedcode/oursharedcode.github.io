@@ -153,7 +153,7 @@
     },
     "idea": {
       "title": "Le principe",
-      "text": "Deux équipes, les Bleus et les Orange, font la course pour trouver leurs mots sur un plateau commun. Chaque équipe a un Guide, qui voit à quelle équipe appartient chaque mot. Tous les autres joueurs de l’équipe sont des Devineurs. Le Guide n’a le droit de dire qu’un seul mot et un nombre."
+      "text": "Deux équipes, les Bleus et les Orange, font la course pour trouver leurs mots sur un plateau commun. Un indice, c’est seulement un mot et un nombre.\nChaque équipe a un Guide et des Devineurs. Le Guide sait quels mots du plateau commun appartiennent à son équipe, et donne un indice. Les Devineurs cherchent ce qu’il a voulu dire."
     },
     "board": {
       "title": "Le plateau",

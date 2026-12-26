@@ -153,7 +153,7 @@
     },
     "idea": {
       "title": "A ideia",
-      "text": "Dois times, Azul e Laranja, disputam quem acha primeiro as próprias palavras num tabuleiro comum. Cada time tem um Guia, que vê quais palavras são de qual time. Todos os outros do time são Adivinhos. O Guia só pode dizer uma palavra e um número."
+      "text": "Dois times, Azul e Laranja, disputam quem acha primeiro as próprias palavras num tabuleiro comum. Uma dica é só uma palavra e um número.\nCada time tem um Guia e Adivinhos. O Guia sabe quais palavras do tabuleiro comum são do seu time e dá uma dica. Os Adivinhos decidem o que ele quis dizer."
     },
     "board": {
       "title": "O tabuleiro",

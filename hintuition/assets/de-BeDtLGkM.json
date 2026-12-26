@@ -153,7 +153,7 @@
     },
     "idea": {
       "title": "Die Idee",
-      "text": "Zwei Teams, Blau und Orange, suchen um die Wette ihre eigenen Wörter auf einem gemeinsamen Spielfeld. Jedes Team hat einen Tippgeber, der sieht, welche Wörter zu welchem Team gehören. Alle anderen im Team sind Rater. Der Tippgeber darf nur ein Wort und eine Zahl sagen."
+      "text": "Zwei Teams, Blau und Orange, suchen um die Wette ihre eigenen Wörter auf einem gemeinsamen Spielfeld. Ein Tipp ist nur ein Wort und eine Zahl.\nJedes Team hat einen Tippgeber und Rater. Der Tippgeber weiß, welche Wörter auf dem gemeinsamen Spielfeld zu seinem Team gehören, und gibt einen Tipp. Die Rater überlegen, was er gemeint hat."
     },
     "board": {
       "title": "Das Spielfeld",

@@ -153,7 +153,7 @@
     },
     "idea": {
       "title": "Idenya",
-      "text": "Dua tim, Biru dan Oranye, berlomba menemukan kata-kata mereka sendiri di satu papan bersama. Tiap tim punya satu Pemberi Petunjuk, yang bisa melihat kata mana milik tim mana. Anggota tim lainnya adalah Penebak. Pemberi Petunjuk hanya boleh menyebut satu kata dan satu angka."
+      "text": "Dua tim, Biru dan Oranye, berlomba menemukan kata-kata mereka sendiri di satu papan bersama. Petunjuk hanyalah satu kata dan satu angka.\nTiap tim punya satu Pemberi Petunjuk dan para Penebak. Pemberi Petunjuk tahu kata mana di papan bersama yang milik timnya, lalu memberi petunjuk. Para Penebak menentukan apa maksudnya."
     },
     "board": {
       "title": "Papan",
