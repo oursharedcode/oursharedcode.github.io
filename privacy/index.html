@@ -49,15 +49,18 @@ footer { color: var(--muted); font-size: .9rem; }
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="updated">For <strong>www.oursharedcode.com</strong>. Last updated 15 December 2026.</p>
+<p class="updated">For <strong>www.oursharedcode.com</strong>. Last updated 26 December 2026.</p>
 
 <p class="lede">The short version: this site has no accounts, no sign-ups, and no
 database of users. Nothing you type into the tools here is sent to us or stored
-on a server. Three things do reach a server: the ads on some pages; a visitor
-counter that records which country a visit came from and nothing else; and, on
-the tip page only, a counter of which buttons are pressed. This page explains
-exactly what each one does, how to switch the ads off, and how to stay out of
-either counter. The two studio pages also fetch their fonts and the map's
+on a server. The game <a href="#hintuition">Hintuition</a> is different, because
+people play it together: the name and the hints you type there go to its server,
+and are deleted when the room closes. Four other things do reach a server: the
+ads on some pages; a visitor counter on the two studio pages that records which
+country a visit came from and nothing else; on the tip page only, a counter of
+which buttons are pressed; and a count of visits to Hintuition. This page
+explains exactly what each one does, how to switch the ads off, and how to stay
+out of the counters. The two studio pages also fetch their fonts and the map's
 drawing code from Google, set out under
 <a href="#google-files">Fonts and map code from Google</a>. A tip, if you send
 one, is paid through another service, and what that service passes on to us is
@@ -70,16 +73,19 @@ it. You can reach the operator at
 
 <h2>What we collect directly</h2>
 <p>No personal details. There is no registration, no login, no contact form and
-no newsletter. We do not ask for your name, your email address, or any other
-personal detail, and nothing we store has a place for one. There is no
+no newsletter. We do not ask for your real name, your email address, or any
+other personal detail, and nothing we store has a place for one. The game
+<a href="#hintuition">Hintuition</a> asks what to call you in its room; any
+nickname will do, and it is deleted with the room. There is no
 conventional analytics package here either — no Google Analytics, no tracking
-pixels, nothing that follows you from one day to the next. Two counters of our
+pixels, nothing that follows you from one day to the next. Three counters of our
 own are the exceptions. The per-country visitor tally described under
 <a href="#visitor-counter">Visitor counter and map</a> records a country code
 and nothing that identifies you. The tip page's counter, described under
 <a href="#tip-counter">What the tip page counts</a>, records what is pressed on
 that one page, under a label that changes every day and does not say who you
-are.</p>
+are. The game's counter, described under <a href="#hintuition">Hintuition</a>,
+keeps daily totals and nothing about you.</p>
 
 <h2>Hosting</h2>
 <p>The site is served as static files by GitHub Pages. Like any web host,
@@ -115,6 +121,68 @@ if you tick <em>Remember</em>. The list of repositories you opened recently is
 always kept there, so the studio can offer them again. That request is Bitbucket's to handle, under the
 <a href="https://www.atlassian.com/legal/privacy-policy" rel="nofollow noopener" target="_blank">Atlassian Privacy Policy</a>.
 If you never press that button, the studio never contacts Bitbucket.</p>
+
+<h2 id="hintuition">Hintuition</h2>
+<p><a href="/hintuition/">Hintuition</a> is a word game that people play
+together, each on their own phone or computer. It has no accounts and shows no
+ads. Its page talks to one server, which we run on Cloudflare Workers at
+<code>hintuition-api.oursharedcode.com</code>, for two purposes: the rooms
+people play in, and a count of visits. The rooms work like this:</p>
+<ul>
+  <li><strong>While a room is open</strong>, the server holds what the people in
+  it need to see: the name each player typed, the teams, the cards, the hints and
+  the guesses. Any nickname will do as a name. A room closes two hours after a
+  player last did something in it, and everything in it is then deleted.</li>
+  <li><strong>When someone makes a room</strong>, the server keeps a one-way hash
+  of their IP address, mixed with a secret key we hold, so that nobody can make
+  more than ten rooms an hour. The hash cannot be turned back into an IP address,
+  and it is deleted an hour after the last room they made.</li>
+  <li><strong>Your browser remembers</strong>, in its <code>localStorage</code>,
+  the name you typed, the language you picked, whether you turned the sound off,
+  and a key to your seat, so that a reload brings you back to the room. Clearing
+  your browser storage erases all of it.</li>
+</ul>
+<p>The count of visits began on 26 December 2026. We added it to learn whether
+the game is played, and where people stop. It works like this:</p>
+<ul>
+  <li><strong>What is counted.</strong> That the game was opened, and whether the
+  same browser tab then got into a room, played a game, opened the Support Author
+  sheet, or used one of the ways to tip in it. Each is counted once per tab,
+  however often you reload. A TV that shows the board is counted separately.</li>
+  <li><strong>What the page sends with it.</strong> The language it is shown in.
+  For a visit, also whether the screen is a phone's or larger, and one of seven
+  words for where you came from: a room invitation, a search engine, a social
+  network, another page of this site, another game of ours, somewhere else, or
+  nowhere. For a room or a game, whether you made the room or joined it. For a
+  tip, which way you pressed first.</li>
+  <li><strong>What it never sends.</strong> The address of the page you came from, your
+  player name, the room's code, a hint, an amount, or whether a payment was
+  made.</li>
+  <li><strong>What the server adds.</strong> For a visit, the two-letter country
+  code Cloudflare has already worked out for the connection. Countries are
+  counted in a tally of their own, never together with the details above.</li>
+  <li><strong>What is kept.</strong> Numbers, and nothing else: how many of each
+  there were on each day. There is no list of visits, no time of day, and nothing
+  that joins one visit to another or to you. A day's numbers are deleted after
+  400 days.</li>
+  <li><strong>Your IP address is never stored.</strong> To stop floods, the
+  server counts how many calls each address makes in a minute, in its working
+  memory only. The address is not saved with the numbers, not written to a
+  database of ours, and not kept in any log we hold.</li>
+  <li><strong>No cookies.</strong> The page keeps one note in your browser's
+  <code>sessionStorage</code>, <code>hintuition.counted</code>, which names the
+  steps this tab has already reported. Your browser deletes it when you close the
+  tab.</li>
+  <li><strong>Anyone can see the numbers</strong>, on
+  <a href="/hintuition/stats/">a public page</a>. We have no others, and they are
+  never used for advertising.</li>
+</ul>
+<p>Cloudflare necessarily handles the requests themselves in order to run that
+server, under the
+<a href="https://www.cloudflare.com/privacypolicy/" rel="nofollow noopener" target="_blank">Cloudflare Privacy Policy</a>.
+If you would rather not be counted, turn on <em>Do Not Track</em> or
+<em>Global Privacy Control</em> in your browser. The page then sends nothing to
+the counter, and the game works exactly as before.</p>
 
 <h2>Advertising cookies</h2>
 <p>Some pages on this site show ads served by Google AdSense. Pages that do not
@@ -290,8 +358,10 @@ page, its cards and its copy buttons working exactly as before.</p>
 
 <h2>Your rights</h2>
 <p>Unless you have sent a tip, we hold nothing that tells us who you are. The
-visitor counter keeps only country totals, plus a short-lived hash that cannot
-be reversed or traced back to you and that expires within 12 hours. The tip
+studios' visitor counter keeps only country totals, plus a short-lived hash that
+cannot be reversed or traced back to you and that expires within 12 hours.
+<a href="#hintuition">Hintuition</a>'s counter keeps only daily totals, and what
+its rooms hold is deleted when they close. The tip
 page's counter keeps, for 90 days, the records described under
 <a href="#tip-counter">What the tip page counts</a>. They carry a daily label,
 not a name or an address, so we cannot look a person up in them; if you want a
@@ -314,7 +384,11 @@ under 13. We do not knowingly collect any information from children.</p>
 <h2>Changes</h2>
 <p>If this policy changes, the revised version will appear at this address with
 a new date at the top. Material changes are described here rather than made
-quietly. The most recent: on 15 December 2026 the Buy Me a Coffee button came
+quietly. The most recent: on 26 December 2026 the game
+<a href="#hintuition">Hintuition</a> began counting its visits, and got a section
+of its own here. The section also says what the game's rooms and your browser
+already kept, which this page had not said since the game came online on
+20 December. Before that, on 15 December 2026, the Buy Me a Coffee button came
 off the tip page and the home page's sheet, so this page no longer lists it as
 a way to tip; a tip already sent through it stays in Buy Me a Coffee's records,
 under its own policy. Before that, on 10 December 2026, this page began covering
