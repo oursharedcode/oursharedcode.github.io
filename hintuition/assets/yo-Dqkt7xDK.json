@@ -43,6 +43,7 @@
   "room": {
     "title": "Yàrá {{code}}",
     "away": "{{name}} (kò sí níbẹ̀)",
+    "botFor": "{{name}} (bọ́ọ̀tì)",
     "leave": "Kúrò",
     "sound": "Ìró",
     "hurray": "Ẹ kú oríire!"
@@ -340,6 +341,7 @@
     "playAgain": "Tún ṣeré",
     "swapTeams": "Pààrọ̀ ẹgbẹ́",
     "waitRematch": "À ń dúró de agbàlejò láti bẹ̀rẹ̀ eré tuntun.",
+    "takeover": "Jẹ́ kí bọ́ọ̀tì ṣeré fún {{name}}",
     "noHints": "Kò tíì sí ìtọ́ka.",
     "error": {
       "empty": "Tẹ ọ̀rọ̀ ìtọ́ka.",

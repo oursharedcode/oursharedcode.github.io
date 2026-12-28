@@ -43,6 +43,7 @@
   "room": {
     "title": "Sala {{code}}",
     "away": "{{name}} (ausente)",
+    "botFor": "{{name}} (bot)",
     "leave": "Sair",
     "sound": "Som",
     "hurray": "Viva!"
@@ -348,6 +349,7 @@
     "playAgain": "Jogar de novo",
     "swapTeams": "Trocar times",
     "waitRematch": "Esperando o anfitrião começar um novo jogo.",
+    "takeover": "Deixar um bot jogar por {{name}}",
     "noHints": "Nenhuma dica ainda.",
     "error": {
       "empty": "Digite a palavra da dica.",

@@ -43,6 +43,7 @@
   "room": {
     "title": "Chumba {{code}}",
     "away": "{{name}} (hayupo)",
+    "botFor": "{{name}} (roboti)",
     "leave": "Ondoka",
     "sound": "Sauti",
     "hurray": "Hongera!"
@@ -343,6 +344,7 @@
     "playAgain": "Cheza tena",
     "swapTeams": "Badilisha timu",
     "waitRematch": "Tunasubiri mwenyeji aanzishe mchezo mpya.",
+    "takeover": "Ruhusu roboti icheze badala ya {{name}}",
     "noHints": "Bado hakuna vidokezo.",
     "error": {
       "empty": "Andika neno la kidokezo.",

@@ -43,6 +43,7 @@
   "room": {
     "title": "Ruang {{code}}",
     "away": "{{name}} (tidak aktif)",
+    "botFor": "{{name}} (bot)",
     "leave": "Keluar",
     "sound": "Suara",
     "hurray": "Hore!"
@@ -340,6 +341,7 @@
     "playAgain": "Main lagi",
     "swapTeams": "Tukar tim",
     "waitRematch": "Menunggu tuan rumah memulai permainan baru.",
+    "takeover": "Biarkan bot bermain untuk {{name}}",
     "noHints": "Belum ada petunjuk.",
     "error": {
       "empty": "Ketik kata petunjuk.",

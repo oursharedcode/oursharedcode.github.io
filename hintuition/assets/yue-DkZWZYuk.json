@@ -43,6 +43,7 @@
   "room": {
     "title": "房間 {{code}}",
     "away": "{{name}}（暫離）",
+    "botFor": "{{name}}（機械人）",
     "leave": "離開",
     "sound": "聲效",
     "hurray": "好嘢！"
@@ -340,6 +341,7 @@
     "playAgain": "再玩一局",
     "swapTeams": "兩隊對調",
     "waitRematch": "等緊房主開始新一局。",
+    "takeover": "畀機械人代 {{name}} 玩",
     "noHints": "暫時未有提示。",
     "error": {
       "empty": "請輸入提示詞。",

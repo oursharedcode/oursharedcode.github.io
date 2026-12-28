@@ -43,6 +43,7 @@
   "room": {
     "title": "Salon {{code}}",
     "away": "{{name}} (hors ligne)",
+    "botFor": "{{name}} (bot)",
     "leave": "Quitter",
     "sound": "Son",
     "hurray": "Hourra !"
@@ -346,6 +347,7 @@
     "playAgain": "Rejouer",
     "swapTeams": "Échanger les équipes",
     "waitRematch": "On attend que l’hôte lance une nouvelle partie.",
+    "takeover": "Laisser un bot jouer pour {{name}}",
     "noHints": "Pas encore d’indice.",
     "error": {
       "empty": "Écris ton indice.",

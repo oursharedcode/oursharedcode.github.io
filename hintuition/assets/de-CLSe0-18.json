@@ -43,6 +43,7 @@
   "room": {
     "title": "Raum {{code}}",
     "away": "{{name}} (abwesend)",
+    "botFor": "{{name}} (Bot)",
     "leave": "Verlassen",
     "sound": "Ton",
     "hurray": "Hurra!"
@@ -343,6 +344,7 @@
     "playAgain": "Neues Spiel",
     "swapTeams": "Teams tauschen",
     "waitRematch": "Warte, bis der Gastgeber ein neues Spiel startet.",
+    "takeover": "Bot für {{name}} spielen lassen",
     "noHints": "Noch keine Tipps.",
     "error": {
       "empty": "Gib ein Tippwort ein.",

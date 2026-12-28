@@ -43,6 +43,7 @@
   "room": {
     "title": "Stanza {{code}}",
     "away": "{{name}} (assente)",
+    "botFor": "{{name}} (bot)",
     "leave": "Esci",
     "sound": "Audio",
     "hurray": "Evviva!"
@@ -348,6 +349,7 @@
     "playAgain": "Gioca ancora",
     "swapTeams": "Scambia squadre",
     "waitRematch": "In attesa che l’host avvii una nuova partita.",
+    "takeover": "Fai giocare un bot al posto di {{name}}",
     "noHints": "Ancora nessun indizio.",
     "error": {
       "empty": "Scrivi una parola indizio.",

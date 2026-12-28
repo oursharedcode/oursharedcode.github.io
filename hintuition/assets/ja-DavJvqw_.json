@@ -43,6 +43,7 @@
   "room": {
     "title": "ルーム：{{code}}",
     "away": "{{name}}（離席中）",
+    "botFor": "{{name}}（ボット）",
     "leave": "退出",
     "sound": "サウンド",
     "hurray": "やったー！"
@@ -340,6 +341,7 @@
     "playAgain": "もう一度遊ぶ",
     "swapTeams": "チーム入れ替え",
     "waitRematch": "ホストが新しいゲームを始めるのを待っています。",
+    "takeover": "{{name}}の代わりにボットがプレイ",
     "noHints": "まだヒントはありません。",
     "error": {
       "empty": "ヒントの言葉を入力してください。",
