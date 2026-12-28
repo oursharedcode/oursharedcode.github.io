@@ -28,7 +28,14 @@
     "create": "建立房間",
     "code": "房號",
     "join": "加入",
-    "practice": "同機械人練習（即將推出）",
+    "practice": "同機械人練習",
+    "practiceNote": "暫時只有英文詞。",
+    "practiceAs": "揀個角色就開始：",
+    "practiceRole": {
+      "hinter": "提示者",
+      "guesser": "估詞者"
+    },
+    "player": "玩家",
     "language": "語言",
     "needName": "請先輸入你嘅名。",
     "badCode": "房號由五個英文字母組成，冇元音。"
@@ -54,6 +61,8 @@
       "guesser": "估詞者"
     },
     "takeSeat": "坐呢度",
+    "addBot": "加入機械人",
+    "bot": "機械人 · {{level}}",
     "sit": {
       "blue": {
         "hinter": "做藍隊提示者",
@@ -120,6 +129,12 @@
       "normal": "普通：啲詞會隨機分俾兩隊。",
       "hard": "困難：有關聯嘅詞會拆開分俾兩隊。"
     },
+    "botLevel": "機械人難度",
+    "botLevels": {
+      "easy": "簡單",
+      "normal": "普通",
+      "hard": "困難"
+    },
     "hintSec": "提示限時",
     "guessSec": "估詞限時",
     "timerOff": "唔限時",
@@ -131,6 +146,8 @@
       "seat-taken": "呢個位已經有人坐咗。",
       "team-full": "嗰隊已經有五個估詞者。",
       "bot-guesser": "嗰隊由機械人負責估詞。",
+      "human-guessers": "嗰隊由真人負責估詞。",
+      "no-bots": "機械人暫時只可以用英文玩。",
       "not-host": "只有房主先可以咁做。",
       "game-running": "遊戲已經開始咗。",
       "no-such-player": "嗰位玩家已經走咗。",
@@ -295,6 +312,8 @@
     "less": "減一",
     "more": "加一",
     "send": "送出",
+    "unknownWord": "你嘅機械人隊友唔識呢個詞。",
+    "sendAnyway": "照樣送出",
     "reveal": "揭開呢張",
     "endTurn": "結束回合",
     "pickFirst": "撳一張卡揀佢，再揭開。",

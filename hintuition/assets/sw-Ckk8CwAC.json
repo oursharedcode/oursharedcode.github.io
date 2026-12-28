@@ -28,7 +28,14 @@
     "create": "Unda chumba",
     "code": "Msimbo wa chumba",
     "join": "Jiunge",
-    "practice": "Fanya mazoezi na roboti (hivi karibuni)",
+    "practice": "Fanya mazoezi na roboti",
+    "practiceNote": "Kwa sasa ni maneno ya Kiingereza tu.",
+    "practiceAs": "Chagua jukumu lako ili kuanza:",
+    "practiceRole": {
+      "hinter": "Mdokezaji",
+      "guesser": "Mkisiaji"
+    },
+    "player": "Mchezaji",
     "language": "Lugha",
     "needName": "Andika jina lako kwanza.",
     "badCode": "Msimbo wa chumba una herufi tano, bila irabu."
@@ -54,6 +61,8 @@
       "guesser": "Wakisiaji"
     },
     "takeSeat": "Kaa hapa",
+    "addBot": "Ongeza roboti",
+    "bot": "Roboti · {{level}}",
     "sit": {
       "blue": {
         "hinter": "Kuwa Mdokezaji wa Bluu",
@@ -120,6 +129,12 @@
       "normal": "Kawaida: maneno yanagawanywa kwa nasibu.",
       "hard": "Ngumu: maneno yanayohusiana yanagawanywa kati ya timu mbili."
     },
+    "botLevel": "Kiwango cha roboti",
+    "botLevels": {
+      "easy": "Rahisi",
+      "normal": "Kawaida",
+      "hard": "Ngumu"
+    },
     "hintSec": "Muda wa kidokezo",
     "guessSec": "Muda wa kukisia",
     "timerOff": "Bila kikomo",
@@ -131,6 +146,8 @@
       "seat-taken": "Kiti hicho kimeshachukuliwa.",
       "team-full": "Timu hiyo tayari ina Wakisiaji watano.",
       "bot-guesser": "Roboti inakisia kwa niaba ya timu hiyo.",
+      "human-guessers": "Watu wanakisia kwa niaba ya timu hiyo.",
+      "no-bots": "Kwa sasa roboti hucheza kwa Kiingereza tu.",
       "not-host": "Ni mwenyeji pekee anayeweza kufanya hivyo.",
       "game-running": "Mchezo tayari unaendelea.",
       "no-such-player": "Mchezaji huyo ameondoka.",
@@ -298,6 +315,8 @@
     "less": "Punguza moja",
     "more": "Ongeza moja",
     "send": "Tuma",
+    "unknownWord": "Roboti mwenzako hajui neno hili.",
+    "sendAnyway": "Tuma hata hivyo",
     "reveal": "Funua",
     "endTurn": "Maliza zamu",
     "pickFirst": "Gusa kadi ili uichague, kisha uifunue.",

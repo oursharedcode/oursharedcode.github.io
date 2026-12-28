@@ -28,7 +28,14 @@
     "create": "Raum erstellen",
     "code": "Raumcode",
     "join": "Beitreten",
-    "practice": "Mit Bots üben (bald)",
+    "practice": "Mit Bots üben",
+    "practiceNote": "Vorerst nur mit englischen Wörtern.",
+    "practiceAs": "Wähle deine Rolle, um zu starten:",
+    "practiceRole": {
+      "hinter": "Tippgeber",
+      "guesser": "Rater"
+    },
+    "player": "Spieler",
     "language": "Sprache",
     "needName": "Gib zuerst deinen Namen ein.",
     "badCode": "Ein Raumcode hat fünf Buchstaben, ohne Vokale."
@@ -54,6 +61,8 @@
       "guesser": "Rater"
     },
     "takeSeat": "Hinsetzen",
+    "addBot": "Bot hinzufügen",
+    "bot": "Bot · {{level}}",
     "sit": {
       "blue": {
         "hinter": "Tippgeber von Blau werden",
@@ -120,6 +129,12 @@
       "normal": "Normal: Die Wörter werden zufällig verteilt.",
       "hard": "Schwer: Wörter, die zusammenpassen, werden auf beide Teams verteilt."
     },
+    "botLevel": "Bot-Stufe",
+    "botLevels": {
+      "easy": "Leicht",
+      "normal": "Normal",
+      "hard": "Schwer"
+    },
     "hintSec": "Tippzeit",
     "guessSec": "Ratezeit",
     "timerOff": "Aus",
@@ -131,6 +146,8 @@
       "seat-taken": "Dieser Platz ist besetzt.",
       "team-full": "Dieses Team hat schon fünf Rater.",
       "bot-guesser": "Für dieses Team rät ein Bot.",
+      "human-guessers": "Für dieses Team raten Menschen.",
+      "no-bots": "Bots spielen vorerst nur auf Englisch.",
       "not-host": "Das kann nur der Gastgeber.",
       "game-running": "Das Spiel läuft schon.",
       "no-such-player": "Dieser Spieler ist gegangen.",
@@ -298,6 +315,8 @@
     "less": "Eins weniger",
     "more": "Eins mehr",
     "send": "Senden",
+    "unknownWord": "Dein Bot-Partner kennt dieses Wort nicht.",
+    "sendAnyway": "Trotzdem senden",
     "reveal": "Aufdecken",
     "endTurn": "Zug beenden",
     "pickFirst": "Tippe auf eine Karte, um sie zu wählen, und deck sie dann auf.",

@@ -28,7 +28,14 @@
     "create": "Ṣẹ̀dá yàrá",
     "code": "Kóòdù yàrá",
     "join": "Darapọ̀",
-    "practice": "Ìdánrawò pẹ̀lú bọ́ọ̀tì (ó ń bọ̀ láìpẹ́)",
+    "practice": "Ìdánrawò pẹ̀lú bọ́ọ̀tì",
+    "practiceNote": "Fún ìsinsìnyí, ọ̀rọ̀ Gẹ̀ẹ́sì nìkan ló wà.",
+    "practiceAs": "Yan ipa rẹ láti bẹ̀rẹ̀:",
+    "practiceRole": {
+      "hinter": "Olùtọ́ka",
+      "guesser": "Olùméfò"
+    },
+    "player": "Òṣèré",
     "language": "Èdè",
     "needName": "Kọ́kọ́ tẹ orúkọ rẹ.",
     "badCode": "Kóòdù yàrá ní lẹ́tà márùn-ún, kò sì ní fáwẹ̀lì kankan."
@@ -54,6 +61,8 @@
       "guesser": "Àwọn Olùméfò"
     },
     "takeSeat": "Jókòó síbí",
+    "addBot": "Fi bọ́ọ̀tì kún un",
+    "bot": "Bọ́ọ̀tì · {{level}}",
     "sit": {
       "blue": {
         "hinter": "Jókòó bí Olùtọ́ka Búlúù",
@@ -120,6 +129,12 @@
       "normal": "Déédé: a pín àwọn ọ̀rọ̀ láìṣe ètò kankan.",
       "hard": "Líle: a pín àwọn ọ̀rọ̀ tó bá ara wọn mu sí ẹgbẹ́ méjèèjì."
     },
+    "botLevel": "Ìpele bọ́ọ̀tì",
+    "botLevels": {
+      "easy": "Rọrùn",
+      "normal": "Déédé",
+      "hard": "Líle"
+    },
     "hintSec": "Àkókò ìtọ́ka",
     "guessSec": "Àkókò àméfò",
     "timerOff": "Kò sí",
@@ -131,6 +146,8 @@
       "seat-taken": "Ẹnìkan ti wà ní ìjókòó yẹn.",
       "team-full": "Ẹgbẹ́ yẹn ti ní Olùméfò márùn-ún.",
       "bot-guesser": "Bọ́ọ̀tì kan ló ń méfò fún ẹgbẹ́ yẹn.",
+      "human-guessers": "Àwọn ènìyàn ló ń méfò fún ẹgbẹ́ yẹn.",
+      "no-bots": "Fún ìsinsìnyí, èdè Gẹ̀ẹ́sì nìkan ni àwọn bọ́ọ̀tì fi ń ṣeré.",
       "not-host": "Agbàlejò nìkan ló lè ṣe ìyẹn.",
       "game-running": "Eré ti ń lọ lọ́wọ́.",
       "no-such-player": "Òṣèré yẹn ti kúrò.",
@@ -295,6 +312,8 @@
     "less": "Dín ọ̀kan kù",
     "more": "Fi ọ̀kan kún",
     "send": "Fi ránṣẹ́",
+    "unknownWord": "Bọ́ọ̀tì ẹlẹgbẹ́ rẹ kò mọ ọ̀rọ̀ yìí.",
+    "sendAnyway": "Fi ránṣẹ́ síbẹ̀síbẹ̀",
     "reveal": "Ṣí èyí tí o yàn",
     "endTurn": "Parí ìgbà",
     "pickFirst": "Tẹ káàdì kan láti yàn án, lẹ́yìn náà ṣí i.",

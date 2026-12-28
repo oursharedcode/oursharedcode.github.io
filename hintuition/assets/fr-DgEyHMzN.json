@@ -28,7 +28,14 @@
     "create": "Créer un salon",
     "code": "Code du salon",
     "join": "Rejoindre",
-    "practice": "S’entraîner avec des bots (bientôt)",
+    "practice": "S’entraîner avec des bots",
+    "practiceNote": "Pour l’instant, seulement avec des mots anglais.",
+    "practiceAs": "Choisis ton rôle pour commencer :",
+    "practiceRole": {
+      "hinter": "Guide",
+      "guesser": "Devineur"
+    },
+    "player": "Joueur",
     "language": "Langue",
     "needName": "Écris d’abord ton nom.",
     "badCode": "Un code de salon a cinq lettres, sans voyelle."
@@ -54,6 +61,8 @@
       "guesser": "Devineurs"
     },
     "takeSeat": "S’asseoir ici",
+    "addBot": "Ajouter un bot",
+    "bot": "Bot · {{level}}",
     "sit": {
       "blue": {
         "hinter": "Devenir Guide des Bleus",
@@ -120,6 +129,12 @@
       "normal": "Normal : les mots sont répartis au hasard.",
       "hard": "Difficile : les mots qui vont ensemble sont partagés entre les équipes."
     },
+    "botLevel": "Niveau des bots",
+    "botLevels": {
+      "easy": "Facile",
+      "normal": "Normal",
+      "hard": "Difficile"
+    },
     "hintSec": "Temps pour l’indice",
     "guessSec": "Temps pour deviner",
     "timerOff": "Illimité",
@@ -131,6 +146,8 @@
       "seat-taken": "Cette place est prise.",
       "team-full": "Cette équipe a déjà cinq Devineurs.",
       "bot-guesser": "Un bot devine pour cette équipe.",
+      "human-guessers": "Des humains devinent pour cette équipe.",
+      "no-bots": "Pour l’instant, les bots ne jouent qu’en anglais.",
       "not-host": "Seul l’hôte peut faire ça.",
       "game-running": "La partie est déjà en cours.",
       "no-such-player": "Cette personne a quitté le salon.",
@@ -301,6 +318,8 @@
     "less": "Un de moins",
     "more": "Un de plus",
     "send": "Envoyer",
+    "unknownWord": "Ton coéquipier bot ne connaît pas ce mot.",
+    "sendAnyway": "Envoyer quand même",
     "reveal": "Révéler",
     "endTurn": "Finir le tour",
     "pickFirst": "Touche une carte pour la choisir, puis révèle-la.",

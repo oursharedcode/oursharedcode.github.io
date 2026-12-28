@@ -28,7 +28,14 @@
     "create": "Crea stanza",
     "code": "Codice stanza",
     "join": "Entra",
-    "practice": "Allenati con i bot (in arrivo)",
+    "practice": "Allenati con i bot",
+    "practiceNote": "Per ora solo con parole inglesi.",
+    "practiceAs": "Scegli il tuo ruolo per iniziare:",
+    "practiceRole": {
+      "hinter": "Suggeritore",
+      "guesser": "Indovino"
+    },
+    "player": "Giocatore",
     "language": "Lingua",
     "needName": "Prima scrivi il tuo nome.",
     "badCode": "Il codice di una stanza ha cinque lettere, senza vocali."
@@ -54,6 +61,8 @@
       "guesser": "Indovini"
     },
     "takeSeat": "Siediti qui",
+    "addBot": "Aggiungi bot",
+    "bot": "Bot · {{level}}",
     "sit": {
       "blue": {
         "hinter": "Siediti come Suggeritore Blu",
@@ -120,6 +129,12 @@
       "normal": "Normale: le parole sono distribuite a caso.",
       "hard": "Difficile: le parole che vanno insieme sono divise tra le squadre."
     },
+    "botLevel": "Livello dei bot",
+    "botLevels": {
+      "easy": "Facile",
+      "normal": "Normale",
+      "hard": "Difficile"
+    },
     "hintSec": "Tempo per l’indizio",
     "guessSec": "Tempo per indovinare",
     "timerOff": "No",
@@ -131,6 +146,8 @@
       "seat-taken": "Quel posto è occupato.",
       "team-full": "Quella squadra ha già cinque Indovini.",
       "bot-guesser": "Per quella squadra indovina un bot.",
+      "human-guessers": "Per quella squadra indovinano delle persone.",
+      "no-bots": "Per ora i bot giocano solo in inglese.",
       "not-host": "Solo l’host può farlo.",
       "game-running": "La partita è già in corso.",
       "no-such-player": "Quel giocatore è uscito.",
@@ -303,6 +320,8 @@
     "less": "Uno in meno",
     "more": "Uno in più",
     "send": "Invia",
+    "unknownWord": "Il tuo compagno bot non conosce questa parola.",
+    "sendAnyway": "Invia comunque",
     "reveal": "Scopri carta",
     "endTurn": "Fine turno",
     "pickFirst": "Tocca una carta per sceglierla, poi scoprila.",

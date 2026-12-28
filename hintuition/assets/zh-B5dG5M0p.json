@@ -28,7 +28,14 @@
     "create": "创建房间",
     "code": "房间码",
     "join": "加入",
-    "practice": "和机器人练习（即将上线）",
+    "practice": "和机器人练习",
+    "practiceNote": "目前只有英语词语。",
+    "practiceAs": "选择角色即可开始：",
+    "practiceRole": {
+      "hinter": "提示者",
+      "guesser": "猜词者"
+    },
+    "player": "玩家",
     "language": "语言",
     "needName": "请先输入名字。",
     "badCode": "房间码是五个英文字母，不含元音字母。"
@@ -54,6 +61,8 @@
       "guesser": "猜词者"
     },
     "takeSeat": "坐这里",
+    "addBot": "添加机器人",
+    "bot": "机器人 · {{level}}",
     "sit": {
       "blue": {
         "hinter": "当蓝队提示者",
@@ -120,6 +129,12 @@
       "normal": "普通：词语随机分给两队。",
       "hard": "困难：容易联想到一起的词会被分到不同的队。"
     },
+    "botLevel": "机器人难度",
+    "botLevels": {
+      "easy": "简单",
+      "normal": "普通",
+      "hard": "困难"
+    },
     "hintSec": "提示限时",
     "guessSec": "猜词限时",
     "timerOff": "不限时",
@@ -131,6 +146,8 @@
       "seat-taken": "这个座位已经有人了。",
       "team-full": "这一队已经有五名猜词者了。",
       "bot-guesser": "这一队由机器人负责猜词。",
+      "human-guessers": "这一队由真人负责猜词。",
+      "no-bots": "机器人目前只能用英语玩。",
       "not-host": "只有房主可以这样做。",
       "game-running": "游戏已经在进行中。",
       "no-such-player": "这名玩家已经离开了。",
@@ -295,6 +312,8 @@
     "less": "减一",
     "more": "加一",
     "send": "发送",
+    "unknownWord": "你的机器人队友不认识这个词。",
+    "sendAnyway": "仍然发送",
     "reveal": "翻开所选",
     "endTurn": "结束回合",
     "pickFirst": "先点一张卡片选中它，再翻开。",

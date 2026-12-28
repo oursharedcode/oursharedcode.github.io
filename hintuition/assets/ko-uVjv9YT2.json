@@ -28,7 +28,14 @@
     "create": "방 만들기",
     "code": "방 코드",
     "join": "참가하기",
-    "practice": "봇과 연습하기 (준비 중)",
+    "practice": "봇과 연습하기",
+    "practiceNote": "지금은 영어 단어로만 할 수 있어요.",
+    "practiceAs": "역할을 고르면 시작해요:",
+    "practiceRole": {
+      "hinter": "힌트 담당",
+      "guesser": "맞히는 사람"
+    },
+    "player": "플레이어",
     "language": "언어",
     "needName": "먼저 이름을 입력하세요.",
     "badCode": "방 코드는 모음이 없는 영문 다섯 글자예요."
@@ -54,6 +61,8 @@
       "guesser": "맞히는 사람들"
     },
     "takeSeat": "여기 앉기",
+    "addBot": "봇 추가",
+    "bot": "봇 · {{level}}",
     "sit": {
       "blue": {
         "hinter": "파랑 팀 힌트 담당 맡기",
@@ -120,6 +129,12 @@
       "normal": "보통: 단어를 무작위로 나눠요.",
       "hard": "어려움: 서로 어울리는 단어들이 두 팀에 갈라져 있어요."
     },
+    "botLevel": "봇 난이도",
+    "botLevels": {
+      "easy": "쉬움",
+      "normal": "보통",
+      "hard": "어려움"
+    },
     "hintSec": "힌트 타이머",
     "guessSec": "맞히기 타이머",
     "timerOff": "꺼짐",
@@ -131,6 +146,8 @@
       "seat-taken": "이미 다른 사람이 앉은 자리예요.",
       "team-full": "그 팀에는 맞히는 사람이 이미 다섯 명이에요.",
       "bot-guesser": "그 팀은 봇이 맞히고 있어요.",
+      "human-guessers": "그 팀은 사람이 맞히고 있어요.",
+      "no-bots": "봇은 아직 영어로만 할 수 있어요.",
       "not-host": "방장만 할 수 있어요.",
       "game-running": "게임이 이미 진행 중이에요.",
       "no-such-player": "그 플레이어는 이미 나갔어요.",
@@ -295,6 +312,8 @@
     "less": "하나 줄이기",
     "more": "하나 늘리기",
     "send": "보내기",
+    "unknownWord": "같은 팀 봇이 이 단어를 몰라요.",
+    "sendAnyway": "그래도 보내기",
     "reveal": "고른 카드 뒤집기",
     "endTurn": "차례 끝내기",
     "pickFirst": "카드를 눌러서 고른 다음 뒤집으세요.",

@@ -28,7 +28,14 @@
     "create": "Buat ruang",
     "code": "Kode ruang",
     "join": "Gabung",
-    "practice": "Latihan dengan bot (segera hadir)",
+    "practice": "Latihan dengan bot",
+    "practiceNote": "Untuk saat ini hanya dengan kata bahasa Inggris.",
+    "practiceAs": "Pilih peranmu untuk mulai:",
+    "practiceRole": {
+      "hinter": "Pemberi Petunjuk",
+      "guesser": "Penebak"
+    },
+    "player": "Pemain",
     "language": "Bahasa",
     "needName": "Ketik namamu dulu.",
     "badCode": "Kode ruang terdiri dari lima huruf, tanpa huruf vokal."
@@ -54,6 +61,8 @@
       "guesser": "Penebak"
     },
     "takeSeat": "Duduk di sini",
+    "addBot": "Tambah bot",
+    "bot": "Bot · {{level}}",
     "sit": {
       "blue": {
         "hinter": "Jadi Pemberi Petunjuk Biru",
@@ -120,6 +129,12 @@
       "normal": "Normal: kata-kata dibagikan secara acak.",
       "hard": "Sulit: kata-kata yang berkaitan dipisah di antara kedua tim."
     },
+    "botLevel": "Tingkat bot",
+    "botLevels": {
+      "easy": "Mudah",
+      "normal": "Normal",
+      "hard": "Sulit"
+    },
     "hintSec": "Waktu petunjuk",
     "guessSec": "Waktu menebak",
     "timerOff": "Mati",
@@ -131,6 +146,8 @@
       "seat-taken": "Kursi itu sudah terisi.",
       "team-full": "Tim itu sudah punya lima Penebak.",
       "bot-guesser": "Yang menebak untuk tim itu adalah bot.",
+      "human-guessers": "Yang menebak untuk tim itu adalah orang.",
+      "no-bots": "Untuk saat ini bot hanya bermain dalam bahasa Inggris.",
       "not-host": "Hanya tuan rumah yang bisa melakukannya.",
       "game-running": "Permainan sudah berjalan.",
       "no-such-player": "Pemain itu sudah pergi.",
@@ -295,6 +312,8 @@
     "less": "Kurangi satu",
     "more": "Tambah satu",
     "send": "Kirim",
+    "unknownWord": "Rekan botmu tidak tahu kata ini.",
+    "sendAnyway": "Tetap kirim",
     "reveal": "Buka kartu",
     "endTurn": "Akhiri giliran",
     "pickFirst": "Ketuk kartu untuk memilihnya, lalu buka.",
