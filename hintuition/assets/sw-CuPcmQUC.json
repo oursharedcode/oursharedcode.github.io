@@ -53,6 +53,7 @@
     "qr": "Msimbo wa QR wa kiungo cha kujiunga",
     "copy": "Nakili kiungo",
     "copied": "Kiungo kimenakiliwa",
+    "share": "Shiriki",
     "team": {
       "blue": "Bluu",
       "orange": "Chungwa"
@@ -343,6 +344,7 @@
     "aimedAt": "Kadi lengwa: {{cards}}",
     "playAgain": "Cheza tena",
     "swapTeams": "Badilisha timu",
+    "share": "Shiriki mchezo",
     "waitRematch": "Tunasubiri mwenyeji aanzishe mchezo mpya.",
     "takeover": "Ruhusu roboti icheze badala ya {{name}}",
     "noHints": "Bado hakuna vidokezo.",

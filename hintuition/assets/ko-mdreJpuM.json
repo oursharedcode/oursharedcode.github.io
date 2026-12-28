@@ -53,6 +53,7 @@
     "qr": "참가 링크 QR 코드",
     "copy": "링크 복사",
     "copied": "링크를 복사했어요",
+    "share": "공유",
     "team": {
       "blue": "파랑 팀",
       "orange": "주황 팀"
@@ -340,6 +341,7 @@
     "aimedAt": "노린 카드: {{cards}}",
     "playAgain": "다시 하기",
     "swapTeams": "팀 바꾸기",
+    "share": "게임 공유",
     "waitRematch": "방장이 새 게임을 시작하기를 기다리고 있어요.",
     "takeover": "{{name}} 님 대신 봇이 플레이",
     "noHints": "아직 힌트가 없어요.",

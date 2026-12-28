@@ -53,6 +53,7 @@
     "qr": "Kóòdù QR fún lińkì ìdarapọ̀",
     "copy": "Daakọ lińkì",
     "copied": "A ti daakọ lińkì",
+    "share": "Pín",
     "team": {
       "blue": "Búlúù",
       "orange": "Ọsàn"
@@ -340,6 +341,7 @@
     "aimedAt": "Ó tọ́ka sí: {{cards}}",
     "playAgain": "Tún ṣeré",
     "swapTeams": "Pààrọ̀ ẹgbẹ́",
+    "share": "Pín eré náà",
     "waitRematch": "À ń dúró de agbàlejò láti bẹ̀rẹ̀ eré tuntun.",
     "takeover": "Jẹ́ kí bọ́ọ̀tì ṣeré fún {{name}}",
     "noHints": "Kò tíì sí ìtọ́ka.",

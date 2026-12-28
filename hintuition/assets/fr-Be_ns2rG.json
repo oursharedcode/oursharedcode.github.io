@@ -53,6 +53,7 @@
     "qr": "Code QR du lien pour rejoindre",
     "copy": "Copier le lien",
     "copied": "Lien copié",
+    "share": "Partager",
     "team": {
       "blue": "Bleus",
       "orange": "Orange"
@@ -346,6 +347,7 @@
     "aimedAt": "Cartes visées : {{cards}}",
     "playAgain": "Rejouer",
     "swapTeams": "Échanger les équipes",
+    "share": "Partager le jeu",
     "waitRematch": "On attend que l’hôte lance une nouvelle partie.",
     "takeover": "Laisser un bot jouer pour {{name}}",
     "noHints": "Pas encore d’indice.",
