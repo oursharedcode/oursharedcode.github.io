@@ -172,32 +172,30 @@
     },
     "idea": {
       "title": "A ideia",
-      "text": "Dois times, Azul e Laranja, disputam quem acha primeiro as próprias palavras num tabuleiro comum.\nCada time tem um Guia e Adivinhos. O Guia sabe quais palavras do tabuleiro comum são do seu time e dá uma dica: só uma palavra e um número. Os Adivinhos decidem o que ele quis dizer."
+      "text": "Dois times, Azul e Laranja, disputam quem acha primeiro as próprias palavras num tabuleiro comum.\nSente-se como Guia, e seu celular mostra de quem é cada carta. Sente-se como Adivinho, e quem escolhe as cartas é você. Tudo o que você tem para se guiar é a dica do Guia: uma palavra com um número depois."
     },
     "board": {
       "title": "O tabuleiro",
       "size": "Uma grade de cartas com palavras: 20 (4×5) ou 25 (5×5). Escondidas entre elas há:",
-      "team": "Cartas azuis ● e cartas laranja ■. O time que começa tem uma carta a mais.",
+      "team": "Cartas azuis ▲ e cartas laranja ■. O time que tem uma carta a mais começa.",
       "neutral": "Cartas neutras, que não são de ninguém.",
-      "trap": "Uma armadilha ✕. O time que revelar a armadilha perde na hora.",
-      "map": "Só os Guias veem o mapa de qual carta é de quem."
+      "trap": "Uma única armadilha ✕, a carta que custa ao seu time a partida inteira.",
+      "map": "Olhe o celular de um Adivinho ou a TV: nenhuma carta tem cor até ser revelada. O celular de um Guia mostra o mapa: as mesmas cartas, já com suas cores."
     },
     "turn": {
       "title": "A vez de cada time",
-      "hint": "O Guia digita uma palavra e um número, por exemplo “mar 2”. A palavra liga algumas cartas do time; o número diz quantas.",
-      "oneWord": "Tem que ser uma palavra só.",
-      "notOnBoard": "Não pode ser uma das palavras que ainda estão no tabuleiro, nem parte de uma delas.",
+      "hint": "O Guia digita uma dica, por exemplo “oceano · 2”. Leia assim: pense no mar e procure duas cartas.",
+      "refused": "O jogo não aceita duas palavras, nem a palavra de uma carta ainda não revelada, nem parte dessa palavra.",
       "guess": "Os Adivinhos conversam e revelam as cartas uma de cada vez.",
-      "own": "Carta do seu time: ótimo, continue se quiser.",
-      "neutral": "Neutra: a vez do seu time acaba.",
-      "other": "Carta do outro time: ela conta para eles, e a vez do seu time acaba.",
-      "trap": "A armadilha: seu time perde.",
-      "limit": "Os Adivinhos têm que revelar pelo menos uma carta. Depois disso, podem parar quando quiserem, e podem revelar no máximo o número + 1 cartas. A carta extra serve para recuperar uma dica anterior."
+      "own": "Sua vez só continua enquanto as cartas que você escolher forem do seu time.",
+      "trap": "A armadilha acaba com a partida inteira, e quem ganha é o outro time.",
+      "other": "Com uma carta do outro time, você perde a vez e diminui em um o contador dele; com uma carta neutra, você perde só a vez.",
+      "limit": "A tela mostra, ao lado da dica, os palpites que restam a você: um para cada carta de que a dica trata, e um de reserva que vale para qualquer dica que seu time já tenha recebido. No lugar de qualquer palpite, menos o primeiro, você pode tocar em “Passar a vez”."
     },
     "winning": {
       "title": "Como ganhar",
-      "text": "Revele primeiro todas as cartas do seu time, mesmo que o outro time revele a última por vocês. Ou ganhe na hora quando o outro time revelar a armadilha.",
-      "left": "No alto da tela, “● 7 ■ 8” mostra quantas cartas faltam para cada time."
+      "left": "No alto da tela, “▲ 7 ■ 8” conta as cartas que faltam para cada time. O número de um time diminui sempre que uma carta dele é revelada, não importa por quem.",
+      "text": "Leve o número do seu time a 0 para ganhar, e fique longe da armadilha: ela entrega a partida ao outro time."
     },
     "bots": {
       "title": "Jogando com bots",
@@ -207,7 +205,7 @@
       "title": "Boas dicas",
       "safe": "Procure uma palavra que combine com suas cartas e não combine com nada perigoso, principalmente com a armadilha.",
       "risk": "Números maiores são mais rápidos, mas mais arriscados.",
-      "quiet": "Não vale explicar, apontar nem fazer caretas: a dica é a palavra e o número, mais nada."
+      "quiet": "Depois de enviar a dica, vire estátua: um sorriso ou um suspiro seria uma segunda dica."
     }
   },
   "board": {
@@ -233,6 +231,7 @@
     "title": "Créditos",
     "back": "Voltar",
     "licence": "Hintuition é software livre, sob a GNU AGPL, versão 3.",
+    "source": "Código-fonte",
     "libraries": "Bibliotecas que usamos",
     "data": "Dados de palavras que usamos",
     "sounds": "Sons que usamos"

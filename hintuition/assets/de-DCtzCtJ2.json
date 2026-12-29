@@ -172,32 +172,30 @@
     },
     "idea": {
       "title": "Die Idee",
-      "text": "Zwei Teams, Blau und Orange, suchen um die Wette ihre eigenen Wörter auf einem gemeinsamen Spielfeld.\nJedes Team hat einen Tippgeber und Rater. Der Tippgeber weiß, welche Wörter auf dem gemeinsamen Spielfeld zu seinem Team gehören, und gibt einen Tipp – nur ein Wort und eine Zahl. Die Rater überlegen, was er gemeint hat."
+      "text": "Zwei Teams, Blau und Orange, suchen um die Wette ihre eigenen Wörter auf einem gemeinsamen Spielfeld.\nNimmst du als Tippgeber Platz, zeigt dir dein Handy, wem welche Karte gehört. Nimmst du als Rater Platz, suchst du die Karten aus. Dein einziger Anhaltspunkt ist der Tipp des Tippgebers: ein Wort mit einer Zahl dahinter."
     },
     "board": {
       "title": "Das Spielfeld",
       "size": "Ein Raster aus Wortkarten: 20 (4×5) oder 25 (5×5). Darunter verstecken sich:",
-      "team": "Blaue Karten ● und orange Karten ■. Das Team, das beginnt, hat eine Karte mehr.",
+      "team": "Blaue Karten ▲ und orange Karten ■. Das Team mit einer Karte mehr fängt an.",
       "neutral": "Neutrale Karten, die niemandem gehören.",
-      "trap": "Eine Falle ✕. Ein Team, das die Falle aufdeckt, verliert sofort.",
-      "map": "Nur die Tippgeber sehen den Plan, der zeigt, welche Karte zu wem gehört."
+      "trap": "Eine einzige Falle ✕, die Karte, die dein Team das ganze Spiel kostet.",
+      "map": "Schau auf das Handy eines Raters oder auf den Fernseher: Jede Karte ist farblos, bis sie aufgedeckt wird. Das Handy eines Tippgebers zeigt den Plan: dieselben Karten, schon in ihren Farben."
     },
     "turn": {
       "title": "Ein Zug",
-      "hint": "Der Tippgeber gibt ein Wort und eine Zahl ein, zum Beispiel „Meer 2“. Das Wort passt zu einigen Karten des eigenen Teams; die Zahl sagt, zu wie vielen.",
-      "oneWord": "Es muss ein einzelnes Wort sein.",
-      "notOnBoard": "Es darf keins der Wörter sein, die noch auf dem Spielfeld liegen, und auch kein Teil davon.",
+      "hint": "Der Tippgeber gibt einen Tipp ein, zum Beispiel „Ozean · 2“. Lies ihn so: Denk ans Meer und such zwei Karten.",
+      "refused": "Das Spiel nimmt keine zwei Wörter an, kein Wort von einer noch nicht aufgedeckten Karte und keinen Teil eines solchen Worts.",
       "guess": "Die Rater beraten sich und decken die Karten einzeln auf.",
-      "own": "Karte deines Teams: Gut, mach weiter, wenn du willst.",
-      "neutral": "Neutral: Dein Zug endet.",
-      "other": "Karte des anderen Teams: Sie zählt für die anderen, und dein Zug endet.",
-      "trap": "Die Falle: Dein Team verliert.",
-      "limit": "Die Rater müssen mindestens eine Karte aufdecken. Danach dürfen sie jederzeit aufhören, und sie können höchstens Zahl + 1 Karten aufdecken. Die zusätzliche Karte ist zum Nachholen eines früheren Tipps da."
+      "own": "Dein Zug geht nur weiter, solange du Karten deines eigenen Teams wählst.",
+      "trap": "Die Falle beendet das ganze Spiel, und das andere Team gewinnt es.",
+      "other": "Mit einer Karte des anderen Teams ist dein Zug vorbei, und der Zähler dieses Teams sinkt um eins; mit einer neutralen Karte ist nur dein Zug vorbei.",
+      "limit": "Neben dem Tipp zeigt der Bildschirm, wie viele Versuche du noch hast: einen für jede Karte, um die es im Tipp geht, und einen in Reserve für irgendeinen Tipp, den dein Team bisher bekommen hat. Statt eines Versuchs darfst du auch auf „Zug beenden“ tippen, nur nicht statt des ersten."
     },
     "winning": {
       "title": "Gewinnen",
-      "text": "Dein Team gewinnt, wenn zuerst alle seine Karten aufgedeckt sind, auch wenn das andere Team die letzte davon aufdeckt. Oder sofort, wenn das andere Team die Falle aufdeckt.",
-      "left": "Oben auf dem Bildschirm zeigt „● 7 ■ 8“, wie viele Karten jedes Team noch hat."
+      "left": "Oben auf dem Bildschirm zählt „▲ 7 ■ 8“ die Karten, die jedes Team noch hat. Die Zahl eines Teams sinkt immer dann, wenn eine seiner Karten aufgedeckt wird, ganz gleich, von wem.",
+      "text": "Bring die Zahl deines Teams auf 0, dann gewinnt ihr. Und Finger weg von der Falle: Sie schenkt dem anderen Team das Spiel."
     },
     "bots": {
       "title": "Mit Bots spielen",
@@ -207,7 +205,7 @@
       "title": "Gute Tipps",
       "safe": "Such ein Wort, das zu deinen Karten passt und zu nichts Gefährlichem, vor allem nicht zur Falle.",
       "risk": "Größere Zahlen sind schneller, aber riskanter.",
-      "quiet": "Erklären, Zeigen und Grimassen sind nicht erlaubt: Der Tipp ist das Wort und die Zahl, sonst nichts."
+      "quiet": "Sobald dein Tipp abgeschickt ist, bist du eine Statue: Ein Lächeln oder ein Seufzer wäre ein zweiter Tipp."
     }
   },
   "board": {
@@ -233,6 +231,7 @@
     "title": "Credits",
     "back": "Zurück",
     "licence": "Hintuition ist freie Software unter der GNU AGPL, Version 3.",
+    "source": "Quellcode",
     "libraries": "Verwendete Bibliotheken",
     "data": "Verwendete Wortdaten",
     "sounds": "Unsere Klänge"

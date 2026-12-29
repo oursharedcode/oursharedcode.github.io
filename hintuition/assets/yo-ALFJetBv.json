@@ -172,32 +172,30 @@
     },
     "idea": {
       "title": "Kókó eré",
-      "text": "Ẹgbẹ́ méjì, Búlúù àti Ọsàn, ń díje láti wá ọ̀rọ̀ tiwọn lórí pátákó kan náà.\nẸgbẹ́ kọ̀ọ̀kan ní Olùtọ́ka kan àti àwọn Olùméfò. Olùtọ́ka mọ àwọn ọ̀rọ̀ lórí pátákó náà tí ó jẹ́ ti ẹgbẹ́ rẹ̀, ó sì fúnni ní ìtọ́ka — ọ̀rọ̀ kan àti iye kan péré. Àwọn Olùméfò ni yóò pinnu ohun tí ó ní lọ́kàn."
+      "text": "Ẹgbẹ́ méjì, Búlúù àti Ọsàn, ń díje láti wá ọ̀rọ̀ tiwọn lórí pátákó kan náà.\nTí o bá jókòó bí Olùtọ́ka, fóònù rẹ yóò fi ẹni tó ni káàdì kọ̀ọ̀kan hàn. Tí o bá jókòó bí Olùméfò, ìwọ ni yóò máa yan káàdì. Ìtọ́ka Olùtọ́ka nìkan ni yóò máa tọ́ ọ sọ́nà: ọ̀rọ̀ kan pẹ̀lú iye kan lẹ́yìn rẹ̀."
     },
     "board": {
       "title": "Pátákó",
       "size": "Àwọn káàdì ọ̀rọ̀ tí a tò ní ìlà-ìlà: 20 (4×5) tàbí 25 (5×5). Ohun tí a fi pamọ́ sáàárín wọn ni:",
-      "team": "Káàdì Búlúù ● àti káàdì Ọsàn ■. Ẹgbẹ́ tó bá kọ́kọ́ ṣeré ní káàdì kan ju èkejì lọ.",
+      "team": "Káàdì Búlúù ▲ àti káàdì Ọsàn ■. Ẹgbẹ́ tí káàdì rẹ̀ fi ọ̀kan pọ̀ ju ti èkejì lọ ni yóò kọ́kọ́ ṣeré.",
       "neutral": "Káàdì òfo, tí kì í ṣe ti ẹnikẹ́ni.",
-      "trap": "Pańpẹ́ kan ✕. Ẹgbẹ́ tó bá ṣí pańpẹ́ ti pàdánù lẹ́sẹ̀kẹsẹ̀.",
-      "map": "Àwọn Olùtọ́ka nìkan ló ń rí máàpù tó fi irú káàdì kọ̀ọ̀kan hàn."
+      "trap": "Pańpẹ́ kan ṣoṣo ✕, káàdì tó máa ń mú kí ẹgbẹ́ rẹ pàdánù gbogbo eré náà.",
+      "map": "Wo fóònù Olùméfò tàbí tẹlifíṣọ̀n: káàdì kankan kò ní àwọ̀ títí a ó fi ṣí i. Fóònù Olùtọ́ka ń fi máàpù hàn: àwọn káàdì kan náà, tí wọ́n ti ní àwọ̀ wọn."
     },
     "turn": {
       "title": "Ìgbà kan",
-      "hint": "Olùtọ́ka yóò tẹ ọ̀rọ̀ kan àti iye kan, fún àpẹẹrẹ “òkun 2”. Ọ̀rọ̀ náà so àwọn káàdì kan ti ẹgbẹ́ pọ̀; iye náà sọ iye wọn.",
-      "oneWord": "Ọ̀rọ̀ kan ṣoṣo ni ó gbọ́dọ̀ jẹ́.",
-      "notOnBoard": "Kò gbọ́dọ̀ jẹ́ ọ̀kan lára àwọn ọ̀rọ̀ tó ṣì wà lórí pátákó, tàbí apá kan rẹ̀.",
+      "hint": "Olùtọ́ka yóò tẹ ìtọ́ka kan, fún àpẹẹrẹ “òkun · 2”. Kà á báyìí: ronú nípa ohun tó jẹ mọ́ òkun, kí o sì wá káàdì méjì.",
+      "refused": "Eré náà kò ní gba ọ̀rọ̀ méjì, ọ̀rọ̀ orí káàdì tí a kò tíì ṣí, tàbí apá kan irú ọ̀rọ̀ bẹ́ẹ̀.",
       "guess": "Àwọn Olùméfò yóò jíròrò, wọn yóò sì ṣí káàdì lọ́kọ̀ọ̀kan.",
-      "own": "Káàdì ẹgbẹ́ rẹ: ó dára, tẹ̀síwájú tí o bá fẹ́.",
-      "neutral": "Òfo: ìgbà rẹ parí.",
-      "other": "Káàdì ẹgbẹ́ kejì: ó kà fún wọn, ìgbà rẹ sì parí.",
-      "trap": "Pańpẹ́: ẹgbẹ́ rẹ pàdánù.",
-      "limit": "Àwọn Olùméfò gbọ́dọ̀ ṣí káàdì kan, ó kéré tán. Lẹ́yìn náà wọ́n lè dúró nígbàkígbà, wọ́n sì lè ṣí iye náà + 1 káàdì, ó pọ̀ jù lọ. Káàdì àfikún náà wà fún ìtọ́ka àtẹ̀yìnwá tí wọn kò tíì parí."
+      "own": "Ìgbà rẹ ń tẹ̀síwájú kìkì nígbà tí àwọn káàdì tí o ń yàn bá jẹ́ ti ẹgbẹ́ rẹ.",
+      "trap": "Pańpẹ́ máa ń fi òpin sí gbogbo eré náà, ẹgbẹ́ kejì ni yóò sì borí.",
+      "other": "Tí o bá ṣí káàdì ẹgbẹ́ kejì, wàá pàdánù ìgbà rẹ, iye káàdì wọn yóò sì fi ọ̀kan dínkù; tí o bá ṣí káàdì òfo, ìgbà rẹ nìkan ni wàá pàdánù.",
+      "limit": "Lẹ́gbẹ̀ẹ́ ìtọ́ka, ojú fóònù ń fi iye àméfò tó kù fún ọ hàn: ọ̀kan fún káàdì kọ̀ọ̀kan tí ìtọ́ka náà ń tọ́ka sí, àti ọ̀kan ní ìpamọ́ fún èyíkéyìí nínú àwọn ìtọ́ka tí ẹgbẹ́ rẹ ti rí gbà títí di ìsinsìnyí. Yàtọ̀ sí àméfò àkọ́kọ́, o lè tẹ “Parí ìgbà” dípò kí o méfò."
     },
     "winning": {
       "title": "Bí a ṣe ń borí",
-      "text": "Kọ́kọ́ ṣí gbogbo káàdì ẹgbẹ́ rẹ tán, bí ẹgbẹ́ kejì tilẹ̀ ṣí èyí tó kẹ́yìn fún ọ. Tàbí kí o borí lẹ́sẹ̀kẹsẹ̀ nígbà tí ẹgbẹ́ kejì bá ṣí pańpẹ́.",
-      "left": "Ní òkè ìbòjú, “● 7 ■ 8” ń fi iye káàdì tó kù fún ẹgbẹ́ kọ̀ọ̀kan hàn."
+      "left": "Ní òkè ojú fóònù, “▲ 7 ■ 8” ń fi iye káàdì tó kù fún ẹgbẹ́ kọ̀ọ̀kan hàn. Iye ti ẹgbẹ́ kan máa ń dínkù nígbàkígbà tí a bá ṣí káàdì rẹ̀, ẹni yòówù kó ṣí i.",
+      "text": "Dín iye ti ẹgbẹ́ rẹ kù sí 0 kí o lè borí, kí o sì yẹra fún pańpẹ́: ó máa ń fún ẹgbẹ́ kejì ní ìṣẹ́gun."
     },
     "bots": {
       "title": "Ṣíṣeré pẹ̀lú bọ́ọ̀tì",
@@ -207,7 +205,7 @@
       "title": "Ìtọ́ka tó dára",
       "safe": "Wá ọ̀rọ̀ tó bá àwọn káàdì rẹ mu, tí kò sì bá ohunkóhun eléwu mu, pàápàá jù lọ pańpẹ́.",
       "risk": "Iye tó pọ̀ máa ń yára jù, ṣùgbọ́n ewu rẹ̀ pọ̀ jù.",
-      "quiet": "O kò gbọ́dọ̀ ṣàlàyé, nà ìka, tàbí ṣe àmì ojú: ìtọ́ka ni ọ̀rọ̀ àti iye náà, kò sí nǹkan mìíràn."
+      "quiet": "Tí o bá ti fi ìtọ́ka rẹ ránṣẹ́, dúró bí ère: ẹ̀rín músẹ́ tàbí ìmí ẹ̀dùn yóò jẹ́ ìtọ́ka kejì."
     }
   },
   "board": {
@@ -233,6 +231,7 @@
     "title": "Ìdúpẹ́",
     "back": "Padà",
     "licence": "Hintuition jẹ́ ètò kọ̀ǹpútà ọ̀fẹ́ lábẹ́ GNU AGPL, ẹ̀dà 3.",
+    "source": "Kóòdù orísun",
     "libraries": "Àwọn àkójọ kóòdù tí a lò",
     "data": "Dátà ọ̀rọ̀ tí a lò",
     "sounds": "Àwọn ìró tí a lò"

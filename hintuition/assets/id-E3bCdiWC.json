@@ -172,32 +172,30 @@
     },
     "idea": {
       "title": "Idenya",
-      "text": "Dua tim, Biru dan Oranye, berlomba menemukan kata-kata mereka sendiri di satu papan bersama.\nTiap tim punya satu Pemberi Petunjuk dan para Penebak. Pemberi Petunjuk tahu kata mana di papan bersama yang milik timnya, lalu memberi petunjuk — hanya satu kata dan satu angka. Para Penebak menentukan apa maksudnya."
+      "text": "Dua tim, Biru dan Oranye, berlomba menemukan kata-kata mereka sendiri di satu papan bersama.\nKalau kamu jadi Pemberi Petunjuk, ponselmu menunjukkan tiap kartu milik siapa. Kalau kamu jadi Penebak, kamulah yang memilih kartu. Peganganmu hanya petunjuk dari Pemberi Petunjuk: satu kata dengan angka di belakangnya."
     },
     "board": {
       "title": "Papan",
       "size": "Kisi berisi kartu kata: 20 (4×5) atau 25 (5×5). Di antaranya tersembunyi:",
-      "team": "Kartu Biru ● dan kartu Oranye ■. Tim yang jalan duluan punya satu kartu lebih banyak.",
+      "team": "Kartu Biru ▲ dan kartu Oranye ■. Tim yang kartunya lebih banyak satu mulai duluan.",
       "neutral": "Kartu netral, yang bukan milik siapa pun.",
-      "trap": "Satu jebakan ✕. Tim yang membuka jebakan langsung kalah.",
-      "map": "Hanya Pemberi Petunjuk yang melihat peta: kartu mana milik siapa."
+      "trap": "Hanya satu jebakan ✕, kartu yang membuat timmu langsung kalah.",
+      "map": "Lihat ponsel Penebak atau TV: setiap kartu tetap polos sampai dibuka. Ponsel Pemberi Petunjuk menampilkan peta: kartu yang sama, sudah dengan warnanya masing-masing."
     },
     "turn": {
       "title": "Satu giliran",
-      "hint": "Pemberi Petunjuk mengetik satu kata dan satu angka, misalnya “laut 2”. Kata itu menghubungkan beberapa kartu timnya; angkanya menyebut berapa banyak.",
-      "oneWord": "Petunjuk harus satu kata saja.",
-      "notOnBoard": "Petunjuk tidak boleh berupa kata yang masih ada di papan, atau bagian dari kata itu.",
+      "hint": "Pemberi Petunjuk mengetik petunjuk, misalnya “samudra · 2”. Bacanya begini: pikirkan laut, lalu cari dua kartu.",
+      "refused": "Permainan tidak menerima dua kata, kata dari kartu yang belum dibuka, atau bagian dari kata seperti itu.",
       "guess": "Para Penebak berdiskusi, lalu membuka kartu satu per satu.",
-      "own": "Kartu timmu: bagus, lanjutkan kalau mau.",
-      "neutral": "Netral: giliranmu selesai.",
-      "other": "Kartu tim lawan: dihitung untuk mereka, dan giliranmu selesai.",
-      "trap": "Jebakan: timmu kalah.",
-      "limit": "Penebak harus membuka paling sedikit satu kartu. Setelah itu mereka boleh berhenti kapan saja, dan paling banyak boleh membuka sebanyak angka + 1 kartu. Kartu tambahan itu untuk mengejar petunjuk sebelumnya."
+      "own": "Giliranmu berlanjut hanya selama kartu yang kamu pilih milik timmu sendiri.",
+      "trap": "Jebakan mengakhiri seluruh permainan, dan tim lawan yang memenangkannya.",
+      "other": "Kalau kamu membuka kartu tim lawan, kamu kehilangan giliran dan hitungan kartu mereka turun satu; kalau kartu netral, kamu hanya kehilangan giliran.",
+      "limit": "Di samping petunjuk, layar menampilkan sisa tebakanmu: satu untuk setiap kartu yang dimaksud petunjuk itu, dan satu cadangan untuk petunjuk mana pun yang sudah diterima timmu sejauh ini. Kecuali pada tebakan pertama, kamu boleh mengetuk “Akhiri giliran” alih-alih menebak."
     },
     "winning": {
       "title": "Menang",
-      "text": "Buka semua kartu timmu lebih dulu, walaupun tim lawan yang membuka kartu terakhirmu. Atau langsung menang saat tim lawan membuka jebakan.",
-      "left": "Di bagian atas layar, “● 7 ■ 8” menunjukkan sisa kartu tiap tim."
+      "left": "Di bagian atas layar, “▲ 7 ■ 8” menunjukkan sisa kartu tiap tim. Angka suatu tim turun setiap kali salah satu kartunya dibuka, tidak peduli oleh siapa.",
+      "text": "Turunkan angka timmu sampai 0 untuk menang, dan jauhi jebakan: jebakan menyerahkan kemenangan kepada tim lawan."
     },
     "bots": {
       "title": "Bermain dengan bot",
@@ -207,7 +205,7 @@
       "title": "Petunjuk yang bagus",
       "safe": "Carilah kata yang cocok dengan kartu-kartumu dan tidak cocok dengan apa pun yang berbahaya, terutama jebakan.",
       "risk": "Angka yang lebih besar lebih cepat, tapi lebih berisiko.",
-      "quiet": "Kamu tidak boleh menjelaskan, menunjuk, atau memasang raut wajah: petunjuknya hanya kata dan angka, tidak lebih."
+      "quiet": "Setelah petunjukmu terkirim, jadilah patung: senyuman atau helaan napas akan menjadi petunjuk kedua."
     }
   },
   "board": {
@@ -233,6 +231,7 @@
     "title": "Kredit",
     "back": "Kembali",
     "licence": "Hintuition adalah perangkat lunak bebas dengan lisensi GNU AGPL, versi 3.",
+    "source": "Kode sumber",
     "libraries": "Pustaka yang kami pakai",
     "data": "Data kata yang kami pakai",
     "sounds": "Suara yang kami pakai"

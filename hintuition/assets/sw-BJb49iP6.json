@@ -172,32 +172,30 @@
     },
     "idea": {
       "title": "Wazo kuu",
-      "text": "Timu mbili, Bluu na Chungwa, zinashindana kupata maneno yao kwenye ubao wa pamoja.\nKila timu ina Mdokezaji na Wakisiaji. Mdokezaji anajua ni maneno yapi kwenye ubao wa pamoja ni ya timu yake, na anatoa kidokezo — neno moja tu na namba. Wakisiaji wanaamua alimaanisha nini."
+      "text": "Timu mbili, Bluu na Chungwa, zinashindana kupata maneno yao kwenye ubao wa pamoja.\nUkiwa Mdokezaji, simu yako inaonyesha kila kadi ni ya nani. Ukiwa Mkisiaji, wewe ndiye unayechagua kadi. Kinachokuongoza ni kidokezo cha Mdokezaji tu: neno moja linalofuatwa na namba."
     },
     "board": {
       "title": "Ubao",
       "size": "Kadi za maneno zilizopangwa kwa safu: 20 (4×5) au 25 (5×5). Miongoni mwa kadi hizo kumefichwa:",
-      "team": "Kadi za Bluu ● na kadi za Chungwa ■. Timu inayoanza ina kadi moja zaidi.",
+      "team": "Kadi za Bluu ▲ na kadi za Chungwa ■. Timu yenye kadi moja zaidi ndiyo inayoanza.",
       "neutral": "Kadi huru, ambazo si za mtu yeyote.",
-      "trap": "Mtego mmoja ✕. Timu inayofunua mtego inashindwa papo hapo.",
-      "map": "Wadokezaji pekee ndio wanaoona ramani, inayoonyesha kila kadi ni ya nani."
+      "trap": "Mtego mmoja tu ✕, kadi inayoigharimu timu yenu mchezo mzima.",
+      "map": "Angalia simu ya Mkisiaji au TV: hakuna kadi yenye rangi hadi ifunuliwe. Simu ya Mdokezaji inaonyesha ramani: kadi zilezile, tayari zikiwa na rangi zake."
     },
     "turn": {
       "title": "Zamu moja",
-      "hint": "Mdokezaji anaandika neno moja na namba, kwa mfano “bahari 2”. Neno linaunganisha baadhi ya kadi za timu; namba inaonyesha ni ngapi.",
-      "oneWord": "Lazima liwe neno moja tu.",
-      "notOnBoard": "Haliwezi kuwa neno ambalo bado liko ubaoni, wala sehemu ya neno kama hilo.",
+      "hint": "Mdokezaji anaandika kidokezo, kwa mfano “bahari · 2”. Kisome hivi: fikiria mambo ya bahari, kisha utafute kadi mbili.",
+      "refused": "Mchezo haukubali maneno mawili, neno la kadi ambayo bado haijafunuliwa, wala sehemu ya neno kama hilo.",
       "guess": "Wakisiaji wanajadiliana, kisha wanafunua kadi moja baada ya nyingine.",
-      "own": "Kadi ya timu yako: vizuri, endelea ukipenda.",
-      "neutral": "Kadi huru: zamu yenu inaisha.",
-      "other": "Kadi ya timu nyingine: inahesabiwa kwao, na zamu yenu inaisha.",
-      "trap": "Mtego: timu yako inashindwa.",
-      "limit": "Wakisiaji lazima wafunue angalau kadi moja. Baada ya hapo wanaweza kuacha wakati wowote, na wanaweza kufunua kadi zisizozidi namba + 1. Kadi hiyo ya ziada ni ya kukamilisha kidokezo cha awali."
+      "own": "Zamu yenu inaendelea mradi tu kadi mnazochagua ni za timu yenu.",
+      "trap": "Mtego unamaliza mchezo mzima, na timu nyingine ndiyo inayoshinda.",
+      "other": "Mkifunua kadi ya timu nyingine, mnapoteza zamu na kupunguza namba yao kwa moja; mkifunua kadi huru, mnapoteza zamu tu.",
+      "limit": "Kando ya kidokezo, skrini inaonyesha nafasi zenu za kukisia zilizobaki: moja kwa kila kadi inayolengwa na kidokezo, na moja ya akiba ya kutumia kwa kidokezo chochote ambacho timu yenu imepata hadi sasa. Isipokuwa kwenye nafasi ya kwanza ya kukisia, mnaweza kugusa “Maliza zamu” badala ya kukisia."
     },
     "winning": {
       "title": "Kushinda",
-      "text": "Funua kadi zote za timu yako kwanza, hata kama ya mwisho itafunuliwa na timu nyingine. Au shinda papo hapo timu nyingine ikifunua mtego.",
-      "left": "Kwenye sehemu ya juu ya skrini, “● 7 ■ 8” inaonyesha idadi ya kadi zilizobaki kwa kila timu."
+      "left": "Kwenye sehemu ya juu ya skrini, “▲ 7 ■ 8” inaonyesha idadi ya kadi zilizobaki kwa kila timu. Namba ya timu inapungua kila mara kadi yake inapofunuliwa, haijalishi ni nani aliyeifunua.",
+      "text": "Fikisheni namba ya timu yenu kwenye 0 ili mshinde, na mwepuke mtego: unaipa timu nyingine ushindi."
     },
     "bots": {
       "title": "Kucheza na roboti",
@@ -207,7 +205,7 @@
       "title": "Vidokezo bora",
       "safe": "Chagua neno linalolingana na kadi zako lakini lisilolingana na chochote hatari, hasa mtego.",
       "risk": "Namba kubwa ni za kasi zaidi, lakini zina hatari zaidi.",
-      "quiet": "Huruhusiwi kueleza, kuonyesha kwa kidole wala kufanya ishara za uso: kidokezo ni neno na namba tu, basi."
+      "quiet": "Ukishatuma kidokezo chako, kuwa kama sanamu: kutabasamu au kushusha pumzi kutakuwa kidokezo cha pili."
     }
   },
   "board": {
@@ -233,6 +231,7 @@
     "title": "Shukrani",
     "back": "Rudi",
     "licence": "Hintuition ni programu huria chini ya leseni ya GNU AGPL, toleo la 3.",
+    "source": "Msimbo chanzo",
     "libraries": "Maktaba tunazotumia",
     "data": "Data ya maneno tunayotumia",
     "sounds": "Sauti tunazotumia"

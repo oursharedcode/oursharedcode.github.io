@@ -172,32 +172,30 @@
     },
     "idea": {
       "title": "La idea",
-      "text": "Dos equipos, Azul y Naranja, compiten por encontrar sus propias palabras en un tablero común.\nCada equipo tiene un Guía y varios Adivinadores. El Guía sabe qué palabras del tablero común son de su equipo y da una pista: solo una palabra y un número. Los Adivinadores deciden qué ha querido decir."
+      "text": "Dos equipos, Azul y Naranja, compiten por encontrar sus propias palabras en un tablero común.\nSiéntate como Guía y tu móvil te mostrará de quién es cada carta. Siéntate como Adivinador y serás tú quien elija las cartas. Lo único que te orienta es la pista del Guía: una palabra seguida de un número."
     },
     "board": {
       "title": "El tablero",
       "size": "Una cuadrícula de cartas con palabras: 20 (4×5) o 25 (5×5). Entre ellas se esconden:",
-      "team": "Cartas de Azul ● y cartas de Naranja ■. El equipo que empieza tiene una carta más.",
+      "team": "Cartas de Azul ▲ y cartas de Naranja ■. Empieza el equipo que tiene una carta más.",
       "neutral": "Cartas neutrales, que no son de nadie.",
-      "trap": "Una trampa ✕. El equipo que revele la trampa pierde al instante.",
-      "map": "Solo los Guías ven el mapa que dice de quién es cada carta."
+      "trap": "Una sola trampa ✕, la carta que le cuesta a tu equipo toda la partida.",
+      "map": "Mira el móvil de un Adivinador o la tele: ninguna carta tiene color hasta que se revela. El móvil de un Guía muestra el mapa: las mismas cartas, ya con sus colores."
     },
     "turn": {
       "title": "Un turno",
-      "hint": "El Guía escribe una palabra y un número, por ejemplo «mar 2». La palabra une varias cartas de su equipo; el número dice cuántas.",
-      "oneWord": "Tiene que ser una sola palabra.",
-      "notOnBoard": "No puede ser una de las palabras que siguen en el tablero, ni parte de una.",
+      "hint": "El Guía escribe una pista, por ejemplo «océano · 2». Se lee así: piensa en el mar y busca dos cartas.",
+      "refused": "El juego no acepta dos palabras, ni la palabra de una carta aún sin revelar, ni una parte de esa palabra.",
       "guess": "Los Adivinadores lo hablan entre ellos y revelan cartas una a una.",
-      "own": "Carta de tu equipo: ¡bien! Podéis seguir si queréis.",
-      "neutral": "Neutral: se acaba el turno.",
-      "other": "Carta del otro equipo: cuenta para ellos, y se acaba el turno.",
-      "trap": "La trampa: tu equipo pierde.",
-      "limit": "Los Adivinadores deben revelar al menos una carta. Después pueden parar cuando quieran, y pueden revelar como máximo el número + 1 cartas. La carta de más sirve para recuperar una pista anterior."
+      "own": "Tu turno solo sigue mientras las cartas que elijas sean de tu equipo.",
+      "trap": "La trampa acaba con toda la partida, y la gana el otro equipo.",
+      "other": "Con una carta del otro equipo pierdes el turno y haces bajar en uno su contador; con una carta neutral pierdes solo el turno.",
+      "limit": "La pantalla muestra, junto a la pista, los intentos que te quedan: uno por cada carta a la que se refiere la pista, y uno de reserva que sirve para cualquier pista que tu equipo haya tenido hasta ahora. En lugar de cualquier intento, menos el primero, puedes tocar «Terminar turno»."
     },
     "winning": {
       "title": "Cómo ganar",
-      "text": "Gana el primer equipo en revelar todas sus cartas, aunque la última la revele el otro equipo. También se gana al instante si el otro equipo revela la trampa.",
-      "left": "Arriba en la pantalla, «● 7 ■ 8» indica cuántas cartas le quedan a cada equipo."
+      "left": "Arriba en la pantalla, «▲ 7 ■ 8» cuenta las cartas que le quedan a cada equipo. El número de un equipo baja cada vez que se revela una de sus cartas, da igual quién la revele.",
+      "text": "Lleva el número de tu equipo a 0 para ganar, y aléjate de la trampa: le regala la partida al otro equipo."
     },
     "bots": {
       "title": "Jugar con bots",
@@ -207,7 +205,7 @@
       "title": "Buenas pistas",
       "safe": "Busca una palabra que encaje con tus cartas y con nada peligroso, sobre todo con la trampa.",
       "risk": "Los números altos son más rápidos, pero más arriesgados.",
-      "quiet": "No puedes explicar, señalar ni hacer muecas: la pista es la palabra y el número, nada más."
+      "quiet": "Una vez enviada tu pista, quédate como una estatua: una sonrisa o un suspiro sería una segunda pista."
     }
   },
   "board": {
@@ -233,6 +231,7 @@
     "title": "Créditos",
     "back": "Volver",
     "licence": "Hintuition es software libre bajo la licencia GNU AGPL, versión 3.",
+    "source": "Código fuente",
     "libraries": "Bibliotecas que usamos",
     "data": "Datos de palabras que usamos",
     "sounds": "Sonidos que usamos"

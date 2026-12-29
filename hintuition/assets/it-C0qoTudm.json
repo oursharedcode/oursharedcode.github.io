@@ -172,32 +172,30 @@
     },
     "idea": {
       "title": "L’idea",
-      "text": "Due squadre, Blu e Arancione, fanno a gara a trovare le proprie parole su un tabellone comune.\nOgni squadra ha un Suggeritore e degli Indovini. Il Suggeritore sa quali parole del tabellone comune sono della sua squadra e dà un indizio: solo una parola e un numero. Gli Indovini capiscono che cosa intendeva."
+      "text": "Due squadre, Blu e Arancione, fanno a gara a trovare le proprie parole su un tabellone comune.\nSiediti come Suggeritore e il tuo telefono ti mostra di chi è ogni carta. Siediti come Indovino e sei tu a scegliere le carte. A guidarti c’è solo l’indizio del Suggeritore: una parola seguita da un numero."
     },
     "board": {
       "title": "Il tabellone",
       "size": "Una griglia di carte con una parola ciascuna: 20 (4×5) o 25 (5×5). Tra queste sono nascoste:",
-      "team": "Carte Blu ● e carte Arancioni ■. La squadra che inizia ha una carta in più.",
+      "team": "Carte Blu ▲ e carte Arancioni ■. Inizia la squadra che ha una carta in più.",
       "neutral": "Carte neutre, che non sono di nessuno.",
-      "trap": "Una trappola ✕. La squadra che scopre la trappola perde subito.",
-      "map": "Solo i Suggeritori vedono la mappa, che mostra di chi è ogni carta."
+      "trap": "Una sola trappola ✕, la carta che costa alla tua squadra l’intera partita.",
+      "map": "Guarda il telefono di un Indovino o la TV: nessuna carta ha un colore finché non viene scoperta. Il telefono di un Suggeritore mostra la mappa: le stesse carte, già con i loro colori."
     },
     "turn": {
       "title": "Un turno",
-      "hint": "Il Suggeritore scrive una parola e un numero, per esempio «mare 2». La parola collega alcune carte della sua squadra; il numero dice quante.",
-      "oneWord": "Deve essere una sola parola.",
-      "notOnBoard": "Non può essere una parola ancora sul tabellone, né parte di una.",
+      "hint": "Il Suggeritore scrive un indizio, per esempio «oceano · 2». Si legge così: pensa al mare e cerca due carte.",
+      "refused": "Il gioco non accetta due parole, né la parola di una carta non ancora scoperta, né una parte di quella parola.",
       "guess": "Gli Indovini ne parlano e scoprono le carte una alla volta.",
-      "own": "Carta della tua squadra: bene, puoi continuare se vuoi.",
-      "neutral": "Neutra: il tuo turno finisce.",
-      "other": "Carta dell’altra squadra: vale per loro, e il tuo turno finisce.",
-      "trap": "La trappola: la tua squadra perde.",
-      "limit": "Gli Indovini devono scoprire almeno una carta. Poi possono fermarsi quando vogliono, e possono scoprire al massimo il numero + 1 carte. Quella in più serve a recuperare un indizio precedente."
+      "own": "Il tuo turno continua solo finché le carte che scegli sono della tua squadra.",
+      "trap": "La trappola chiude l’intera partita, e a vincerla è l’altra squadra.",
+      "other": "Con una carta dell’altra squadra perdi il turno e fai scendere di uno il suo contatore; con una carta neutra perdi solo il turno.",
+      "limit": "Accanto all’indizio lo schermo mostra i tentativi che ti restano: uno per ogni carta a cui si riferisce l’indizio, e uno di riserva, valido per qualsiasi indizio che la tua squadra abbia avuto finora. Al posto di qualsiasi tentativo, tranne il primo, puoi toccare «Fine turno»."
     },
     "winning": {
       "title": "Come si vince",
-      "text": "La tua squadra vince se scopre per prima tutte le sue carte, anche se l’ultima gliela scopre l’altra squadra. Oppure vince subito quando l’altra squadra scopre la trappola.",
-      "left": "In alto sullo schermo, «● 7 ■ 8» indica quante carte restano a ogni squadra."
+      "left": "In alto sullo schermo, «▲ 7 ■ 8» conta le carte che restano a ogni squadra. Il numero di una squadra scende ogni volta che si scopre una delle sue carte, non importa chi la scopre.",
+      "text": "Porta a 0 il numero della tua squadra per vincere, e stai alla larga dalla trappola: regala la partita all’altra squadra."
     },
     "bots": {
       "title": "Giocare con i bot",
@@ -207,7 +205,7 @@
       "title": "Buoni indizi",
       "safe": "Cerca una parola che si adatti alle tue carte e a niente di pericoloso, soprattutto alla trappola.",
       "risk": "Numeri più alti sono più veloci ma più rischiosi.",
-      "quiet": "Non puoi spiegare, indicare o fare smorfie: l’indizio è la parola e il numero, nient’altro."
+      "quiet": "Una volta inviato l’indizio, fai la statua: un sorriso o un sospiro sarebbe un secondo indizio."
     }
   },
   "board": {
@@ -233,6 +231,7 @@
     "title": "Riconoscimenti",
     "back": "Indietro",
     "licence": "Hintuition è software libero con licenza GNU AGPL, versione 3.",
+    "source": "Codice sorgente",
     "libraries": "Librerie che usiamo",
     "data": "Dati sulle parole che usiamo",
     "sounds": "Suoni che usiamo"

@@ -172,32 +172,30 @@
     },
     "idea": {
       "title": "Le principe",
-      "text": "Deux équipes, les Bleus et les Orange, font la course pour trouver leurs mots sur un plateau commun.\nChaque équipe a un Guide et des Devineurs. Le Guide sait quels mots du plateau commun appartiennent à son équipe, et donne un indice : seulement un mot et un nombre. Les Devineurs cherchent ce qu’il a voulu dire."
+      "text": "Deux équipes, les Bleus et les Orange, font la course pour trouver leurs mots sur un plateau commun.\nInstalle-toi comme Guide, et ton téléphone te montre à qui est chaque carte. Installe-toi comme Devineur, et c’est toi qui choisis les cartes. Pour t’aider, tu n’as que l’indice du Guide : un mot suivi d’un nombre."
     },
     "board": {
       "title": "Le plateau",
       "size": "Une grille de cartes portant chacune un mot : 20 (4×5) ou 25 (5×5). Parmi elles se cachent :",
-      "team": "Des cartes bleues ● et des cartes orange ■. L’équipe qui commence a une carte de plus.",
+      "team": "Des cartes bleues ▲ et des cartes orange ■. L’équipe qui a une carte de plus commence.",
       "neutral": "Des cartes neutres, qui ne sont à personne.",
-      "trap": "Un piège ✕. L’équipe qui révèle le piège perd aussitôt.",
-      "map": "Seuls les Guides voient le plan, qui montre à qui est chaque carte."
+      "trap": "Un seul piège ✕, la carte qui coûte toute la partie à ton équipe.",
+      "map": "Regarde le téléphone d’un Devineur ou la télé : aucune carte n’a de couleur tant qu’elle n’est pas révélée. Le téléphone d’un Guide montre le plan : les mêmes cartes, déjà dans leurs couleurs."
     },
     "turn": {
       "title": "Un tour",
-      "hint": "Le Guide écrit un mot et un nombre, par exemple « mer 2 ». Le mot relie des cartes de l’équipe ; le nombre dit combien.",
-      "oneWord": "Ce doit être un seul mot.",
-      "notOnBoard": "Ce ne peut pas être un mot encore sur le plateau, ni une partie de l’un d’eux.",
+      "hint": "Le Guide écrit un indice, par exemple « océan · 2 ». Il se lit ainsi : pense à la mer, et cherche deux cartes.",
+      "refused": "Le jeu n’accepte ni deux mots, ni le mot d’une carte pas encore révélée, ni une partie d’un tel mot.",
       "guess": "Les Devineurs en discutent et révèlent les cartes une à une.",
-      "own": "Une carte de ton équipe : bien joué, continue si tu veux.",
-      "neutral": "Neutre : ton tour s’arrête.",
-      "other": "Une carte de l’autre équipe : elle compte pour eux, et ton tour s’arrête.",
-      "trap": "Le piège : ton équipe perd.",
-      "limit": "Les Devineurs doivent révéler au moins une carte. Ensuite, ils peuvent s’arrêter quand ils veulent, et révéler au plus le nombre + 1 cartes. La carte en plus sert à rattraper un indice précédent."
+      "own": "Ton tour continue seulement tant que les cartes que tu choisis sont à ton équipe.",
+      "trap": "Le piège met fin à toute la partie, et c’est l’autre équipe qui la gagne.",
+      "other": "Avec une carte de l’autre équipe, tu perds ton tour et tu fais baisser son compteur de 1 ; avec une carte neutre, tu perds seulement ton tour.",
+      "limit": "À côté de l’indice, l’écran montre les essais qu’il te reste : un pour chaque carte visée par l’indice, et un de réserve, valable pour n’importe quel indice que ton équipe a eu jusqu’ici. À la place de n’importe quel essai, sauf le premier, tu peux toucher « Finir le tour »."
     },
     "winning": {
       "title": "Gagner",
-      "text": "Révèle toutes les cartes de ton équipe en premier, même si c’est l’autre équipe qui révèle la dernière pour toi. Ou gagne aussitôt quand l’autre équipe révèle le piège.",
-      "left": "En haut de l’écran, « ● 7 ■ 8 » indique combien de cartes il reste à trouver à chaque équipe."
+      "left": "En haut de l’écran, « ▲ 7 ■ 8 » compte les cartes qu’il reste à chaque équipe. Le nombre d’une équipe baisse chaque fois qu’une de ses cartes est révélée, peu importe par qui.",
+      "text": "Amène le nombre de ton équipe à 0 pour gagner, et évite le piège : il offre la partie à l’autre équipe."
     },
     "bots": {
       "title": "Jouer avec des bots",
@@ -207,7 +205,7 @@
       "title": "Les bons indices",
       "safe": "Choisis un mot qui évoque tes cartes, mais rien de dangereux, et surtout pas le piège.",
       "risk": "Un grand nombre va plus vite, mais c’est plus risqué.",
-      "quiet": "Interdit d’expliquer, de montrer du doigt ou de faire des grimaces : l’indice, c’est le mot et le nombre, rien d’autre."
+      "quiet": "Une fois ton indice envoyé, reste de marbre : un sourire ou un soupir serait un deuxième indice."
     }
   },
   "board": {
@@ -233,6 +231,7 @@
     "title": "Crédits",
     "back": "Retour",
     "licence": "Hintuition est un logiciel libre sous licence GNU AGPL, version 3.",
+    "source": "Code source",
     "libraries": "Bibliothèques utilisées",
     "data": "Données de mots utilisées",
     "sounds": "Sons utilisés"
