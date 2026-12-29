@@ -5,12 +5,121 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <!-- Unlisted until the quiet test ends (D-16, T-8.8). -->
     <meta name="robots" content="noindex" />
-    <meta name="description" content="A team word-hint party game for phones." />
     <title>Hintuition</title>
-    <script type="module" crossorigin src="/hintuition/assets/index-B8V4o0lB.js"></script>
-    <link rel="stylesheet" crossorigin href="/hintuition/assets/index-CJ4IaLje.css">
+    <meta
+      name="description"
+      content="Two teams. One-word hints. Find your words, avoid the trap. A free party game for four or more players, each on their own phone."
+    />
+    <!-- What a chat shows under a link to the game or to a room (D-43); `npm run make:preview`
+         draws the picture. There is no canonical address and no og:url: a browser or a chat may
+         share that one instead, and a room's link would lose its room. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Hintuition" />
+    <meta
+      property="og:description"
+      content="Two teams. One-word hints. Find your words, avoid the trap. A free party game for four or more players, each on their own phone."
+    />
+    <meta property="og:image" content="https://www.oursharedcode.com/hintuition/preview.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="The Hintuition logo, the hint “ocean · 2” and ten word cards. Dolphin and sailor are blue, rocket is orange."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!-- The words below are for readers without JavaScript. Where the game can run they stay
+         hidden from the start, so the page never flashes English. -->
+    <script>
+      document.documentElement.classList.add('js');
+    </script>
+    <style>.js #about{display:none}</style>
+    <script type="module" crossorigin src="/hintuition/assets/index-BZoRgIJk.js"></script>
+    <link rel="stylesheet" crossorigin href="/hintuition/assets/index-BtfKbH61.css">
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <!-- The game puts itself in place of this text when it starts (D-43). -->
+      <main id="about" class="mx-auto flex max-w-xl flex-col gap-4 p-5">
+        <h1 class="text-3xl font-bold">Hintuition</h1>
+        <p>
+          Hintuition is a free team word-hint party game for four to twelve players, each on their
+          own phone. It runs in the browser: there is nothing to install and no account to make.
+          Bots can fill empty seats, and a TV can show the board.
+        </p>
+        <p>
+          Two teams race to find their words on a shared grid of cards. One player on each team
+          hints with a single word; the rest guess which cards it means, and steer clear of the
+          trap.
+        </p>
+
+        <h2 class="text-xl font-bold">The rules</h2>
+        <ul class="flex flex-col gap-2">
+          <li>
+            <strong>The goal:</strong> a team wins as soon as all its cards are open, whoever opened
+            them.
+          </li>
+          <li>
+            <strong>Teams:</strong> Blue and Orange. Each has one Hinter and one to five Guessers.
+          </li>
+          <li>
+            <strong>Cards:</strong> each has a word on it. A board of 20 holds 8 cards of one team,
+            7 of the other, 4 that are nobody’s and 1 trap; a board of 25 holds 9, 8, 7 and 1. The
+            team with one card more goes first.
+          </li>
+          <li>
+            <strong>Who sees what:</strong> a Hinter’s screen shows the colour of every card. On all
+            other screens, the TV’s too, a card is plain until somebody opens it.
+          </li>
+          <li>
+            <strong>Hints:</strong> “ocean 2” is a hint. It could send a team to two of its cards,
+            dolphin and sailor. When a team’s turn begins, its Hinter types a word like that and
+            picks how many cards it stands for, from 1 to 9. The word can’t be, contain or be part
+            of a word still in play. Apart from the word and the number, the Hinter says nothing.
+          </li>
+          <li>
+            <strong>Guesses:</strong> the Guessers agree on a card and open it, then choose another
+            or stop there. A team that has fallen behind can catch up: every turn allows one card
+            beyond the number.
+          </li>
+          <li>
+            <strong>What a card does:</strong> the trap loses the game at once for the team that
+            opens it. A card that is the other team’s, or nobody’s, ends the turn; one of the other
+            team’s also counts for that team. Only a card of its own lets a team go on.
+          </li>
+          <li>
+            <strong>Extras:</strong> the host can set a timer, deal the words from two themes such
+            as animals and food, and make the board easier or harder.
+          </li>
+        </ul>
+
+        <h2 class="text-xl font-bold">How to start</h2>
+        <ol class="flex list-decimal flex-col gap-2 pl-5">
+          <li>
+            Open www.oursharedcode.com/hintuition, type your name and tap “Create room”. You are the
+            host.
+          </li>
+          <li>The others join with the room’s link, its QR code or its five-letter code.</li>
+          <li>Everyone takes a seat, bots fill the empty ones, and the host starts the game.</li>
+        </ol>
+        <p>
+          To put the board on a TV, open www.oursharedcode.com/hintuition/tv in the TV’s browser,
+          type the room code and press “Open TV”.
+        </p>
+        <p>
+          To play alone, tap “Practice with bots”. Bots play only in English for now. The game
+          itself and its words come in more than 20 languages.
+        </p>
+
+        <p>
+          The game needs JavaScript. If you see this text in a browser, turn JavaScript on or open
+          the page in another browser.
+        </p>
+        <p>
+          <a class="underline" href="https://www.oursharedcode.com/">OurSharedCode</a> ·
+          <a class="underline" href="https://www.oursharedcode.com/privacy/#hintuition">Privacy</a>
+        </p>
+      </main>
+    </div>
   </body>
 </html>
