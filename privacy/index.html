@@ -49,7 +49,7 @@ footer { color: var(--muted); font-size: .9rem; }
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="updated">For <strong>www.oursharedcode.com</strong>. Last updated 29 December 2026.</p>
+<p class="updated">For <strong>www.oursharedcode.com</strong>. Last updated 30 December 2026.</p>
 
 <p class="lede">The short version: this site has no accounts, no sign-ups, and no
 database of users. Nothing you type into the tools here is sent to us or stored
@@ -138,6 +138,9 @@ people play in, and a count of visits. The rooms work like this:</p>
   of their IP address, mixed with a secret key we hold, so that nobody can make
   more than ten rooms an hour. The hash cannot be turned back into an IP address,
   and it is deleted an hour after the last room they made.</li>
+  <li><strong>When someone opens a room by its code</strong>, the server counts
+  the tries per address for a minute, in its working memory only, so that nobody
+  can flood the rooms or guess a room's code.</li>
   <li><strong>Your browser remembers</strong>, in its <code>localStorage</code>,
   the name you typed, the language you picked, whether you turned the sound off,
   and a key to your seat, so that a reload brings you back to the room. Clearing
