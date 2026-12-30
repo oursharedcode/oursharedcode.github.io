@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- The tab icon (T-9.3): the logo's light bulb, flat, in D-2's colours on a white square.
+       Like the logos, it is not under the AGPL: see the README. -->
+  <rect width="64" height="64" rx="14" fill="#ffffff"/>
+  <path fill="#ea580c" d="M32 4c-11.6 0-20 8.6-20 19.6 0 6.4 2.8 10.8 6.2 14.6 2.3 2.6 3.8 4.8 3.8 7.8h20c0-3 1.5-5.2 3.8-7.8 3.4-3.8 6.2-8.2 6.2-14.6C52 12.6 43.6 4 32 4z"/>
+  <path fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" d="M24 22l8 9 8-9M32 31v15"/>
+  <path fill="#1f2937" d="M21 48h22v6H21zM24 56h16c0 2.8-2.2 4.5-5 4.5h-6c-2.8 0-5-1.7-5-4.5z"/>
+</svg>
