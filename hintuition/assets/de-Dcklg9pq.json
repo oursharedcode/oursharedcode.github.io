@@ -149,7 +149,7 @@
       "team-full": "Dieses Team hat schon fünf Rater.",
       "bot-guesser": "Für dieses Team rät ein Bot.",
       "human-guessers": "Für dieses Team raten Menschen.",
-      "no-bots": "Bots spielen vorerst nur auf Englisch.",
+      "no-bots": "Bots spielen vorerst nur in diesen Sprachen: {{langs}}",
       "not-host": "Das kann nur der Gastgeber.",
       "game-running": "Das Spiel läuft schon.",
       "no-such-player": "Dieser Spieler ist gegangen.",

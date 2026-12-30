@@ -149,7 +149,7 @@
       "team-full": "Quella squadra ha già cinque Indovini.",
       "bot-guesser": "Per quella squadra indovina un bot.",
       "human-guessers": "Per quella squadra indovinano delle persone.",
-      "no-bots": "Per ora i bot giocano solo in inglese.",
+      "no-bots": "Per ora i bot giocano solo in queste lingue: {{langs}}",
       "not-host": "Solo l’host può farlo.",
       "game-running": "La partita è già in corso.",
       "no-such-player": "Quel giocatore è uscito.",

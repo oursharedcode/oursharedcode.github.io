@@ -149,7 +149,7 @@
       "team-full": "Esse time já tem cinco Adivinhos.",
       "bot-guesser": "Um bot está adivinhando por esse time.",
       "human-guessers": "Há pessoas adivinhando por esse time.",
-      "no-bots": "Por enquanto, os bots só jogam em inglês.",
+      "no-bots": "Por enquanto, os bots só jogam nestes idiomas: {{langs}}",
       "not-host": "Só o anfitrião pode fazer isso.",
       "game-running": "O jogo já está em andamento.",
       "no-such-player": "Esse jogador já saiu.",

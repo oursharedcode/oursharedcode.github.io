@@ -149,7 +149,7 @@
       "team-full": "Tim itu sudah punya lima Penebak.",
       "bot-guesser": "Yang menebak untuk tim itu adalah bot.",
       "human-guessers": "Yang menebak untuk tim itu adalah orang.",
-      "no-bots": "Untuk saat ini bot hanya bermain dalam bahasa Inggris.",
+      "no-bots": "Untuk saat ini bot hanya bermain dalam bahasa-bahasa ini: {{langs}}",
       "not-host": "Hanya tuan rumah yang bisa melakukannya.",
       "game-running": "Permainan sudah berjalan.",
       "no-such-player": "Pemain itu sudah pergi.",

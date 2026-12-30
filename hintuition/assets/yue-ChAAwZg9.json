@@ -149,7 +149,7 @@
       "team-full": "嗰隊已經有五個估詞者。",
       "bot-guesser": "嗰隊由機械人負責估詞。",
       "human-guessers": "嗰隊由真人負責估詞。",
-      "no-bots": "機械人暫時只可以用英文玩。",
+      "no-bots": "機械人暫時只可以用呢啲語言玩：{{langs}}",
       "not-host": "只有房主先可以咁做。",
       "game-running": "遊戲已經開始咗。",
       "no-such-player": "嗰位玩家已經走咗。",

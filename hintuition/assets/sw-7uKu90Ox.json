@@ -149,7 +149,7 @@
       "team-full": "Timu hiyo tayari ina Wakisiaji watano.",
       "bot-guesser": "Roboti inakisia kwa niaba ya timu hiyo.",
       "human-guessers": "Watu wanakisia kwa niaba ya timu hiyo.",
-      "no-bots": "Kwa sasa roboti hucheza kwa Kiingereza tu.",
+      "no-bots": "Kwa sasa roboti hucheza kwa lugha hizi tu: {{langs}}",
       "not-host": "Ni mwenyeji pekee anayeweza kufanya hivyo.",
       "game-running": "Mchezo tayari unaendelea.",
       "no-such-player": "Mchezaji huyo ameondoka.",

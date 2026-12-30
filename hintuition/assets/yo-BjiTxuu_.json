@@ -149,7 +149,7 @@
       "team-full": "Ẹgbẹ́ yẹn ti ní Olùméfò márùn-ún.",
       "bot-guesser": "Bọ́ọ̀tì kan ló ń méfò fún ẹgbẹ́ yẹn.",
       "human-guessers": "Àwọn ènìyàn ló ń méfò fún ẹgbẹ́ yẹn.",
-      "no-bots": "Fún ìsinsìnyí, èdè Gẹ̀ẹ́sì nìkan ni àwọn bọ́ọ̀tì fi ń ṣeré.",
+      "no-bots": "Fún ìsinsìnyí, àwọn èdè wọ̀nyí nìkan ni àwọn bọ́ọ̀tì fi ń ṣeré: {{langs}}",
       "not-host": "Agbàlejò nìkan ló lè ṣe ìyẹn.",
       "game-running": "Eré ti ń lọ lọ́wọ́.",
       "no-such-player": "Òṣèré yẹn ti kúrò.",

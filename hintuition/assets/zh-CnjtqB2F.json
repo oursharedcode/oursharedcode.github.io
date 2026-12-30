@@ -149,7 +149,7 @@
       "team-full": "这一队已经有五名猜词者了。",
       "bot-guesser": "这一队由机器人负责猜词。",
       "human-guessers": "这一队由真人负责猜词。",
-      "no-bots": "机器人目前只能用英语玩。",
+      "no-bots": "机器人目前只能用这些语言玩：{{langs}}",
       "not-host": "只有房主可以这样做。",
       "game-running": "游戏已经在进行中。",
       "no-such-player": "这名玩家已经离开了。",
